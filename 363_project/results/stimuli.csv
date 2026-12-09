@@ -1,0 +1,801 @@
+split,frame,phrase,predicate,distance,set_id,subgroup,variant,subject,attractor,subject_number,attractor_number,condition,target,noun_token,attractor_token,sentence
+dev,0,near,missing,short,dev-00-0-0,0,0,key,cabinet,0,0,match,is,key,cabinet,The key near the cabinet [MASK] missing.
+dev,0,near,missing,short,dev-00-0-0,0,0,key,cabinet,0,1,conflict,is,key,cabinets,The key near the cabinets [MASK] missing.
+dev,0,near,missing,short,dev-00-0-0,0,0,key,cabinet,1,0,conflict,are,keys,cabinet,The keys near the cabinet [MASK] missing.
+dev,0,near,missing,short,dev-00-0-0,0,0,key,cabinet,1,1,match,are,keys,cabinets,The keys near the cabinets [MASK] missing.
+dev,0,near,missing,short,dev-00-0-1,0,1,coin,cabinet,0,0,match,is,coin,cabinet,The coin near the cabinet [MASK] missing.
+dev,0,near,missing,short,dev-00-0-1,0,1,coin,cabinet,0,1,conflict,is,coin,cabinets,The coin near the cabinets [MASK] missing.
+dev,0,near,missing,short,dev-00-0-1,0,1,coin,cabinet,1,0,conflict,are,coins,cabinet,The coins near the cabinet [MASK] missing.
+dev,0,near,missing,short,dev-00-0-1,0,1,coin,cabinet,1,1,match,are,coins,cabinets,The coins near the cabinets [MASK] missing.
+dev,0,near,missing,short,dev-00-1-0,1,0,pen,table,0,0,match,is,pen,table,The pen near the table [MASK] missing.
+dev,0,near,missing,short,dev-00-1-0,1,0,pen,table,0,1,conflict,is,pen,tables,The pen near the tables [MASK] missing.
+dev,0,near,missing,short,dev-00-1-0,1,0,pen,table,1,0,conflict,are,pens,table,The pens near the table [MASK] missing.
+dev,0,near,missing,short,dev-00-1-0,1,0,pen,table,1,1,match,are,pens,tables,The pens near the tables [MASK] missing.
+dev,0,near,missing,short,dev-00-1-1,1,1,ring,table,0,0,match,is,ring,table,The ring near the table [MASK] missing.
+dev,0,near,missing,short,dev-00-1-1,1,1,ring,table,0,1,conflict,is,ring,tables,The ring near the tables [MASK] missing.
+dev,0,near,missing,short,dev-00-1-1,1,1,ring,table,1,0,conflict,are,rings,table,The rings near the table [MASK] missing.
+dev,0,near,missing,short,dev-00-1-1,1,1,ring,table,1,1,match,are,rings,tables,The rings near the tables [MASK] missing.
+dev,0,near,missing,short,dev-00-2-0,2,0,chain,wall,0,0,match,is,chain,wall,The chain near the wall [MASK] missing.
+dev,0,near,missing,short,dev-00-2-0,2,0,chain,wall,0,1,conflict,is,chain,walls,The chain near the walls [MASK] missing.
+dev,0,near,missing,short,dev-00-2-0,2,0,chain,wall,1,0,conflict,are,chains,wall,The chains near the wall [MASK] missing.
+dev,0,near,missing,short,dev-00-2-0,2,0,chain,wall,1,1,match,are,chains,walls,The chains near the walls [MASK] missing.
+dev,0,near,missing,short,dev-00-2-1,2,1,book,wall,0,0,match,is,book,wall,The book near the wall [MASK] missing.
+dev,0,near,missing,short,dev-00-2-1,2,1,book,wall,0,1,conflict,is,book,walls,The book near the walls [MASK] missing.
+dev,0,near,missing,short,dev-00-2-1,2,1,book,wall,1,0,conflict,are,books,wall,The books near the wall [MASK] missing.
+dev,0,near,missing,short,dev-00-2-1,2,1,book,wall,1,1,match,are,books,walls,The books near the walls [MASK] missing.
+dev,0,near,missing,short,dev-00-3-0,3,0,map,door,0,0,match,is,map,door,The map near the door [MASK] missing.
+dev,0,near,missing,short,dev-00-3-0,3,0,map,door,0,1,conflict,is,map,doors,The map near the doors [MASK] missing.
+dev,0,near,missing,short,dev-00-3-0,3,0,map,door,1,0,conflict,are,maps,door,The maps near the door [MASK] missing.
+dev,0,near,missing,short,dev-00-3-0,3,0,map,door,1,1,match,are,maps,doors,The maps near the doors [MASK] missing.
+dev,0,near,missing,short,dev-00-3-1,3,1,cup,door,0,0,match,is,cup,door,The cup near the door [MASK] missing.
+dev,0,near,missing,short,dev-00-3-1,3,1,cup,door,0,1,conflict,is,cup,doors,The cup near the doors [MASK] missing.
+dev,0,near,missing,short,dev-00-3-1,3,1,cup,door,1,0,conflict,are,cups,door,The cups near the door [MASK] missing.
+dev,0,near,missing,short,dev-00-3-1,3,1,cup,door,1,1,match,are,cups,doors,The cups near the doors [MASK] missing.
+dev,0,near,missing,short,dev-00-4-0,4,0,plate,window,0,0,match,is,plate,window,The plate near the window [MASK] missing.
+dev,0,near,missing,short,dev-00-4-0,4,0,plate,window,0,1,conflict,is,plate,windows,The plate near the windows [MASK] missing.
+dev,0,near,missing,short,dev-00-4-0,4,0,plate,window,1,0,conflict,are,plates,window,The plates near the window [MASK] missing.
+dev,0,near,missing,short,dev-00-4-0,4,0,plate,window,1,1,match,are,plates,windows,The plates near the windows [MASK] missing.
+dev,0,near,missing,short,dev-00-4-1,4,1,bowl,window,0,0,match,is,bowl,window,The bowl near the window [MASK] missing.
+dev,0,near,missing,short,dev-00-4-1,4,1,bowl,window,0,1,conflict,is,bowl,windows,The bowl near the windows [MASK] missing.
+dev,0,near,missing,short,dev-00-4-1,4,1,bowl,window,1,0,conflict,are,bowls,window,The bowls near the window [MASK] missing.
+dev,0,near,missing,short,dev-00-4-1,4,1,bowl,window,1,1,match,are,bowls,windows,The bowls near the windows [MASK] missing.
+dev,1,behind,old,short,dev-01-0-0,0,0,pen,cabinet,0,0,match,is,pen,cabinet,The pen behind the cabinet [MASK] old.
+dev,1,behind,old,short,dev-01-0-0,0,0,pen,cabinet,0,1,conflict,is,pen,cabinets,The pen behind the cabinets [MASK] old.
+dev,1,behind,old,short,dev-01-0-0,0,0,pen,cabinet,1,0,conflict,are,pens,cabinet,The pens behind the cabinet [MASK] old.
+dev,1,behind,old,short,dev-01-0-0,0,0,pen,cabinet,1,1,match,are,pens,cabinets,The pens behind the cabinets [MASK] old.
+dev,1,behind,old,short,dev-01-0-1,0,1,ring,cabinet,0,0,match,is,ring,cabinet,The ring behind the cabinet [MASK] old.
+dev,1,behind,old,short,dev-01-0-1,0,1,ring,cabinet,0,1,conflict,is,ring,cabinets,The ring behind the cabinets [MASK] old.
+dev,1,behind,old,short,dev-01-0-1,0,1,ring,cabinet,1,0,conflict,are,rings,cabinet,The rings behind the cabinet [MASK] old.
+dev,1,behind,old,short,dev-01-0-1,0,1,ring,cabinet,1,1,match,are,rings,cabinets,The rings behind the cabinets [MASK] old.
+dev,1,behind,old,short,dev-01-1-0,1,0,chain,table,0,0,match,is,chain,table,The chain behind the table [MASK] old.
+dev,1,behind,old,short,dev-01-1-0,1,0,chain,table,0,1,conflict,is,chain,tables,The chain behind the tables [MASK] old.
+dev,1,behind,old,short,dev-01-1-0,1,0,chain,table,1,0,conflict,are,chains,table,The chains behind the table [MASK] old.
+dev,1,behind,old,short,dev-01-1-0,1,0,chain,table,1,1,match,are,chains,tables,The chains behind the tables [MASK] old.
+dev,1,behind,old,short,dev-01-1-1,1,1,book,table,0,0,match,is,book,table,The book behind the table [MASK] old.
+dev,1,behind,old,short,dev-01-1-1,1,1,book,table,0,1,conflict,is,book,tables,The book behind the tables [MASK] old.
+dev,1,behind,old,short,dev-01-1-1,1,1,book,table,1,0,conflict,are,books,table,The books behind the table [MASK] old.
+dev,1,behind,old,short,dev-01-1-1,1,1,book,table,1,1,match,are,books,tables,The books behind the tables [MASK] old.
+dev,1,behind,old,short,dev-01-2-0,2,0,map,wall,0,0,match,is,map,wall,The map behind the wall [MASK] old.
+dev,1,behind,old,short,dev-01-2-0,2,0,map,wall,0,1,conflict,is,map,walls,The map behind the walls [MASK] old.
+dev,1,behind,old,short,dev-01-2-0,2,0,map,wall,1,0,conflict,are,maps,wall,The maps behind the wall [MASK] old.
+dev,1,behind,old,short,dev-01-2-0,2,0,map,wall,1,1,match,are,maps,walls,The maps behind the walls [MASK] old.
+dev,1,behind,old,short,dev-01-2-1,2,1,cup,wall,0,0,match,is,cup,wall,The cup behind the wall [MASK] old.
+dev,1,behind,old,short,dev-01-2-1,2,1,cup,wall,0,1,conflict,is,cup,walls,The cup behind the walls [MASK] old.
+dev,1,behind,old,short,dev-01-2-1,2,1,cup,wall,1,0,conflict,are,cups,wall,The cups behind the wall [MASK] old.
+dev,1,behind,old,short,dev-01-2-1,2,1,cup,wall,1,1,match,are,cups,walls,The cups behind the walls [MASK] old.
+dev,1,behind,old,short,dev-01-3-0,3,0,plate,door,0,0,match,is,plate,door,The plate behind the door [MASK] old.
+dev,1,behind,old,short,dev-01-3-0,3,0,plate,door,0,1,conflict,is,plate,doors,The plate behind the doors [MASK] old.
+dev,1,behind,old,short,dev-01-3-0,3,0,plate,door,1,0,conflict,are,plates,door,The plates behind the door [MASK] old.
+dev,1,behind,old,short,dev-01-3-0,3,0,plate,door,1,1,match,are,plates,doors,The plates behind the doors [MASK] old.
+dev,1,behind,old,short,dev-01-3-1,3,1,bowl,door,0,0,match,is,bowl,door,The bowl behind the door [MASK] old.
+dev,1,behind,old,short,dev-01-3-1,3,1,bowl,door,0,1,conflict,is,bowl,doors,The bowl behind the doors [MASK] old.
+dev,1,behind,old,short,dev-01-3-1,3,1,bowl,door,1,0,conflict,are,bowls,door,The bowls behind the door [MASK] old.
+dev,1,behind,old,short,dev-01-3-1,3,1,bowl,door,1,1,match,are,bowls,doors,The bowls behind the doors [MASK] old.
+dev,1,behind,old,short,dev-01-4-0,4,0,lamp,window,0,0,match,is,lamp,window,The lamp behind the window [MASK] old.
+dev,1,behind,old,short,dev-01-4-0,4,0,lamp,window,0,1,conflict,is,lamp,windows,The lamp behind the windows [MASK] old.
+dev,1,behind,old,short,dev-01-4-0,4,0,lamp,window,1,0,conflict,are,lamps,window,The lamps behind the window [MASK] old.
+dev,1,behind,old,short,dev-01-4-0,4,0,lamp,window,1,1,match,are,lamps,windows,The lamps behind the windows [MASK] old.
+dev,1,behind,old,short,dev-01-4-1,4,1,clock,window,0,0,match,is,clock,window,The clock behind the window [MASK] old.
+dev,1,behind,old,short,dev-01-4-1,4,1,clock,window,0,1,conflict,is,clock,windows,The clock behind the windows [MASK] old.
+dev,1,behind,old,short,dev-01-4-1,4,1,clock,window,1,0,conflict,are,clocks,window,The clocks behind the window [MASK] old.
+dev,1,behind,old,short,dev-01-4-1,4,1,clock,window,1,1,match,are,clocks,windows,The clocks behind the windows [MASK] old.
+dev,2,beside,clean,short,dev-02-0-0,0,0,chain,cabinet,0,0,match,is,chain,cabinet,The chain beside the cabinet [MASK] clean.
+dev,2,beside,clean,short,dev-02-0-0,0,0,chain,cabinet,0,1,conflict,is,chain,cabinets,The chain beside the cabinets [MASK] clean.
+dev,2,beside,clean,short,dev-02-0-0,0,0,chain,cabinet,1,0,conflict,are,chains,cabinet,The chains beside the cabinet [MASK] clean.
+dev,2,beside,clean,short,dev-02-0-0,0,0,chain,cabinet,1,1,match,are,chains,cabinets,The chains beside the cabinets [MASK] clean.
+dev,2,beside,clean,short,dev-02-0-1,0,1,book,cabinet,0,0,match,is,book,cabinet,The book beside the cabinet [MASK] clean.
+dev,2,beside,clean,short,dev-02-0-1,0,1,book,cabinet,0,1,conflict,is,book,cabinets,The book beside the cabinets [MASK] clean.
+dev,2,beside,clean,short,dev-02-0-1,0,1,book,cabinet,1,0,conflict,are,books,cabinet,The books beside the cabinet [MASK] clean.
+dev,2,beside,clean,short,dev-02-0-1,0,1,book,cabinet,1,1,match,are,books,cabinets,The books beside the cabinets [MASK] clean.
+dev,2,beside,clean,short,dev-02-1-0,1,0,map,table,0,0,match,is,map,table,The map beside the table [MASK] clean.
+dev,2,beside,clean,short,dev-02-1-0,1,0,map,table,0,1,conflict,is,map,tables,The map beside the tables [MASK] clean.
+dev,2,beside,clean,short,dev-02-1-0,1,0,map,table,1,0,conflict,are,maps,table,The maps beside the table [MASK] clean.
+dev,2,beside,clean,short,dev-02-1-0,1,0,map,table,1,1,match,are,maps,tables,The maps beside the tables [MASK] clean.
+dev,2,beside,clean,short,dev-02-1-1,1,1,cup,table,0,0,match,is,cup,table,The cup beside the table [MASK] clean.
+dev,2,beside,clean,short,dev-02-1-1,1,1,cup,table,0,1,conflict,is,cup,tables,The cup beside the tables [MASK] clean.
+dev,2,beside,clean,short,dev-02-1-1,1,1,cup,table,1,0,conflict,are,cups,table,The cups beside the table [MASK] clean.
+dev,2,beside,clean,short,dev-02-1-1,1,1,cup,table,1,1,match,are,cups,tables,The cups beside the tables [MASK] clean.
+dev,2,beside,clean,short,dev-02-2-0,2,0,plate,wall,0,0,match,is,plate,wall,The plate beside the wall [MASK] clean.
+dev,2,beside,clean,short,dev-02-2-0,2,0,plate,wall,0,1,conflict,is,plate,walls,The plate beside the walls [MASK] clean.
+dev,2,beside,clean,short,dev-02-2-0,2,0,plate,wall,1,0,conflict,are,plates,wall,The plates beside the wall [MASK] clean.
+dev,2,beside,clean,short,dev-02-2-0,2,0,plate,wall,1,1,match,are,plates,walls,The plates beside the walls [MASK] clean.
+dev,2,beside,clean,short,dev-02-2-1,2,1,bowl,wall,0,0,match,is,bowl,wall,The bowl beside the wall [MASK] clean.
+dev,2,beside,clean,short,dev-02-2-1,2,1,bowl,wall,0,1,conflict,is,bowl,walls,The bowl beside the walls [MASK] clean.
+dev,2,beside,clean,short,dev-02-2-1,2,1,bowl,wall,1,0,conflict,are,bowls,wall,The bowls beside the wall [MASK] clean.
+dev,2,beside,clean,short,dev-02-2-1,2,1,bowl,wall,1,1,match,are,bowls,walls,The bowls beside the walls [MASK] clean.
+dev,2,beside,clean,short,dev-02-3-0,3,0,lamp,door,0,0,match,is,lamp,door,The lamp beside the door [MASK] clean.
+dev,2,beside,clean,short,dev-02-3-0,3,0,lamp,door,0,1,conflict,is,lamp,doors,The lamp beside the doors [MASK] clean.
+dev,2,beside,clean,short,dev-02-3-0,3,0,lamp,door,1,0,conflict,are,lamps,door,The lamps beside the door [MASK] clean.
+dev,2,beside,clean,short,dev-02-3-0,3,0,lamp,door,1,1,match,are,lamps,doors,The lamps beside the doors [MASK] clean.
+dev,2,beside,clean,short,dev-02-3-1,3,1,clock,door,0,0,match,is,clock,door,The clock beside the door [MASK] clean.
+dev,2,beside,clean,short,dev-02-3-1,3,1,clock,door,0,1,conflict,is,clock,doors,The clock beside the doors [MASK] clean.
+dev,2,beside,clean,short,dev-02-3-1,3,1,clock,door,1,0,conflict,are,clocks,door,The clocks beside the door [MASK] clean.
+dev,2,beside,clean,short,dev-02-3-1,3,1,clock,door,1,1,match,are,clocks,doors,The clocks beside the doors [MASK] clean.
+dev,2,beside,clean,short,dev-02-4-0,4,0,coat,window,0,0,match,is,coat,window,The coat beside the window [MASK] clean.
+dev,2,beside,clean,short,dev-02-4-0,4,0,coat,window,0,1,conflict,is,coat,windows,The coat beside the windows [MASK] clean.
+dev,2,beside,clean,short,dev-02-4-0,4,0,coat,window,1,0,conflict,are,coats,window,The coats beside the window [MASK] clean.
+dev,2,beside,clean,short,dev-02-4-0,4,0,coat,window,1,1,match,are,coats,windows,The coats beside the windows [MASK] clean.
+dev,2,beside,clean,short,dev-02-4-1,4,1,shirt,window,0,0,match,is,shirt,window,The shirt beside the window [MASK] clean.
+dev,2,beside,clean,short,dev-02-4-1,4,1,shirt,window,0,1,conflict,is,shirt,windows,The shirt beside the windows [MASK] clean.
+dev,2,beside,clean,short,dev-02-4-1,4,1,shirt,window,1,0,conflict,are,shirts,window,The shirts beside the window [MASK] clean.
+dev,2,beside,clean,short,dev-02-4-1,4,1,shirt,window,1,1,match,are,shirts,windows,The shirts beside the windows [MASK] clean.
+dev,3,beneath,visible,short,dev-03-0-0,0,0,map,cabinet,0,0,match,is,map,cabinet,The map beneath the cabinet [MASK] visible.
+dev,3,beneath,visible,short,dev-03-0-0,0,0,map,cabinet,0,1,conflict,is,map,cabinets,The map beneath the cabinets [MASK] visible.
+dev,3,beneath,visible,short,dev-03-0-0,0,0,map,cabinet,1,0,conflict,are,maps,cabinet,The maps beneath the cabinet [MASK] visible.
+dev,3,beneath,visible,short,dev-03-0-0,0,0,map,cabinet,1,1,match,are,maps,cabinets,The maps beneath the cabinets [MASK] visible.
+dev,3,beneath,visible,short,dev-03-0-1,0,1,cup,cabinet,0,0,match,is,cup,cabinet,The cup beneath the cabinet [MASK] visible.
+dev,3,beneath,visible,short,dev-03-0-1,0,1,cup,cabinet,0,1,conflict,is,cup,cabinets,The cup beneath the cabinets [MASK] visible.
+dev,3,beneath,visible,short,dev-03-0-1,0,1,cup,cabinet,1,0,conflict,are,cups,cabinet,The cups beneath the cabinet [MASK] visible.
+dev,3,beneath,visible,short,dev-03-0-1,0,1,cup,cabinet,1,1,match,are,cups,cabinets,The cups beneath the cabinets [MASK] visible.
+dev,3,beneath,visible,short,dev-03-1-0,1,0,plate,table,0,0,match,is,plate,table,The plate beneath the table [MASK] visible.
+dev,3,beneath,visible,short,dev-03-1-0,1,0,plate,table,0,1,conflict,is,plate,tables,The plate beneath the tables [MASK] visible.
+dev,3,beneath,visible,short,dev-03-1-0,1,0,plate,table,1,0,conflict,are,plates,table,The plates beneath the table [MASK] visible.
+dev,3,beneath,visible,short,dev-03-1-0,1,0,plate,table,1,1,match,are,plates,tables,The plates beneath the tables [MASK] visible.
+dev,3,beneath,visible,short,dev-03-1-1,1,1,bowl,table,0,0,match,is,bowl,table,The bowl beneath the table [MASK] visible.
+dev,3,beneath,visible,short,dev-03-1-1,1,1,bowl,table,0,1,conflict,is,bowl,tables,The bowl beneath the tables [MASK] visible.
+dev,3,beneath,visible,short,dev-03-1-1,1,1,bowl,table,1,0,conflict,are,bowls,table,The bowls beneath the table [MASK] visible.
+dev,3,beneath,visible,short,dev-03-1-1,1,1,bowl,table,1,1,match,are,bowls,tables,The bowls beneath the tables [MASK] visible.
+dev,3,beneath,visible,short,dev-03-2-0,2,0,lamp,wall,0,0,match,is,lamp,wall,The lamp beneath the wall [MASK] visible.
+dev,3,beneath,visible,short,dev-03-2-0,2,0,lamp,wall,0,1,conflict,is,lamp,walls,The lamp beneath the walls [MASK] visible.
+dev,3,beneath,visible,short,dev-03-2-0,2,0,lamp,wall,1,0,conflict,are,lamps,wall,The lamps beneath the wall [MASK] visible.
+dev,3,beneath,visible,short,dev-03-2-0,2,0,lamp,wall,1,1,match,are,lamps,walls,The lamps beneath the walls [MASK] visible.
+dev,3,beneath,visible,short,dev-03-2-1,2,1,clock,wall,0,0,match,is,clock,wall,The clock beneath the wall [MASK] visible.
+dev,3,beneath,visible,short,dev-03-2-1,2,1,clock,wall,0,1,conflict,is,clock,walls,The clock beneath the walls [MASK] visible.
+dev,3,beneath,visible,short,dev-03-2-1,2,1,clock,wall,1,0,conflict,are,clocks,wall,The clocks beneath the wall [MASK] visible.
+dev,3,beneath,visible,short,dev-03-2-1,2,1,clock,wall,1,1,match,are,clocks,walls,The clocks beneath the walls [MASK] visible.
+dev,3,beneath,visible,short,dev-03-3-0,3,0,coat,door,0,0,match,is,coat,door,The coat beneath the door [MASK] visible.
+dev,3,beneath,visible,short,dev-03-3-0,3,0,coat,door,0,1,conflict,is,coat,doors,The coat beneath the doors [MASK] visible.
+dev,3,beneath,visible,short,dev-03-3-0,3,0,coat,door,1,0,conflict,are,coats,door,The coats beneath the door [MASK] visible.
+dev,3,beneath,visible,short,dev-03-3-0,3,0,coat,door,1,1,match,are,coats,doors,The coats beneath the doors [MASK] visible.
+dev,3,beneath,visible,short,dev-03-3-1,3,1,shirt,door,0,0,match,is,shirt,door,The shirt beneath the door [MASK] visible.
+dev,3,beneath,visible,short,dev-03-3-1,3,1,shirt,door,0,1,conflict,is,shirt,doors,The shirt beneath the doors [MASK] visible.
+dev,3,beneath,visible,short,dev-03-3-1,3,1,shirt,door,1,0,conflict,are,shirts,door,The shirts beneath the door [MASK] visible.
+dev,3,beneath,visible,short,dev-03-3-1,3,1,shirt,door,1,1,match,are,shirts,doors,The shirts beneath the doors [MASK] visible.
+dev,3,beneath,visible,short,dev-03-4-0,4,0,bag,window,0,0,match,is,bag,window,The bag beneath the window [MASK] visible.
+dev,3,beneath,visible,short,dev-03-4-0,4,0,bag,window,0,1,conflict,is,bag,windows,The bag beneath the windows [MASK] visible.
+dev,3,beneath,visible,short,dev-03-4-0,4,0,bag,window,1,0,conflict,are,bags,window,The bags beneath the window [MASK] visible.
+dev,3,beneath,visible,short,dev-03-4-0,4,0,bag,window,1,1,match,are,bags,windows,The bags beneath the windows [MASK] visible.
+dev,3,beneath,visible,short,dev-03-4-1,4,1,box,window,0,0,match,is,box,window,The box beneath the window [MASK] visible.
+dev,3,beneath,visible,short,dev-03-4-1,4,1,box,window,0,1,conflict,is,box,windows,The box beneath the windows [MASK] visible.
+dev,3,beneath,visible,short,dev-03-4-1,4,1,box,window,1,0,conflict,are,boxes,window,The boxes beneath the window [MASK] visible.
+dev,3,beneath,visible,short,dev-03-4-1,4,1,box,window,1,1,match,are,boxes,windows,The boxes beneath the windows [MASK] visible.
+dev,4,beyond,new,short,dev-04-0-0,0,0,plate,cabinet,0,0,match,is,plate,cabinet,The plate beyond the cabinet [MASK] new.
+dev,4,beyond,new,short,dev-04-0-0,0,0,plate,cabinet,0,1,conflict,is,plate,cabinets,The plate beyond the cabinets [MASK] new.
+dev,4,beyond,new,short,dev-04-0-0,0,0,plate,cabinet,1,0,conflict,are,plates,cabinet,The plates beyond the cabinet [MASK] new.
+dev,4,beyond,new,short,dev-04-0-0,0,0,plate,cabinet,1,1,match,are,plates,cabinets,The plates beyond the cabinets [MASK] new.
+dev,4,beyond,new,short,dev-04-0-1,0,1,bowl,cabinet,0,0,match,is,bowl,cabinet,The bowl beyond the cabinet [MASK] new.
+dev,4,beyond,new,short,dev-04-0-1,0,1,bowl,cabinet,0,1,conflict,is,bowl,cabinets,The bowl beyond the cabinets [MASK] new.
+dev,4,beyond,new,short,dev-04-0-1,0,1,bowl,cabinet,1,0,conflict,are,bowls,cabinet,The bowls beyond the cabinet [MASK] new.
+dev,4,beyond,new,short,dev-04-0-1,0,1,bowl,cabinet,1,1,match,are,bowls,cabinets,The bowls beyond the cabinets [MASK] new.
+dev,4,beyond,new,short,dev-04-1-0,1,0,lamp,table,0,0,match,is,lamp,table,The lamp beyond the table [MASK] new.
+dev,4,beyond,new,short,dev-04-1-0,1,0,lamp,table,0,1,conflict,is,lamp,tables,The lamp beyond the tables [MASK] new.
+dev,4,beyond,new,short,dev-04-1-0,1,0,lamp,table,1,0,conflict,are,lamps,table,The lamps beyond the table [MASK] new.
+dev,4,beyond,new,short,dev-04-1-0,1,0,lamp,table,1,1,match,are,lamps,tables,The lamps beyond the tables [MASK] new.
+dev,4,beyond,new,short,dev-04-1-1,1,1,clock,table,0,0,match,is,clock,table,The clock beyond the table [MASK] new.
+dev,4,beyond,new,short,dev-04-1-1,1,1,clock,table,0,1,conflict,is,clock,tables,The clock beyond the tables [MASK] new.
+dev,4,beyond,new,short,dev-04-1-1,1,1,clock,table,1,0,conflict,are,clocks,table,The clocks beyond the table [MASK] new.
+dev,4,beyond,new,short,dev-04-1-1,1,1,clock,table,1,1,match,are,clocks,tables,The clocks beyond the tables [MASK] new.
+dev,4,beyond,new,short,dev-04-2-0,2,0,coat,wall,0,0,match,is,coat,wall,The coat beyond the wall [MASK] new.
+dev,4,beyond,new,short,dev-04-2-0,2,0,coat,wall,0,1,conflict,is,coat,walls,The coat beyond the walls [MASK] new.
+dev,4,beyond,new,short,dev-04-2-0,2,0,coat,wall,1,0,conflict,are,coats,wall,The coats beyond the wall [MASK] new.
+dev,4,beyond,new,short,dev-04-2-0,2,0,coat,wall,1,1,match,are,coats,walls,The coats beyond the walls [MASK] new.
+dev,4,beyond,new,short,dev-04-2-1,2,1,shirt,wall,0,0,match,is,shirt,wall,The shirt beyond the wall [MASK] new.
+dev,4,beyond,new,short,dev-04-2-1,2,1,shirt,wall,0,1,conflict,is,shirt,walls,The shirt beyond the walls [MASK] new.
+dev,4,beyond,new,short,dev-04-2-1,2,1,shirt,wall,1,0,conflict,are,shirts,wall,The shirts beyond the wall [MASK] new.
+dev,4,beyond,new,short,dev-04-2-1,2,1,shirt,wall,1,1,match,are,shirts,walls,The shirts beyond the walls [MASK] new.
+dev,4,beyond,new,short,dev-04-3-0,3,0,bag,door,0,0,match,is,bag,door,The bag beyond the door [MASK] new.
+dev,4,beyond,new,short,dev-04-3-0,3,0,bag,door,0,1,conflict,is,bag,doors,The bag beyond the doors [MASK] new.
+dev,4,beyond,new,short,dev-04-3-0,3,0,bag,door,1,0,conflict,are,bags,door,The bags beyond the door [MASK] new.
+dev,4,beyond,new,short,dev-04-3-0,3,0,bag,door,1,1,match,are,bags,doors,The bags beyond the doors [MASK] new.
+dev,4,beyond,new,short,dev-04-3-1,3,1,box,door,0,0,match,is,box,door,The box beyond the door [MASK] new.
+dev,4,beyond,new,short,dev-04-3-1,3,1,box,door,0,1,conflict,is,box,doors,The box beyond the doors [MASK] new.
+dev,4,beyond,new,short,dev-04-3-1,3,1,box,door,1,0,conflict,are,boxes,door,The boxes beyond the door [MASK] new.
+dev,4,beyond,new,short,dev-04-3-1,3,1,box,door,1,1,match,are,boxes,doors,The boxes beyond the doors [MASK] new.
+dev,4,beyond,new,short,dev-04-4-0,4,0,bottle,window,0,0,match,is,bottle,window,The bottle beyond the window [MASK] new.
+dev,4,beyond,new,short,dev-04-4-0,4,0,bottle,window,0,1,conflict,is,bottle,windows,The bottle beyond the windows [MASK] new.
+dev,4,beyond,new,short,dev-04-4-0,4,0,bottle,window,1,0,conflict,are,bottles,window,The bottles beyond the window [MASK] new.
+dev,4,beyond,new,short,dev-04-4-0,4,0,bottle,window,1,1,match,are,bottles,windows,The bottles beyond the windows [MASK] new.
+dev,4,beyond,new,short,dev-04-4-1,4,1,glass,window,0,0,match,is,glass,window,The glass beyond the window [MASK] new.
+dev,4,beyond,new,short,dev-04-4-1,4,1,glass,window,0,1,conflict,is,glass,windows,The glass beyond the windows [MASK] new.
+dev,4,beyond,new,short,dev-04-4-1,4,1,glass,window,1,0,conflict,are,glasses,window,The glasses beyond the window [MASK] new.
+dev,4,beyond,new,short,dev-04-4-1,4,1,glass,window,1,1,match,are,glasses,windows,The glasses beyond the windows [MASK] new.
+dev,5,next to,damaged,long,dev-05-0-0,0,0,lamp,cabinet,0,0,match,is,lamp,cabinet,The lamp next to the cabinet [MASK] damaged.
+dev,5,next to,damaged,long,dev-05-0-0,0,0,lamp,cabinet,0,1,conflict,is,lamp,cabinets,The lamp next to the cabinets [MASK] damaged.
+dev,5,next to,damaged,long,dev-05-0-0,0,0,lamp,cabinet,1,0,conflict,are,lamps,cabinet,The lamps next to the cabinet [MASK] damaged.
+dev,5,next to,damaged,long,dev-05-0-0,0,0,lamp,cabinet,1,1,match,are,lamps,cabinets,The lamps next to the cabinets [MASK] damaged.
+dev,5,next to,damaged,long,dev-05-0-1,0,1,clock,cabinet,0,0,match,is,clock,cabinet,The clock next to the cabinet [MASK] damaged.
+dev,5,next to,damaged,long,dev-05-0-1,0,1,clock,cabinet,0,1,conflict,is,clock,cabinets,The clock next to the cabinets [MASK] damaged.
+dev,5,next to,damaged,long,dev-05-0-1,0,1,clock,cabinet,1,0,conflict,are,clocks,cabinet,The clocks next to the cabinet [MASK] damaged.
+dev,5,next to,damaged,long,dev-05-0-1,0,1,clock,cabinet,1,1,match,are,clocks,cabinets,The clocks next to the cabinets [MASK] damaged.
+dev,5,next to,damaged,long,dev-05-1-0,1,0,coat,table,0,0,match,is,coat,table,The coat next to the table [MASK] damaged.
+dev,5,next to,damaged,long,dev-05-1-0,1,0,coat,table,0,1,conflict,is,coat,tables,The coat next to the tables [MASK] damaged.
+dev,5,next to,damaged,long,dev-05-1-0,1,0,coat,table,1,0,conflict,are,coats,table,The coats next to the table [MASK] damaged.
+dev,5,next to,damaged,long,dev-05-1-0,1,0,coat,table,1,1,match,are,coats,tables,The coats next to the tables [MASK] damaged.
+dev,5,next to,damaged,long,dev-05-1-1,1,1,shirt,table,0,0,match,is,shirt,table,The shirt next to the table [MASK] damaged.
+dev,5,next to,damaged,long,dev-05-1-1,1,1,shirt,table,0,1,conflict,is,shirt,tables,The shirt next to the tables [MASK] damaged.
+dev,5,next to,damaged,long,dev-05-1-1,1,1,shirt,table,1,0,conflict,are,shirts,table,The shirts next to the table [MASK] damaged.
+dev,5,next to,damaged,long,dev-05-1-1,1,1,shirt,table,1,1,match,are,shirts,tables,The shirts next to the tables [MASK] damaged.
+dev,5,next to,damaged,long,dev-05-2-0,2,0,bag,wall,0,0,match,is,bag,wall,The bag next to the wall [MASK] damaged.
+dev,5,next to,damaged,long,dev-05-2-0,2,0,bag,wall,0,1,conflict,is,bag,walls,The bag next to the walls [MASK] damaged.
+dev,5,next to,damaged,long,dev-05-2-0,2,0,bag,wall,1,0,conflict,are,bags,wall,The bags next to the wall [MASK] damaged.
+dev,5,next to,damaged,long,dev-05-2-0,2,0,bag,wall,1,1,match,are,bags,walls,The bags next to the walls [MASK] damaged.
+dev,5,next to,damaged,long,dev-05-2-1,2,1,box,wall,0,0,match,is,box,wall,The box next to the wall [MASK] damaged.
+dev,5,next to,damaged,long,dev-05-2-1,2,1,box,wall,0,1,conflict,is,box,walls,The box next to the walls [MASK] damaged.
+dev,5,next to,damaged,long,dev-05-2-1,2,1,box,wall,1,0,conflict,are,boxes,wall,The boxes next to the wall [MASK] damaged.
+dev,5,next to,damaged,long,dev-05-2-1,2,1,box,wall,1,1,match,are,boxes,walls,The boxes next to the walls [MASK] damaged.
+dev,5,next to,damaged,long,dev-05-3-0,3,0,bottle,door,0,0,match,is,bottle,door,The bottle next to the door [MASK] damaged.
+dev,5,next to,damaged,long,dev-05-3-0,3,0,bottle,door,0,1,conflict,is,bottle,doors,The bottle next to the doors [MASK] damaged.
+dev,5,next to,damaged,long,dev-05-3-0,3,0,bottle,door,1,0,conflict,are,bottles,door,The bottles next to the door [MASK] damaged.
+dev,5,next to,damaged,long,dev-05-3-0,3,0,bottle,door,1,1,match,are,bottles,doors,The bottles next to the doors [MASK] damaged.
+dev,5,next to,damaged,long,dev-05-3-1,3,1,glass,door,0,0,match,is,glass,door,The glass next to the door [MASK] damaged.
+dev,5,next to,damaged,long,dev-05-3-1,3,1,glass,door,0,1,conflict,is,glass,doors,The glass next to the doors [MASK] damaged.
+dev,5,next to,damaged,long,dev-05-3-1,3,1,glass,door,1,0,conflict,are,glasses,door,The glasses next to the door [MASK] damaged.
+dev,5,next to,damaged,long,dev-05-3-1,3,1,glass,door,1,1,match,are,glasses,doors,The glasses next to the doors [MASK] damaged.
+dev,5,next to,damaged,long,dev-05-4-0,4,0,shell,window,0,0,match,is,shell,window,The shell next to the window [MASK] damaged.
+dev,5,next to,damaged,long,dev-05-4-0,4,0,shell,window,0,1,conflict,is,shell,windows,The shell next to the windows [MASK] damaged.
+dev,5,next to,damaged,long,dev-05-4-0,4,0,shell,window,1,0,conflict,are,shells,window,The shells next to the window [MASK] damaged.
+dev,5,next to,damaged,long,dev-05-4-0,4,0,shell,window,1,1,match,are,shells,windows,The shells next to the windows [MASK] damaged.
+dev,5,next to,damaged,long,dev-05-4-1,4,1,stone,window,0,0,match,is,stone,window,The stone next to the window [MASK] damaged.
+dev,5,next to,damaged,long,dev-05-4-1,4,1,stone,window,0,1,conflict,is,stone,windows,The stone next to the windows [MASK] damaged.
+dev,5,next to,damaged,long,dev-05-4-1,4,1,stone,window,1,0,conflict,are,stones,window,The stones next to the window [MASK] damaged.
+dev,5,next to,damaged,long,dev-05-4-1,4,1,stone,window,1,1,match,are,stones,windows,The stones next to the windows [MASK] damaged.
+dev,6,in front of,dirty,long,dev-06-0-0,0,0,coat,cabinet,0,0,match,is,coat,cabinet,The coat in front of the cabinet [MASK] dirty.
+dev,6,in front of,dirty,long,dev-06-0-0,0,0,coat,cabinet,0,1,conflict,is,coat,cabinets,The coat in front of the cabinets [MASK] dirty.
+dev,6,in front of,dirty,long,dev-06-0-0,0,0,coat,cabinet,1,0,conflict,are,coats,cabinet,The coats in front of the cabinet [MASK] dirty.
+dev,6,in front of,dirty,long,dev-06-0-0,0,0,coat,cabinet,1,1,match,are,coats,cabinets,The coats in front of the cabinets [MASK] dirty.
+dev,6,in front of,dirty,long,dev-06-0-1,0,1,shirt,cabinet,0,0,match,is,shirt,cabinet,The shirt in front of the cabinet [MASK] dirty.
+dev,6,in front of,dirty,long,dev-06-0-1,0,1,shirt,cabinet,0,1,conflict,is,shirt,cabinets,The shirt in front of the cabinets [MASK] dirty.
+dev,6,in front of,dirty,long,dev-06-0-1,0,1,shirt,cabinet,1,0,conflict,are,shirts,cabinet,The shirts in front of the cabinet [MASK] dirty.
+dev,6,in front of,dirty,long,dev-06-0-1,0,1,shirt,cabinet,1,1,match,are,shirts,cabinets,The shirts in front of the cabinets [MASK] dirty.
+dev,6,in front of,dirty,long,dev-06-1-0,1,0,bag,table,0,0,match,is,bag,table,The bag in front of the table [MASK] dirty.
+dev,6,in front of,dirty,long,dev-06-1-0,1,0,bag,table,0,1,conflict,is,bag,tables,The bag in front of the tables [MASK] dirty.
+dev,6,in front of,dirty,long,dev-06-1-0,1,0,bag,table,1,0,conflict,are,bags,table,The bags in front of the table [MASK] dirty.
+dev,6,in front of,dirty,long,dev-06-1-0,1,0,bag,table,1,1,match,are,bags,tables,The bags in front of the tables [MASK] dirty.
+dev,6,in front of,dirty,long,dev-06-1-1,1,1,box,table,0,0,match,is,box,table,The box in front of the table [MASK] dirty.
+dev,6,in front of,dirty,long,dev-06-1-1,1,1,box,table,0,1,conflict,is,box,tables,The box in front of the tables [MASK] dirty.
+dev,6,in front of,dirty,long,dev-06-1-1,1,1,box,table,1,0,conflict,are,boxes,table,The boxes in front of the table [MASK] dirty.
+dev,6,in front of,dirty,long,dev-06-1-1,1,1,box,table,1,1,match,are,boxes,tables,The boxes in front of the tables [MASK] dirty.
+dev,6,in front of,dirty,long,dev-06-2-0,2,0,bottle,wall,0,0,match,is,bottle,wall,The bottle in front of the wall [MASK] dirty.
+dev,6,in front of,dirty,long,dev-06-2-0,2,0,bottle,wall,0,1,conflict,is,bottle,walls,The bottle in front of the walls [MASK] dirty.
+dev,6,in front of,dirty,long,dev-06-2-0,2,0,bottle,wall,1,0,conflict,are,bottles,wall,The bottles in front of the wall [MASK] dirty.
+dev,6,in front of,dirty,long,dev-06-2-0,2,0,bottle,wall,1,1,match,are,bottles,walls,The bottles in front of the walls [MASK] dirty.
+dev,6,in front of,dirty,long,dev-06-2-1,2,1,glass,wall,0,0,match,is,glass,wall,The glass in front of the wall [MASK] dirty.
+dev,6,in front of,dirty,long,dev-06-2-1,2,1,glass,wall,0,1,conflict,is,glass,walls,The glass in front of the walls [MASK] dirty.
+dev,6,in front of,dirty,long,dev-06-2-1,2,1,glass,wall,1,0,conflict,are,glasses,wall,The glasses in front of the wall [MASK] dirty.
+dev,6,in front of,dirty,long,dev-06-2-1,2,1,glass,wall,1,1,match,are,glasses,walls,The glasses in front of the walls [MASK] dirty.
+dev,6,in front of,dirty,long,dev-06-3-0,3,0,shell,door,0,0,match,is,shell,door,The shell in front of the door [MASK] dirty.
+dev,6,in front of,dirty,long,dev-06-3-0,3,0,shell,door,0,1,conflict,is,shell,doors,The shell in front of the doors [MASK] dirty.
+dev,6,in front of,dirty,long,dev-06-3-0,3,0,shell,door,1,0,conflict,are,shells,door,The shells in front of the door [MASK] dirty.
+dev,6,in front of,dirty,long,dev-06-3-0,3,0,shell,door,1,1,match,are,shells,doors,The shells in front of the doors [MASK] dirty.
+dev,6,in front of,dirty,long,dev-06-3-1,3,1,stone,door,0,0,match,is,stone,door,The stone in front of the door [MASK] dirty.
+dev,6,in front of,dirty,long,dev-06-3-1,3,1,stone,door,0,1,conflict,is,stone,doors,The stone in front of the doors [MASK] dirty.
+dev,6,in front of,dirty,long,dev-06-3-1,3,1,stone,door,1,0,conflict,are,stones,door,The stones in front of the door [MASK] dirty.
+dev,6,in front of,dirty,long,dev-06-3-1,3,1,stone,door,1,1,match,are,stones,doors,The stones in front of the doors [MASK] dirty.
+dev,6,in front of,dirty,long,dev-06-4-0,4,0,key,window,0,0,match,is,key,window,The key in front of the window [MASK] dirty.
+dev,6,in front of,dirty,long,dev-06-4-0,4,0,key,window,0,1,conflict,is,key,windows,The key in front of the windows [MASK] dirty.
+dev,6,in front of,dirty,long,dev-06-4-0,4,0,key,window,1,0,conflict,are,keys,window,The keys in front of the window [MASK] dirty.
+dev,6,in front of,dirty,long,dev-06-4-0,4,0,key,window,1,1,match,are,keys,windows,The keys in front of the windows [MASK] dirty.
+dev,6,in front of,dirty,long,dev-06-4-1,4,1,coin,window,0,0,match,is,coin,window,The coin in front of the window [MASK] dirty.
+dev,6,in front of,dirty,long,dev-06-4-1,4,1,coin,window,0,1,conflict,is,coin,windows,The coin in front of the windows [MASK] dirty.
+dev,6,in front of,dirty,long,dev-06-4-1,4,1,coin,window,1,0,conflict,are,coins,window,The coins in front of the window [MASK] dirty.
+dev,6,in front of,dirty,long,dev-06-4-1,4,1,coin,window,1,1,match,are,coins,windows,The coins in front of the windows [MASK] dirty.
+dev,7,close to,heavy,long,dev-07-0-0,0,0,bag,cabinet,0,0,match,is,bag,cabinet,The bag close to the cabinet [MASK] heavy.
+dev,7,close to,heavy,long,dev-07-0-0,0,0,bag,cabinet,0,1,conflict,is,bag,cabinets,The bag close to the cabinets [MASK] heavy.
+dev,7,close to,heavy,long,dev-07-0-0,0,0,bag,cabinet,1,0,conflict,are,bags,cabinet,The bags close to the cabinet [MASK] heavy.
+dev,7,close to,heavy,long,dev-07-0-0,0,0,bag,cabinet,1,1,match,are,bags,cabinets,The bags close to the cabinets [MASK] heavy.
+dev,7,close to,heavy,long,dev-07-0-1,0,1,box,cabinet,0,0,match,is,box,cabinet,The box close to the cabinet [MASK] heavy.
+dev,7,close to,heavy,long,dev-07-0-1,0,1,box,cabinet,0,1,conflict,is,box,cabinets,The box close to the cabinets [MASK] heavy.
+dev,7,close to,heavy,long,dev-07-0-1,0,1,box,cabinet,1,0,conflict,are,boxes,cabinet,The boxes close to the cabinet [MASK] heavy.
+dev,7,close to,heavy,long,dev-07-0-1,0,1,box,cabinet,1,1,match,are,boxes,cabinets,The boxes close to the cabinets [MASK] heavy.
+dev,7,close to,heavy,long,dev-07-1-0,1,0,bottle,table,0,0,match,is,bottle,table,The bottle close to the table [MASK] heavy.
+dev,7,close to,heavy,long,dev-07-1-0,1,0,bottle,table,0,1,conflict,is,bottle,tables,The bottle close to the tables [MASK] heavy.
+dev,7,close to,heavy,long,dev-07-1-0,1,0,bottle,table,1,0,conflict,are,bottles,table,The bottles close to the table [MASK] heavy.
+dev,7,close to,heavy,long,dev-07-1-0,1,0,bottle,table,1,1,match,are,bottles,tables,The bottles close to the tables [MASK] heavy.
+dev,7,close to,heavy,long,dev-07-1-1,1,1,glass,table,0,0,match,is,glass,table,The glass close to the table [MASK] heavy.
+dev,7,close to,heavy,long,dev-07-1-1,1,1,glass,table,0,1,conflict,is,glass,tables,The glass close to the tables [MASK] heavy.
+dev,7,close to,heavy,long,dev-07-1-1,1,1,glass,table,1,0,conflict,are,glasses,table,The glasses close to the table [MASK] heavy.
+dev,7,close to,heavy,long,dev-07-1-1,1,1,glass,table,1,1,match,are,glasses,tables,The glasses close to the tables [MASK] heavy.
+dev,7,close to,heavy,long,dev-07-2-0,2,0,shell,wall,0,0,match,is,shell,wall,The shell close to the wall [MASK] heavy.
+dev,7,close to,heavy,long,dev-07-2-0,2,0,shell,wall,0,1,conflict,is,shell,walls,The shell close to the walls [MASK] heavy.
+dev,7,close to,heavy,long,dev-07-2-0,2,0,shell,wall,1,0,conflict,are,shells,wall,The shells close to the wall [MASK] heavy.
+dev,7,close to,heavy,long,dev-07-2-0,2,0,shell,wall,1,1,match,are,shells,walls,The shells close to the walls [MASK] heavy.
+dev,7,close to,heavy,long,dev-07-2-1,2,1,stone,wall,0,0,match,is,stone,wall,The stone close to the wall [MASK] heavy.
+dev,7,close to,heavy,long,dev-07-2-1,2,1,stone,wall,0,1,conflict,is,stone,walls,The stone close to the walls [MASK] heavy.
+dev,7,close to,heavy,long,dev-07-2-1,2,1,stone,wall,1,0,conflict,are,stones,wall,The stones close to the wall [MASK] heavy.
+dev,7,close to,heavy,long,dev-07-2-1,2,1,stone,wall,1,1,match,are,stones,walls,The stones close to the walls [MASK] heavy.
+dev,7,close to,heavy,long,dev-07-3-0,3,0,key,door,0,0,match,is,key,door,The key close to the door [MASK] heavy.
+dev,7,close to,heavy,long,dev-07-3-0,3,0,key,door,0,1,conflict,is,key,doors,The key close to the doors [MASK] heavy.
+dev,7,close to,heavy,long,dev-07-3-0,3,0,key,door,1,0,conflict,are,keys,door,The keys close to the door [MASK] heavy.
+dev,7,close to,heavy,long,dev-07-3-0,3,0,key,door,1,1,match,are,keys,doors,The keys close to the doors [MASK] heavy.
+dev,7,close to,heavy,long,dev-07-3-1,3,1,coin,door,0,0,match,is,coin,door,The coin close to the door [MASK] heavy.
+dev,7,close to,heavy,long,dev-07-3-1,3,1,coin,door,0,1,conflict,is,coin,doors,The coin close to the doors [MASK] heavy.
+dev,7,close to,heavy,long,dev-07-3-1,3,1,coin,door,1,0,conflict,are,coins,door,The coins close to the door [MASK] heavy.
+dev,7,close to,heavy,long,dev-07-3-1,3,1,coin,door,1,1,match,are,coins,doors,The coins close to the doors [MASK] heavy.
+dev,7,close to,heavy,long,dev-07-4-0,4,0,pen,window,0,0,match,is,pen,window,The pen close to the window [MASK] heavy.
+dev,7,close to,heavy,long,dev-07-4-0,4,0,pen,window,0,1,conflict,is,pen,windows,The pen close to the windows [MASK] heavy.
+dev,7,close to,heavy,long,dev-07-4-0,4,0,pen,window,1,0,conflict,are,pens,window,The pens close to the window [MASK] heavy.
+dev,7,close to,heavy,long,dev-07-4-0,4,0,pen,window,1,1,match,are,pens,windows,The pens close to the windows [MASK] heavy.
+dev,7,close to,heavy,long,dev-07-4-1,4,1,ring,window,0,0,match,is,ring,window,The ring close to the window [MASK] heavy.
+dev,7,close to,heavy,long,dev-07-4-1,4,1,ring,window,0,1,conflict,is,ring,windows,The ring close to the windows [MASK] heavy.
+dev,7,close to,heavy,long,dev-07-4-1,4,1,ring,window,1,0,conflict,are,rings,window,The rings close to the window [MASK] heavy.
+dev,7,close to,heavy,long,dev-07-4-1,4,1,ring,window,1,1,match,are,rings,windows,The rings close to the windows [MASK] heavy.
+dev,8,on top of,wet,long,dev-08-0-0,0,0,bottle,cabinet,0,0,match,is,bottle,cabinet,The bottle on top of the cabinet [MASK] wet.
+dev,8,on top of,wet,long,dev-08-0-0,0,0,bottle,cabinet,0,1,conflict,is,bottle,cabinets,The bottle on top of the cabinets [MASK] wet.
+dev,8,on top of,wet,long,dev-08-0-0,0,0,bottle,cabinet,1,0,conflict,are,bottles,cabinet,The bottles on top of the cabinet [MASK] wet.
+dev,8,on top of,wet,long,dev-08-0-0,0,0,bottle,cabinet,1,1,match,are,bottles,cabinets,The bottles on top of the cabinets [MASK] wet.
+dev,8,on top of,wet,long,dev-08-0-1,0,1,glass,cabinet,0,0,match,is,glass,cabinet,The glass on top of the cabinet [MASK] wet.
+dev,8,on top of,wet,long,dev-08-0-1,0,1,glass,cabinet,0,1,conflict,is,glass,cabinets,The glass on top of the cabinets [MASK] wet.
+dev,8,on top of,wet,long,dev-08-0-1,0,1,glass,cabinet,1,0,conflict,are,glasses,cabinet,The glasses on top of the cabinet [MASK] wet.
+dev,8,on top of,wet,long,dev-08-0-1,0,1,glass,cabinet,1,1,match,are,glasses,cabinets,The glasses on top of the cabinets [MASK] wet.
+dev,8,on top of,wet,long,dev-08-1-0,1,0,shell,table,0,0,match,is,shell,table,The shell on top of the table [MASK] wet.
+dev,8,on top of,wet,long,dev-08-1-0,1,0,shell,table,0,1,conflict,is,shell,tables,The shell on top of the tables [MASK] wet.
+dev,8,on top of,wet,long,dev-08-1-0,1,0,shell,table,1,0,conflict,are,shells,table,The shells on top of the table [MASK] wet.
+dev,8,on top of,wet,long,dev-08-1-0,1,0,shell,table,1,1,match,are,shells,tables,The shells on top of the tables [MASK] wet.
+dev,8,on top of,wet,long,dev-08-1-1,1,1,stone,table,0,0,match,is,stone,table,The stone on top of the table [MASK] wet.
+dev,8,on top of,wet,long,dev-08-1-1,1,1,stone,table,0,1,conflict,is,stone,tables,The stone on top of the tables [MASK] wet.
+dev,8,on top of,wet,long,dev-08-1-1,1,1,stone,table,1,0,conflict,are,stones,table,The stones on top of the table [MASK] wet.
+dev,8,on top of,wet,long,dev-08-1-1,1,1,stone,table,1,1,match,are,stones,tables,The stones on top of the tables [MASK] wet.
+dev,8,on top of,wet,long,dev-08-2-0,2,0,key,wall,0,0,match,is,key,wall,The key on top of the wall [MASK] wet.
+dev,8,on top of,wet,long,dev-08-2-0,2,0,key,wall,0,1,conflict,is,key,walls,The key on top of the walls [MASK] wet.
+dev,8,on top of,wet,long,dev-08-2-0,2,0,key,wall,1,0,conflict,are,keys,wall,The keys on top of the wall [MASK] wet.
+dev,8,on top of,wet,long,dev-08-2-0,2,0,key,wall,1,1,match,are,keys,walls,The keys on top of the walls [MASK] wet.
+dev,8,on top of,wet,long,dev-08-2-1,2,1,coin,wall,0,0,match,is,coin,wall,The coin on top of the wall [MASK] wet.
+dev,8,on top of,wet,long,dev-08-2-1,2,1,coin,wall,0,1,conflict,is,coin,walls,The coin on top of the walls [MASK] wet.
+dev,8,on top of,wet,long,dev-08-2-1,2,1,coin,wall,1,0,conflict,are,coins,wall,The coins on top of the wall [MASK] wet.
+dev,8,on top of,wet,long,dev-08-2-1,2,1,coin,wall,1,1,match,are,coins,walls,The coins on top of the walls [MASK] wet.
+dev,8,on top of,wet,long,dev-08-3-0,3,0,pen,door,0,0,match,is,pen,door,The pen on top of the door [MASK] wet.
+dev,8,on top of,wet,long,dev-08-3-0,3,0,pen,door,0,1,conflict,is,pen,doors,The pen on top of the doors [MASK] wet.
+dev,8,on top of,wet,long,dev-08-3-0,3,0,pen,door,1,0,conflict,are,pens,door,The pens on top of the door [MASK] wet.
+dev,8,on top of,wet,long,dev-08-3-0,3,0,pen,door,1,1,match,are,pens,doors,The pens on top of the doors [MASK] wet.
+dev,8,on top of,wet,long,dev-08-3-1,3,1,ring,door,0,0,match,is,ring,door,The ring on top of the door [MASK] wet.
+dev,8,on top of,wet,long,dev-08-3-1,3,1,ring,door,0,1,conflict,is,ring,doors,The ring on top of the doors [MASK] wet.
+dev,8,on top of,wet,long,dev-08-3-1,3,1,ring,door,1,0,conflict,are,rings,door,The rings on top of the door [MASK] wet.
+dev,8,on top of,wet,long,dev-08-3-1,3,1,ring,door,1,1,match,are,rings,doors,The rings on top of the doors [MASK] wet.
+dev,8,on top of,wet,long,dev-08-4-0,4,0,chain,window,0,0,match,is,chain,window,The chain on top of the window [MASK] wet.
+dev,8,on top of,wet,long,dev-08-4-0,4,0,chain,window,0,1,conflict,is,chain,windows,The chain on top of the windows [MASK] wet.
+dev,8,on top of,wet,long,dev-08-4-0,4,0,chain,window,1,0,conflict,are,chains,window,The chains on top of the window [MASK] wet.
+dev,8,on top of,wet,long,dev-08-4-0,4,0,chain,window,1,1,match,are,chains,windows,The chains on top of the windows [MASK] wet.
+dev,8,on top of,wet,long,dev-08-4-1,4,1,book,window,0,0,match,is,book,window,The book on top of the window [MASK] wet.
+dev,8,on top of,wet,long,dev-08-4-1,4,1,book,window,0,1,conflict,is,book,windows,The book on top of the windows [MASK] wet.
+dev,8,on top of,wet,long,dev-08-4-1,4,1,book,window,1,0,conflict,are,books,window,The books on top of the window [MASK] wet.
+dev,8,on top of,wet,long,dev-08-4-1,4,1,book,window,1,1,match,are,books,windows,The books on top of the windows [MASK] wet.
+dev,9,across from,broken,long,dev-09-0-0,0,0,shell,cabinet,0,0,match,is,shell,cabinet,The shell across from the cabinet [MASK] broken.
+dev,9,across from,broken,long,dev-09-0-0,0,0,shell,cabinet,0,1,conflict,is,shell,cabinets,The shell across from the cabinets [MASK] broken.
+dev,9,across from,broken,long,dev-09-0-0,0,0,shell,cabinet,1,0,conflict,are,shells,cabinet,The shells across from the cabinet [MASK] broken.
+dev,9,across from,broken,long,dev-09-0-0,0,0,shell,cabinet,1,1,match,are,shells,cabinets,The shells across from the cabinets [MASK] broken.
+dev,9,across from,broken,long,dev-09-0-1,0,1,stone,cabinet,0,0,match,is,stone,cabinet,The stone across from the cabinet [MASK] broken.
+dev,9,across from,broken,long,dev-09-0-1,0,1,stone,cabinet,0,1,conflict,is,stone,cabinets,The stone across from the cabinets [MASK] broken.
+dev,9,across from,broken,long,dev-09-0-1,0,1,stone,cabinet,1,0,conflict,are,stones,cabinet,The stones across from the cabinet [MASK] broken.
+dev,9,across from,broken,long,dev-09-0-1,0,1,stone,cabinet,1,1,match,are,stones,cabinets,The stones across from the cabinets [MASK] broken.
+dev,9,across from,broken,long,dev-09-1-0,1,0,key,table,0,0,match,is,key,table,The key across from the table [MASK] broken.
+dev,9,across from,broken,long,dev-09-1-0,1,0,key,table,0,1,conflict,is,key,tables,The key across from the tables [MASK] broken.
+dev,9,across from,broken,long,dev-09-1-0,1,0,key,table,1,0,conflict,are,keys,table,The keys across from the table [MASK] broken.
+dev,9,across from,broken,long,dev-09-1-0,1,0,key,table,1,1,match,are,keys,tables,The keys across from the tables [MASK] broken.
+dev,9,across from,broken,long,dev-09-1-1,1,1,coin,table,0,0,match,is,coin,table,The coin across from the table [MASK] broken.
+dev,9,across from,broken,long,dev-09-1-1,1,1,coin,table,0,1,conflict,is,coin,tables,The coin across from the tables [MASK] broken.
+dev,9,across from,broken,long,dev-09-1-1,1,1,coin,table,1,0,conflict,are,coins,table,The coins across from the table [MASK] broken.
+dev,9,across from,broken,long,dev-09-1-1,1,1,coin,table,1,1,match,are,coins,tables,The coins across from the tables [MASK] broken.
+dev,9,across from,broken,long,dev-09-2-0,2,0,pen,wall,0,0,match,is,pen,wall,The pen across from the wall [MASK] broken.
+dev,9,across from,broken,long,dev-09-2-0,2,0,pen,wall,0,1,conflict,is,pen,walls,The pen across from the walls [MASK] broken.
+dev,9,across from,broken,long,dev-09-2-0,2,0,pen,wall,1,0,conflict,are,pens,wall,The pens across from the wall [MASK] broken.
+dev,9,across from,broken,long,dev-09-2-0,2,0,pen,wall,1,1,match,are,pens,walls,The pens across from the walls [MASK] broken.
+dev,9,across from,broken,long,dev-09-2-1,2,1,ring,wall,0,0,match,is,ring,wall,The ring across from the wall [MASK] broken.
+dev,9,across from,broken,long,dev-09-2-1,2,1,ring,wall,0,1,conflict,is,ring,walls,The ring across from the walls [MASK] broken.
+dev,9,across from,broken,long,dev-09-2-1,2,1,ring,wall,1,0,conflict,are,rings,wall,The rings across from the wall [MASK] broken.
+dev,9,across from,broken,long,dev-09-2-1,2,1,ring,wall,1,1,match,are,rings,walls,The rings across from the walls [MASK] broken.
+dev,9,across from,broken,long,dev-09-3-0,3,0,chain,door,0,0,match,is,chain,door,The chain across from the door [MASK] broken.
+dev,9,across from,broken,long,dev-09-3-0,3,0,chain,door,0,1,conflict,is,chain,doors,The chain across from the doors [MASK] broken.
+dev,9,across from,broken,long,dev-09-3-0,3,0,chain,door,1,0,conflict,are,chains,door,The chains across from the door [MASK] broken.
+dev,9,across from,broken,long,dev-09-3-0,3,0,chain,door,1,1,match,are,chains,doors,The chains across from the doors [MASK] broken.
+dev,9,across from,broken,long,dev-09-3-1,3,1,book,door,0,0,match,is,book,door,The book across from the door [MASK] broken.
+dev,9,across from,broken,long,dev-09-3-1,3,1,book,door,0,1,conflict,is,book,doors,The book across from the doors [MASK] broken.
+dev,9,across from,broken,long,dev-09-3-1,3,1,book,door,1,0,conflict,are,books,door,The books across from the door [MASK] broken.
+dev,9,across from,broken,long,dev-09-3-1,3,1,book,door,1,1,match,are,books,doors,The books across from the doors [MASK] broken.
+dev,9,across from,broken,long,dev-09-4-0,4,0,map,window,0,0,match,is,map,window,The map across from the window [MASK] broken.
+dev,9,across from,broken,long,dev-09-4-0,4,0,map,window,0,1,conflict,is,map,windows,The map across from the windows [MASK] broken.
+dev,9,across from,broken,long,dev-09-4-0,4,0,map,window,1,0,conflict,are,maps,window,The maps across from the window [MASK] broken.
+dev,9,across from,broken,long,dev-09-4-0,4,0,map,window,1,1,match,are,maps,windows,The maps across from the windows [MASK] broken.
+dev,9,across from,broken,long,dev-09-4-1,4,1,cup,window,0,0,match,is,cup,window,The cup across from the window [MASK] broken.
+dev,9,across from,broken,long,dev-09-4-1,4,1,cup,window,0,1,conflict,is,cup,windows,The cup across from the windows [MASK] broken.
+dev,9,across from,broken,long,dev-09-4-1,4,1,cup,window,1,0,conflict,are,cups,window,The cups across from the window [MASK] broken.
+dev,9,across from,broken,long,dev-09-4-1,4,1,cup,window,1,1,match,are,cups,windows,The cups across from the windows [MASK] broken.
+test,0,by,old,short,test-00-0-0,0,0,rope,gate,0,0,match,is,rope,gate,The rope by the gate [MASK] old.
+test,0,by,old,short,test-00-0-0,0,0,rope,gate,0,1,conflict,is,rope,gates,The rope by the gates [MASK] old.
+test,0,by,old,short,test-00-0-0,0,0,rope,gate,1,0,conflict,are,ropes,gate,The ropes by the gate [MASK] old.
+test,0,by,old,short,test-00-0-0,0,0,rope,gate,1,1,match,are,ropes,gates,The ropes by the gates [MASK] old.
+test,0,by,old,short,test-00-0-1,0,1,cable,gate,0,0,match,is,cable,gate,The cable by the gate [MASK] old.
+test,0,by,old,short,test-00-0-1,0,1,cable,gate,0,1,conflict,is,cable,gates,The cable by the gates [MASK] old.
+test,0,by,old,short,test-00-0-1,0,1,cable,gate,1,0,conflict,are,cables,gate,The cables by the gate [MASK] old.
+test,0,by,old,short,test-00-0-1,0,1,cable,gate,1,1,match,are,cables,gates,The cables by the gates [MASK] old.
+test,0,by,old,short,test-00-1-0,1,0,ball,bridge,0,0,match,is,ball,bridge,The ball by the bridge [MASK] old.
+test,0,by,old,short,test-00-1-0,1,0,ball,bridge,0,1,conflict,is,ball,bridges,The ball by the bridges [MASK] old.
+test,0,by,old,short,test-00-1-0,1,0,ball,bridge,1,0,conflict,are,balls,bridge,The balls by the bridge [MASK] old.
+test,0,by,old,short,test-00-1-0,1,0,ball,bridge,1,1,match,are,balls,bridges,The balls by the bridges [MASK] old.
+test,0,by,old,short,test-00-1-1,1,1,bat,bridge,0,0,match,is,bat,bridge,The bat by the bridge [MASK] old.
+test,0,by,old,short,test-00-1-1,1,1,bat,bridge,0,1,conflict,is,bat,bridges,The bat by the bridges [MASK] old.
+test,0,by,old,short,test-00-1-1,1,1,bat,bridge,1,0,conflict,are,bats,bridge,The bats by the bridge [MASK] old.
+test,0,by,old,short,test-00-1-1,1,1,bat,bridge,1,1,match,are,bats,bridges,The bats by the bridges [MASK] old.
+test,0,by,old,short,test-00-2-0,2,0,bell,fence,0,0,match,is,bell,fence,The bell by the fence [MASK] old.
+test,0,by,old,short,test-00-2-0,2,0,bell,fence,0,1,conflict,is,bell,fences,The bell by the fences [MASK] old.
+test,0,by,old,short,test-00-2-0,2,0,bell,fence,1,0,conflict,are,bells,fence,The bells by the fence [MASK] old.
+test,0,by,old,short,test-00-2-0,2,0,bell,fence,1,1,match,are,bells,fences,The bells by the fences [MASK] old.
+test,0,by,old,short,test-00-2-1,2,1,drum,fence,0,0,match,is,drum,fence,The drum by the fence [MASK] old.
+test,0,by,old,short,test-00-2-1,2,1,drum,fence,0,1,conflict,is,drum,fences,The drum by the fences [MASK] old.
+test,0,by,old,short,test-00-2-1,2,1,drum,fence,1,0,conflict,are,drums,fence,The drums by the fence [MASK] old.
+test,0,by,old,short,test-00-2-1,2,1,drum,fence,1,1,match,are,drums,fences,The drums by the fences [MASK] old.
+test,0,by,old,short,test-00-3-0,3,0,mirror,tower,0,0,match,is,mirror,tower,The mirror by the tower [MASK] old.
+test,0,by,old,short,test-00-3-0,3,0,mirror,tower,0,1,conflict,is,mirror,towers,The mirror by the towers [MASK] old.
+test,0,by,old,short,test-00-3-0,3,0,mirror,tower,1,0,conflict,are,mirrors,tower,The mirrors by the tower [MASK] old.
+test,0,by,old,short,test-00-3-0,3,0,mirror,tower,1,1,match,are,mirrors,towers,The mirrors by the towers [MASK] old.
+test,0,by,old,short,test-00-3-1,3,1,picture,tower,0,0,match,is,picture,tower,The picture by the tower [MASK] old.
+test,0,by,old,short,test-00-3-1,3,1,picture,tower,0,1,conflict,is,picture,towers,The picture by the towers [MASK] old.
+test,0,by,old,short,test-00-3-1,3,1,picture,tower,1,0,conflict,are,pictures,tower,The pictures by the tower [MASK] old.
+test,0,by,old,short,test-00-3-1,3,1,picture,tower,1,1,match,are,pictures,towers,The pictures by the towers [MASK] old.
+test,0,by,old,short,test-00-4-0,4,0,card,tree,0,0,match,is,card,tree,The card by the tree [MASK] old.
+test,0,by,old,short,test-00-4-0,4,0,card,tree,0,1,conflict,is,card,trees,The card by the trees [MASK] old.
+test,0,by,old,short,test-00-4-0,4,0,card,tree,1,0,conflict,are,cards,tree,The cards by the tree [MASK] old.
+test,0,by,old,short,test-00-4-0,4,0,card,tree,1,1,match,are,cards,trees,The cards by the trees [MASK] old.
+test,0,by,old,short,test-00-4-1,4,1,ticket,tree,0,0,match,is,ticket,tree,The ticket by the tree [MASK] old.
+test,0,by,old,short,test-00-4-1,4,1,ticket,tree,0,1,conflict,is,ticket,trees,The ticket by the trees [MASK] old.
+test,0,by,old,short,test-00-4-1,4,1,ticket,tree,1,0,conflict,are,tickets,tree,The tickets by the tree [MASK] old.
+test,0,by,old,short,test-00-4-1,4,1,ticket,tree,1,1,match,are,tickets,trees,The tickets by the trees [MASK] old.
+test,1,under,missing,short,test-01-0-0,0,0,ball,gate,0,0,match,is,ball,gate,The ball under the gate [MASK] missing.
+test,1,under,missing,short,test-01-0-0,0,0,ball,gate,0,1,conflict,is,ball,gates,The ball under the gates [MASK] missing.
+test,1,under,missing,short,test-01-0-0,0,0,ball,gate,1,0,conflict,are,balls,gate,The balls under the gate [MASK] missing.
+test,1,under,missing,short,test-01-0-0,0,0,ball,gate,1,1,match,are,balls,gates,The balls under the gates [MASK] missing.
+test,1,under,missing,short,test-01-0-1,0,1,bat,gate,0,0,match,is,bat,gate,The bat under the gate [MASK] missing.
+test,1,under,missing,short,test-01-0-1,0,1,bat,gate,0,1,conflict,is,bat,gates,The bat under the gates [MASK] missing.
+test,1,under,missing,short,test-01-0-1,0,1,bat,gate,1,0,conflict,are,bats,gate,The bats under the gate [MASK] missing.
+test,1,under,missing,short,test-01-0-1,0,1,bat,gate,1,1,match,are,bats,gates,The bats under the gates [MASK] missing.
+test,1,under,missing,short,test-01-1-0,1,0,bell,bridge,0,0,match,is,bell,bridge,The bell under the bridge [MASK] missing.
+test,1,under,missing,short,test-01-1-0,1,0,bell,bridge,0,1,conflict,is,bell,bridges,The bell under the bridges [MASK] missing.
+test,1,under,missing,short,test-01-1-0,1,0,bell,bridge,1,0,conflict,are,bells,bridge,The bells under the bridge [MASK] missing.
+test,1,under,missing,short,test-01-1-0,1,0,bell,bridge,1,1,match,are,bells,bridges,The bells under the bridges [MASK] missing.
+test,1,under,missing,short,test-01-1-1,1,1,drum,bridge,0,0,match,is,drum,bridge,The drum under the bridge [MASK] missing.
+test,1,under,missing,short,test-01-1-1,1,1,drum,bridge,0,1,conflict,is,drum,bridges,The drum under the bridges [MASK] missing.
+test,1,under,missing,short,test-01-1-1,1,1,drum,bridge,1,0,conflict,are,drums,bridge,The drums under the bridge [MASK] missing.
+test,1,under,missing,short,test-01-1-1,1,1,drum,bridge,1,1,match,are,drums,bridges,The drums under the bridges [MASK] missing.
+test,1,under,missing,short,test-01-2-0,2,0,mirror,fence,0,0,match,is,mirror,fence,The mirror under the fence [MASK] missing.
+test,1,under,missing,short,test-01-2-0,2,0,mirror,fence,0,1,conflict,is,mirror,fences,The mirror under the fences [MASK] missing.
+test,1,under,missing,short,test-01-2-0,2,0,mirror,fence,1,0,conflict,are,mirrors,fence,The mirrors under the fence [MASK] missing.
+test,1,under,missing,short,test-01-2-0,2,0,mirror,fence,1,1,match,are,mirrors,fences,The mirrors under the fences [MASK] missing.
+test,1,under,missing,short,test-01-2-1,2,1,picture,fence,0,0,match,is,picture,fence,The picture under the fence [MASK] missing.
+test,1,under,missing,short,test-01-2-1,2,1,picture,fence,0,1,conflict,is,picture,fences,The picture under the fences [MASK] missing.
+test,1,under,missing,short,test-01-2-1,2,1,picture,fence,1,0,conflict,are,pictures,fence,The pictures under the fence [MASK] missing.
+test,1,under,missing,short,test-01-2-1,2,1,picture,fence,1,1,match,are,pictures,fences,The pictures under the fences [MASK] missing.
+test,1,under,missing,short,test-01-3-0,3,0,card,tower,0,0,match,is,card,tower,The card under the tower [MASK] missing.
+test,1,under,missing,short,test-01-3-0,3,0,card,tower,0,1,conflict,is,card,towers,The card under the towers [MASK] missing.
+test,1,under,missing,short,test-01-3-0,3,0,card,tower,1,0,conflict,are,cards,tower,The cards under the tower [MASK] missing.
+test,1,under,missing,short,test-01-3-0,3,0,card,tower,1,1,match,are,cards,towers,The cards under the towers [MASK] missing.
+test,1,under,missing,short,test-01-3-1,3,1,ticket,tower,0,0,match,is,ticket,tower,The ticket under the tower [MASK] missing.
+test,1,under,missing,short,test-01-3-1,3,1,ticket,tower,0,1,conflict,is,ticket,towers,The ticket under the towers [MASK] missing.
+test,1,under,missing,short,test-01-3-1,3,1,ticket,tower,1,0,conflict,are,tickets,tower,The tickets under the tower [MASK] missing.
+test,1,under,missing,short,test-01-3-1,3,1,ticket,tower,1,1,match,are,tickets,towers,The tickets under the towers [MASK] missing.
+test,1,under,missing,short,test-01-4-0,4,0,brush,tree,0,0,match,is,brush,tree,The brush under the tree [MASK] missing.
+test,1,under,missing,short,test-01-4-0,4,0,brush,tree,0,1,conflict,is,brush,trees,The brush under the trees [MASK] missing.
+test,1,under,missing,short,test-01-4-0,4,0,brush,tree,1,0,conflict,are,brushes,tree,The brushes under the tree [MASK] missing.
+test,1,under,missing,short,test-01-4-0,4,0,brush,tree,1,1,match,are,brushes,trees,The brushes under the trees [MASK] missing.
+test,1,under,missing,short,test-01-4-1,4,1,shoe,tree,0,0,match,is,shoe,tree,The shoe under the tree [MASK] missing.
+test,1,under,missing,short,test-01-4-1,4,1,shoe,tree,0,1,conflict,is,shoe,trees,The shoe under the trees [MASK] missing.
+test,1,under,missing,short,test-01-4-1,4,1,shoe,tree,1,0,conflict,are,shoes,tree,The shoes under the tree [MASK] missing.
+test,1,under,missing,short,test-01-4-1,4,1,shoe,tree,1,1,match,are,shoes,trees,The shoes under the trees [MASK] missing.
+test,2,above,visible,short,test-02-0-0,0,0,bell,gate,0,0,match,is,bell,gate,The bell above the gate [MASK] visible.
+test,2,above,visible,short,test-02-0-0,0,0,bell,gate,0,1,conflict,is,bell,gates,The bell above the gates [MASK] visible.
+test,2,above,visible,short,test-02-0-0,0,0,bell,gate,1,0,conflict,are,bells,gate,The bells above the gate [MASK] visible.
+test,2,above,visible,short,test-02-0-0,0,0,bell,gate,1,1,match,are,bells,gates,The bells above the gates [MASK] visible.
+test,2,above,visible,short,test-02-0-1,0,1,drum,gate,0,0,match,is,drum,gate,The drum above the gate [MASK] visible.
+test,2,above,visible,short,test-02-0-1,0,1,drum,gate,0,1,conflict,is,drum,gates,The drum above the gates [MASK] visible.
+test,2,above,visible,short,test-02-0-1,0,1,drum,gate,1,0,conflict,are,drums,gate,The drums above the gate [MASK] visible.
+test,2,above,visible,short,test-02-0-1,0,1,drum,gate,1,1,match,are,drums,gates,The drums above the gates [MASK] visible.
+test,2,above,visible,short,test-02-1-0,1,0,mirror,bridge,0,0,match,is,mirror,bridge,The mirror above the bridge [MASK] visible.
+test,2,above,visible,short,test-02-1-0,1,0,mirror,bridge,0,1,conflict,is,mirror,bridges,The mirror above the bridges [MASK] visible.
+test,2,above,visible,short,test-02-1-0,1,0,mirror,bridge,1,0,conflict,are,mirrors,bridge,The mirrors above the bridge [MASK] visible.
+test,2,above,visible,short,test-02-1-0,1,0,mirror,bridge,1,1,match,are,mirrors,bridges,The mirrors above the bridges [MASK] visible.
+test,2,above,visible,short,test-02-1-1,1,1,picture,bridge,0,0,match,is,picture,bridge,The picture above the bridge [MASK] visible.
+test,2,above,visible,short,test-02-1-1,1,1,picture,bridge,0,1,conflict,is,picture,bridges,The picture above the bridges [MASK] visible.
+test,2,above,visible,short,test-02-1-1,1,1,picture,bridge,1,0,conflict,are,pictures,bridge,The pictures above the bridge [MASK] visible.
+test,2,above,visible,short,test-02-1-1,1,1,picture,bridge,1,1,match,are,pictures,bridges,The pictures above the bridges [MASK] visible.
+test,2,above,visible,short,test-02-2-0,2,0,card,fence,0,0,match,is,card,fence,The card above the fence [MASK] visible.
+test,2,above,visible,short,test-02-2-0,2,0,card,fence,0,1,conflict,is,card,fences,The card above the fences [MASK] visible.
+test,2,above,visible,short,test-02-2-0,2,0,card,fence,1,0,conflict,are,cards,fence,The cards above the fence [MASK] visible.
+test,2,above,visible,short,test-02-2-0,2,0,card,fence,1,1,match,are,cards,fences,The cards above the fences [MASK] visible.
+test,2,above,visible,short,test-02-2-1,2,1,ticket,fence,0,0,match,is,ticket,fence,The ticket above the fence [MASK] visible.
+test,2,above,visible,short,test-02-2-1,2,1,ticket,fence,0,1,conflict,is,ticket,fences,The ticket above the fences [MASK] visible.
+test,2,above,visible,short,test-02-2-1,2,1,ticket,fence,1,0,conflict,are,tickets,fence,The tickets above the fence [MASK] visible.
+test,2,above,visible,short,test-02-2-1,2,1,ticket,fence,1,1,match,are,tickets,fences,The tickets above the fences [MASK] visible.
+test,2,above,visible,short,test-02-3-0,3,0,brush,tower,0,0,match,is,brush,tower,The brush above the tower [MASK] visible.
+test,2,above,visible,short,test-02-3-0,3,0,brush,tower,0,1,conflict,is,brush,towers,The brush above the towers [MASK] visible.
+test,2,above,visible,short,test-02-3-0,3,0,brush,tower,1,0,conflict,are,brushes,tower,The brushes above the tower [MASK] visible.
+test,2,above,visible,short,test-02-3-0,3,0,brush,tower,1,1,match,are,brushes,towers,The brushes above the towers [MASK] visible.
+test,2,above,visible,short,test-02-3-1,3,1,shoe,tower,0,0,match,is,shoe,tower,The shoe above the tower [MASK] visible.
+test,2,above,visible,short,test-02-3-1,3,1,shoe,tower,0,1,conflict,is,shoe,towers,The shoe above the towers [MASK] visible.
+test,2,above,visible,short,test-02-3-1,3,1,shoe,tower,1,0,conflict,are,shoes,tower,The shoes above the tower [MASK] visible.
+test,2,above,visible,short,test-02-3-1,3,1,shoe,tower,1,1,match,are,shoes,towers,The shoes above the towers [MASK] visible.
+test,2,above,visible,short,test-02-4-0,4,0,boot,tree,0,0,match,is,boot,tree,The boot above the tree [MASK] visible.
+test,2,above,visible,short,test-02-4-0,4,0,boot,tree,0,1,conflict,is,boot,trees,The boot above the trees [MASK] visible.
+test,2,above,visible,short,test-02-4-0,4,0,boot,tree,1,0,conflict,are,boots,tree,The boots above the tree [MASK] visible.
+test,2,above,visible,short,test-02-4-0,4,0,boot,tree,1,1,match,are,boots,trees,The boots above the trees [MASK] visible.
+test,2,above,visible,short,test-02-4-1,4,1,hat,tree,0,0,match,is,hat,tree,The hat above the tree [MASK] visible.
+test,2,above,visible,short,test-02-4-1,4,1,hat,tree,0,1,conflict,is,hat,trees,The hat above the trees [MASK] visible.
+test,2,above,visible,short,test-02-4-1,4,1,hat,tree,1,0,conflict,are,hats,tree,The hats above the tree [MASK] visible.
+test,2,above,visible,short,test-02-4-1,4,1,hat,tree,1,1,match,are,hats,trees,The hats above the trees [MASK] visible.
+test,3,outside,dirty,short,test-03-0-0,0,0,mirror,gate,0,0,match,is,mirror,gate,The mirror outside the gate [MASK] dirty.
+test,3,outside,dirty,short,test-03-0-0,0,0,mirror,gate,0,1,conflict,is,mirror,gates,The mirror outside the gates [MASK] dirty.
+test,3,outside,dirty,short,test-03-0-0,0,0,mirror,gate,1,0,conflict,are,mirrors,gate,The mirrors outside the gate [MASK] dirty.
+test,3,outside,dirty,short,test-03-0-0,0,0,mirror,gate,1,1,match,are,mirrors,gates,The mirrors outside the gates [MASK] dirty.
+test,3,outside,dirty,short,test-03-0-1,0,1,picture,gate,0,0,match,is,picture,gate,The picture outside the gate [MASK] dirty.
+test,3,outside,dirty,short,test-03-0-1,0,1,picture,gate,0,1,conflict,is,picture,gates,The picture outside the gates [MASK] dirty.
+test,3,outside,dirty,short,test-03-0-1,0,1,picture,gate,1,0,conflict,are,pictures,gate,The pictures outside the gate [MASK] dirty.
+test,3,outside,dirty,short,test-03-0-1,0,1,picture,gate,1,1,match,are,pictures,gates,The pictures outside the gates [MASK] dirty.
+test,3,outside,dirty,short,test-03-1-0,1,0,card,bridge,0,0,match,is,card,bridge,The card outside the bridge [MASK] dirty.
+test,3,outside,dirty,short,test-03-1-0,1,0,card,bridge,0,1,conflict,is,card,bridges,The card outside the bridges [MASK] dirty.
+test,3,outside,dirty,short,test-03-1-0,1,0,card,bridge,1,0,conflict,are,cards,bridge,The cards outside the bridge [MASK] dirty.
+test,3,outside,dirty,short,test-03-1-0,1,0,card,bridge,1,1,match,are,cards,bridges,The cards outside the bridges [MASK] dirty.
+test,3,outside,dirty,short,test-03-1-1,1,1,ticket,bridge,0,0,match,is,ticket,bridge,The ticket outside the bridge [MASK] dirty.
+test,3,outside,dirty,short,test-03-1-1,1,1,ticket,bridge,0,1,conflict,is,ticket,bridges,The ticket outside the bridges [MASK] dirty.
+test,3,outside,dirty,short,test-03-1-1,1,1,ticket,bridge,1,0,conflict,are,tickets,bridge,The tickets outside the bridge [MASK] dirty.
+test,3,outside,dirty,short,test-03-1-1,1,1,ticket,bridge,1,1,match,are,tickets,bridges,The tickets outside the bridges [MASK] dirty.
+test,3,outside,dirty,short,test-03-2-0,2,0,brush,fence,0,0,match,is,brush,fence,The brush outside the fence [MASK] dirty.
+test,3,outside,dirty,short,test-03-2-0,2,0,brush,fence,0,1,conflict,is,brush,fences,The brush outside the fences [MASK] dirty.
+test,3,outside,dirty,short,test-03-2-0,2,0,brush,fence,1,0,conflict,are,brushes,fence,The brushes outside the fence [MASK] dirty.
+test,3,outside,dirty,short,test-03-2-0,2,0,brush,fence,1,1,match,are,brushes,fences,The brushes outside the fences [MASK] dirty.
+test,3,outside,dirty,short,test-03-2-1,2,1,shoe,fence,0,0,match,is,shoe,fence,The shoe outside the fence [MASK] dirty.
+test,3,outside,dirty,short,test-03-2-1,2,1,shoe,fence,0,1,conflict,is,shoe,fences,The shoe outside the fences [MASK] dirty.
+test,3,outside,dirty,short,test-03-2-1,2,1,shoe,fence,1,0,conflict,are,shoes,fence,The shoes outside the fence [MASK] dirty.
+test,3,outside,dirty,short,test-03-2-1,2,1,shoe,fence,1,1,match,are,shoes,fences,The shoes outside the fences [MASK] dirty.
+test,3,outside,dirty,short,test-03-3-0,3,0,boot,tower,0,0,match,is,boot,tower,The boot outside the tower [MASK] dirty.
+test,3,outside,dirty,short,test-03-3-0,3,0,boot,tower,0,1,conflict,is,boot,towers,The boot outside the towers [MASK] dirty.
+test,3,outside,dirty,short,test-03-3-0,3,0,boot,tower,1,0,conflict,are,boots,tower,The boots outside the tower [MASK] dirty.
+test,3,outside,dirty,short,test-03-3-0,3,0,boot,tower,1,1,match,are,boots,towers,The boots outside the towers [MASK] dirty.
+test,3,outside,dirty,short,test-03-3-1,3,1,hat,tower,0,0,match,is,hat,tower,The hat outside the tower [MASK] dirty.
+test,3,outside,dirty,short,test-03-3-1,3,1,hat,tower,0,1,conflict,is,hat,towers,The hat outside the towers [MASK] dirty.
+test,3,outside,dirty,short,test-03-3-1,3,1,hat,tower,1,0,conflict,are,hats,tower,The hats outside the tower [MASK] dirty.
+test,3,outside,dirty,short,test-03-3-1,3,1,hat,tower,1,1,match,are,hats,towers,The hats outside the towers [MASK] dirty.
+test,3,outside,dirty,short,test-03-4-0,4,0,flag,tree,0,0,match,is,flag,tree,The flag outside the tree [MASK] dirty.
+test,3,outside,dirty,short,test-03-4-0,4,0,flag,tree,0,1,conflict,is,flag,trees,The flag outside the trees [MASK] dirty.
+test,3,outside,dirty,short,test-03-4-0,4,0,flag,tree,1,0,conflict,are,flags,tree,The flags outside the tree [MASK] dirty.
+test,3,outside,dirty,short,test-03-4-0,4,0,flag,tree,1,1,match,are,flags,trees,The flags outside the trees [MASK] dirty.
+test,3,outside,dirty,short,test-03-4-1,4,1,sign,tree,0,0,match,is,sign,tree,The sign outside the tree [MASK] dirty.
+test,3,outside,dirty,short,test-03-4-1,4,1,sign,tree,0,1,conflict,is,sign,trees,The sign outside the trees [MASK] dirty.
+test,3,outside,dirty,short,test-03-4-1,4,1,sign,tree,1,0,conflict,are,signs,tree,The signs outside the tree [MASK] dirty.
+test,3,outside,dirty,short,test-03-4-1,4,1,sign,tree,1,1,match,are,signs,trees,The signs outside the trees [MASK] dirty.
+test,4,past,clean,short,test-04-0-0,0,0,card,gate,0,0,match,is,card,gate,The card past the gate [MASK] clean.
+test,4,past,clean,short,test-04-0-0,0,0,card,gate,0,1,conflict,is,card,gates,The card past the gates [MASK] clean.
+test,4,past,clean,short,test-04-0-0,0,0,card,gate,1,0,conflict,are,cards,gate,The cards past the gate [MASK] clean.
+test,4,past,clean,short,test-04-0-0,0,0,card,gate,1,1,match,are,cards,gates,The cards past the gates [MASK] clean.
+test,4,past,clean,short,test-04-0-1,0,1,ticket,gate,0,0,match,is,ticket,gate,The ticket past the gate [MASK] clean.
+test,4,past,clean,short,test-04-0-1,0,1,ticket,gate,0,1,conflict,is,ticket,gates,The ticket past the gates [MASK] clean.
+test,4,past,clean,short,test-04-0-1,0,1,ticket,gate,1,0,conflict,are,tickets,gate,The tickets past the gate [MASK] clean.
+test,4,past,clean,short,test-04-0-1,0,1,ticket,gate,1,1,match,are,tickets,gates,The tickets past the gates [MASK] clean.
+test,4,past,clean,short,test-04-1-0,1,0,brush,bridge,0,0,match,is,brush,bridge,The brush past the bridge [MASK] clean.
+test,4,past,clean,short,test-04-1-0,1,0,brush,bridge,0,1,conflict,is,brush,bridges,The brush past the bridges [MASK] clean.
+test,4,past,clean,short,test-04-1-0,1,0,brush,bridge,1,0,conflict,are,brushes,bridge,The brushes past the bridge [MASK] clean.
+test,4,past,clean,short,test-04-1-0,1,0,brush,bridge,1,1,match,are,brushes,bridges,The brushes past the bridges [MASK] clean.
+test,4,past,clean,short,test-04-1-1,1,1,shoe,bridge,0,0,match,is,shoe,bridge,The shoe past the bridge [MASK] clean.
+test,4,past,clean,short,test-04-1-1,1,1,shoe,bridge,0,1,conflict,is,shoe,bridges,The shoe past the bridges [MASK] clean.
+test,4,past,clean,short,test-04-1-1,1,1,shoe,bridge,1,0,conflict,are,shoes,bridge,The shoes past the bridge [MASK] clean.
+test,4,past,clean,short,test-04-1-1,1,1,shoe,bridge,1,1,match,are,shoes,bridges,The shoes past the bridges [MASK] clean.
+test,4,past,clean,short,test-04-2-0,2,0,boot,fence,0,0,match,is,boot,fence,The boot past the fence [MASK] clean.
+test,4,past,clean,short,test-04-2-0,2,0,boot,fence,0,1,conflict,is,boot,fences,The boot past the fences [MASK] clean.
+test,4,past,clean,short,test-04-2-0,2,0,boot,fence,1,0,conflict,are,boots,fence,The boots past the fence [MASK] clean.
+test,4,past,clean,short,test-04-2-0,2,0,boot,fence,1,1,match,are,boots,fences,The boots past the fences [MASK] clean.
+test,4,past,clean,short,test-04-2-1,2,1,hat,fence,0,0,match,is,hat,fence,The hat past the fence [MASK] clean.
+test,4,past,clean,short,test-04-2-1,2,1,hat,fence,0,1,conflict,is,hat,fences,The hat past the fences [MASK] clean.
+test,4,past,clean,short,test-04-2-1,2,1,hat,fence,1,0,conflict,are,hats,fence,The hats past the fence [MASK] clean.
+test,4,past,clean,short,test-04-2-1,2,1,hat,fence,1,1,match,are,hats,fences,The hats past the fences [MASK] clean.
+test,4,past,clean,short,test-04-3-0,3,0,flag,tower,0,0,match,is,flag,tower,The flag past the tower [MASK] clean.
+test,4,past,clean,short,test-04-3-0,3,0,flag,tower,0,1,conflict,is,flag,towers,The flag past the towers [MASK] clean.
+test,4,past,clean,short,test-04-3-0,3,0,flag,tower,1,0,conflict,are,flags,tower,The flags past the tower [MASK] clean.
+test,4,past,clean,short,test-04-3-0,3,0,flag,tower,1,1,match,are,flags,towers,The flags past the towers [MASK] clean.
+test,4,past,clean,short,test-04-3-1,3,1,sign,tower,0,0,match,is,sign,tower,The sign past the tower [MASK] clean.
+test,4,past,clean,short,test-04-3-1,3,1,sign,tower,0,1,conflict,is,sign,towers,The sign past the towers [MASK] clean.
+test,4,past,clean,short,test-04-3-1,3,1,sign,tower,1,0,conflict,are,signs,tower,The signs past the tower [MASK] clean.
+test,4,past,clean,short,test-04-3-1,3,1,sign,tower,1,1,match,are,signs,towers,The signs past the towers [MASK] clean.
+test,4,past,clean,short,test-04-4-0,4,0,blanket,tree,0,0,match,is,blanket,tree,The blanket past the tree [MASK] clean.
+test,4,past,clean,short,test-04-4-0,4,0,blanket,tree,0,1,conflict,is,blanket,trees,The blanket past the trees [MASK] clean.
+test,4,past,clean,short,test-04-4-0,4,0,blanket,tree,1,0,conflict,are,blankets,tree,The blankets past the tree [MASK] clean.
+test,4,past,clean,short,test-04-4-0,4,0,blanket,tree,1,1,match,are,blankets,trees,The blankets past the trees [MASK] clean.
+test,4,past,clean,short,test-04-4-1,4,1,pillow,tree,0,0,match,is,pillow,tree,The pillow past the tree [MASK] clean.
+test,4,past,clean,short,test-04-4-1,4,1,pillow,tree,0,1,conflict,is,pillow,trees,The pillow past the trees [MASK] clean.
+test,4,past,clean,short,test-04-4-1,4,1,pillow,tree,1,0,conflict,are,pillows,tree,The pillows past the tree [MASK] clean.
+test,4,past,clean,short,test-04-4-1,4,1,pillow,tree,1,1,match,are,pillows,trees,The pillows past the trees [MASK] clean.
+test,5,right beside,broken,long,test-05-0-0,0,0,brush,gate,0,0,match,is,brush,gate,The brush right beside the gate [MASK] broken.
+test,5,right beside,broken,long,test-05-0-0,0,0,brush,gate,0,1,conflict,is,brush,gates,The brush right beside the gates [MASK] broken.
+test,5,right beside,broken,long,test-05-0-0,0,0,brush,gate,1,0,conflict,are,brushes,gate,The brushes right beside the gate [MASK] broken.
+test,5,right beside,broken,long,test-05-0-0,0,0,brush,gate,1,1,match,are,brushes,gates,The brushes right beside the gates [MASK] broken.
+test,5,right beside,broken,long,test-05-0-1,0,1,shoe,gate,0,0,match,is,shoe,gate,The shoe right beside the gate [MASK] broken.
+test,5,right beside,broken,long,test-05-0-1,0,1,shoe,gate,0,1,conflict,is,shoe,gates,The shoe right beside the gates [MASK] broken.
+test,5,right beside,broken,long,test-05-0-1,0,1,shoe,gate,1,0,conflict,are,shoes,gate,The shoes right beside the gate [MASK] broken.
+test,5,right beside,broken,long,test-05-0-1,0,1,shoe,gate,1,1,match,are,shoes,gates,The shoes right beside the gates [MASK] broken.
+test,5,right beside,broken,long,test-05-1-0,1,0,boot,bridge,0,0,match,is,boot,bridge,The boot right beside the bridge [MASK] broken.
+test,5,right beside,broken,long,test-05-1-0,1,0,boot,bridge,0,1,conflict,is,boot,bridges,The boot right beside the bridges [MASK] broken.
+test,5,right beside,broken,long,test-05-1-0,1,0,boot,bridge,1,0,conflict,are,boots,bridge,The boots right beside the bridge [MASK] broken.
+test,5,right beside,broken,long,test-05-1-0,1,0,boot,bridge,1,1,match,are,boots,bridges,The boots right beside the bridges [MASK] broken.
+test,5,right beside,broken,long,test-05-1-1,1,1,hat,bridge,0,0,match,is,hat,bridge,The hat right beside the bridge [MASK] broken.
+test,5,right beside,broken,long,test-05-1-1,1,1,hat,bridge,0,1,conflict,is,hat,bridges,The hat right beside the bridges [MASK] broken.
+test,5,right beside,broken,long,test-05-1-1,1,1,hat,bridge,1,0,conflict,are,hats,bridge,The hats right beside the bridge [MASK] broken.
+test,5,right beside,broken,long,test-05-1-1,1,1,hat,bridge,1,1,match,are,hats,bridges,The hats right beside the bridges [MASK] broken.
+test,5,right beside,broken,long,test-05-2-0,2,0,flag,fence,0,0,match,is,flag,fence,The flag right beside the fence [MASK] broken.
+test,5,right beside,broken,long,test-05-2-0,2,0,flag,fence,0,1,conflict,is,flag,fences,The flag right beside the fences [MASK] broken.
+test,5,right beside,broken,long,test-05-2-0,2,0,flag,fence,1,0,conflict,are,flags,fence,The flags right beside the fence [MASK] broken.
+test,5,right beside,broken,long,test-05-2-0,2,0,flag,fence,1,1,match,are,flags,fences,The flags right beside the fences [MASK] broken.
+test,5,right beside,broken,long,test-05-2-1,2,1,sign,fence,0,0,match,is,sign,fence,The sign right beside the fence [MASK] broken.
+test,5,right beside,broken,long,test-05-2-1,2,1,sign,fence,0,1,conflict,is,sign,fences,The sign right beside the fences [MASK] broken.
+test,5,right beside,broken,long,test-05-2-1,2,1,sign,fence,1,0,conflict,are,signs,fence,The signs right beside the fence [MASK] broken.
+test,5,right beside,broken,long,test-05-2-1,2,1,sign,fence,1,1,match,are,signs,fences,The signs right beside the fences [MASK] broken.
+test,5,right beside,broken,long,test-05-3-0,3,0,blanket,tower,0,0,match,is,blanket,tower,The blanket right beside the tower [MASK] broken.
+test,5,right beside,broken,long,test-05-3-0,3,0,blanket,tower,0,1,conflict,is,blanket,towers,The blanket right beside the towers [MASK] broken.
+test,5,right beside,broken,long,test-05-3-0,3,0,blanket,tower,1,0,conflict,are,blankets,tower,The blankets right beside the tower [MASK] broken.
+test,5,right beside,broken,long,test-05-3-0,3,0,blanket,tower,1,1,match,are,blankets,towers,The blankets right beside the towers [MASK] broken.
+test,5,right beside,broken,long,test-05-3-1,3,1,pillow,tower,0,0,match,is,pillow,tower,The pillow right beside the tower [MASK] broken.
+test,5,right beside,broken,long,test-05-3-1,3,1,pillow,tower,0,1,conflict,is,pillow,towers,The pillow right beside the towers [MASK] broken.
+test,5,right beside,broken,long,test-05-3-1,3,1,pillow,tower,1,0,conflict,are,pillows,tower,The pillows right beside the tower [MASK] broken.
+test,5,right beside,broken,long,test-05-3-1,3,1,pillow,tower,1,1,match,are,pillows,towers,The pillows right beside the towers [MASK] broken.
+test,5,right beside,broken,long,test-05-4-0,4,0,towel,tree,0,0,match,is,towel,tree,The towel right beside the tree [MASK] broken.
+test,5,right beside,broken,long,test-05-4-0,4,0,towel,tree,0,1,conflict,is,towel,trees,The towel right beside the trees [MASK] broken.
+test,5,right beside,broken,long,test-05-4-0,4,0,towel,tree,1,0,conflict,are,towels,tree,The towels right beside the tree [MASK] broken.
+test,5,right beside,broken,long,test-05-4-0,4,0,towel,tree,1,1,match,are,towels,trees,The towels right beside the trees [MASK] broken.
+test,5,right beside,broken,long,test-05-4-1,4,1,jacket,tree,0,0,match,is,jacket,tree,The jacket right beside the tree [MASK] broken.
+test,5,right beside,broken,long,test-05-4-1,4,1,jacket,tree,0,1,conflict,is,jacket,trees,The jacket right beside the trees [MASK] broken.
+test,5,right beside,broken,long,test-05-4-1,4,1,jacket,tree,1,0,conflict,are,jackets,tree,The jackets right beside the tree [MASK] broken.
+test,5,right beside,broken,long,test-05-4-1,4,1,jacket,tree,1,1,match,are,jackets,trees,The jackets right beside the trees [MASK] broken.
+test,6,just behind,damaged,long,test-06-0-0,0,0,boot,gate,0,0,match,is,boot,gate,The boot just behind the gate [MASK] damaged.
+test,6,just behind,damaged,long,test-06-0-0,0,0,boot,gate,0,1,conflict,is,boot,gates,The boot just behind the gates [MASK] damaged.
+test,6,just behind,damaged,long,test-06-0-0,0,0,boot,gate,1,0,conflict,are,boots,gate,The boots just behind the gate [MASK] damaged.
+test,6,just behind,damaged,long,test-06-0-0,0,0,boot,gate,1,1,match,are,boots,gates,The boots just behind the gates [MASK] damaged.
+test,6,just behind,damaged,long,test-06-0-1,0,1,hat,gate,0,0,match,is,hat,gate,The hat just behind the gate [MASK] damaged.
+test,6,just behind,damaged,long,test-06-0-1,0,1,hat,gate,0,1,conflict,is,hat,gates,The hat just behind the gates [MASK] damaged.
+test,6,just behind,damaged,long,test-06-0-1,0,1,hat,gate,1,0,conflict,are,hats,gate,The hats just behind the gate [MASK] damaged.
+test,6,just behind,damaged,long,test-06-0-1,0,1,hat,gate,1,1,match,are,hats,gates,The hats just behind the gates [MASK] damaged.
+test,6,just behind,damaged,long,test-06-1-0,1,0,flag,bridge,0,0,match,is,flag,bridge,The flag just behind the bridge [MASK] damaged.
+test,6,just behind,damaged,long,test-06-1-0,1,0,flag,bridge,0,1,conflict,is,flag,bridges,The flag just behind the bridges [MASK] damaged.
+test,6,just behind,damaged,long,test-06-1-0,1,0,flag,bridge,1,0,conflict,are,flags,bridge,The flags just behind the bridge [MASK] damaged.
+test,6,just behind,damaged,long,test-06-1-0,1,0,flag,bridge,1,1,match,are,flags,bridges,The flags just behind the bridges [MASK] damaged.
+test,6,just behind,damaged,long,test-06-1-1,1,1,sign,bridge,0,0,match,is,sign,bridge,The sign just behind the bridge [MASK] damaged.
+test,6,just behind,damaged,long,test-06-1-1,1,1,sign,bridge,0,1,conflict,is,sign,bridges,The sign just behind the bridges [MASK] damaged.
+test,6,just behind,damaged,long,test-06-1-1,1,1,sign,bridge,1,0,conflict,are,signs,bridge,The signs just behind the bridge [MASK] damaged.
+test,6,just behind,damaged,long,test-06-1-1,1,1,sign,bridge,1,1,match,are,signs,bridges,The signs just behind the bridges [MASK] damaged.
+test,6,just behind,damaged,long,test-06-2-0,2,0,blanket,fence,0,0,match,is,blanket,fence,The blanket just behind the fence [MASK] damaged.
+test,6,just behind,damaged,long,test-06-2-0,2,0,blanket,fence,0,1,conflict,is,blanket,fences,The blanket just behind the fences [MASK] damaged.
+test,6,just behind,damaged,long,test-06-2-0,2,0,blanket,fence,1,0,conflict,are,blankets,fence,The blankets just behind the fence [MASK] damaged.
+test,6,just behind,damaged,long,test-06-2-0,2,0,blanket,fence,1,1,match,are,blankets,fences,The blankets just behind the fences [MASK] damaged.
+test,6,just behind,damaged,long,test-06-2-1,2,1,pillow,fence,0,0,match,is,pillow,fence,The pillow just behind the fence [MASK] damaged.
+test,6,just behind,damaged,long,test-06-2-1,2,1,pillow,fence,0,1,conflict,is,pillow,fences,The pillow just behind the fences [MASK] damaged.
+test,6,just behind,damaged,long,test-06-2-1,2,1,pillow,fence,1,0,conflict,are,pillows,fence,The pillows just behind the fence [MASK] damaged.
+test,6,just behind,damaged,long,test-06-2-1,2,1,pillow,fence,1,1,match,are,pillows,fences,The pillows just behind the fences [MASK] damaged.
+test,6,just behind,damaged,long,test-06-3-0,3,0,towel,tower,0,0,match,is,towel,tower,The towel just behind the tower [MASK] damaged.
+test,6,just behind,damaged,long,test-06-3-0,3,0,towel,tower,0,1,conflict,is,towel,towers,The towel just behind the towers [MASK] damaged.
+test,6,just behind,damaged,long,test-06-3-0,3,0,towel,tower,1,0,conflict,are,towels,tower,The towels just behind the tower [MASK] damaged.
+test,6,just behind,damaged,long,test-06-3-0,3,0,towel,tower,1,1,match,are,towels,towers,The towels just behind the towers [MASK] damaged.
+test,6,just behind,damaged,long,test-06-3-1,3,1,jacket,tower,0,0,match,is,jacket,tower,The jacket just behind the tower [MASK] damaged.
+test,6,just behind,damaged,long,test-06-3-1,3,1,jacket,tower,0,1,conflict,is,jacket,towers,The jacket just behind the towers [MASK] damaged.
+test,6,just behind,damaged,long,test-06-3-1,3,1,jacket,tower,1,0,conflict,are,jackets,tower,The jackets just behind the tower [MASK] damaged.
+test,6,just behind,damaged,long,test-06-3-1,3,1,jacket,tower,1,1,match,are,jackets,towers,The jackets just behind the towers [MASK] damaged.
+test,6,just behind,damaged,long,test-06-4-0,4,0,rope,tree,0,0,match,is,rope,tree,The rope just behind the tree [MASK] damaged.
+test,6,just behind,damaged,long,test-06-4-0,4,0,rope,tree,0,1,conflict,is,rope,trees,The rope just behind the trees [MASK] damaged.
+test,6,just behind,damaged,long,test-06-4-0,4,0,rope,tree,1,0,conflict,are,ropes,tree,The ropes just behind the tree [MASK] damaged.
+test,6,just behind,damaged,long,test-06-4-0,4,0,rope,tree,1,1,match,are,ropes,trees,The ropes just behind the trees [MASK] damaged.
+test,6,just behind,damaged,long,test-06-4-1,4,1,cable,tree,0,0,match,is,cable,tree,The cable just behind the tree [MASK] damaged.
+test,6,just behind,damaged,long,test-06-4-1,4,1,cable,tree,0,1,conflict,is,cable,trees,The cable just behind the trees [MASK] damaged.
+test,6,just behind,damaged,long,test-06-4-1,4,1,cable,tree,1,0,conflict,are,cables,tree,The cables just behind the tree [MASK] damaged.
+test,6,just behind,damaged,long,test-06-4-1,4,1,cable,tree,1,1,match,are,cables,trees,The cables just behind the trees [MASK] damaged.
+test,7,far from,new,long,test-07-0-0,0,0,flag,gate,0,0,match,is,flag,gate,The flag far from the gate [MASK] new.
+test,7,far from,new,long,test-07-0-0,0,0,flag,gate,0,1,conflict,is,flag,gates,The flag far from the gates [MASK] new.
+test,7,far from,new,long,test-07-0-0,0,0,flag,gate,1,0,conflict,are,flags,gate,The flags far from the gate [MASK] new.
+test,7,far from,new,long,test-07-0-0,0,0,flag,gate,1,1,match,are,flags,gates,The flags far from the gates [MASK] new.
+test,7,far from,new,long,test-07-0-1,0,1,sign,gate,0,0,match,is,sign,gate,The sign far from the gate [MASK] new.
+test,7,far from,new,long,test-07-0-1,0,1,sign,gate,0,1,conflict,is,sign,gates,The sign far from the gates [MASK] new.
+test,7,far from,new,long,test-07-0-1,0,1,sign,gate,1,0,conflict,are,signs,gate,The signs far from the gate [MASK] new.
+test,7,far from,new,long,test-07-0-1,0,1,sign,gate,1,1,match,are,signs,gates,The signs far from the gates [MASK] new.
+test,7,far from,new,long,test-07-1-0,1,0,blanket,bridge,0,0,match,is,blanket,bridge,The blanket far from the bridge [MASK] new.
+test,7,far from,new,long,test-07-1-0,1,0,blanket,bridge,0,1,conflict,is,blanket,bridges,The blanket far from the bridges [MASK] new.
+test,7,far from,new,long,test-07-1-0,1,0,blanket,bridge,1,0,conflict,are,blankets,bridge,The blankets far from the bridge [MASK] new.
+test,7,far from,new,long,test-07-1-0,1,0,blanket,bridge,1,1,match,are,blankets,bridges,The blankets far from the bridges [MASK] new.
+test,7,far from,new,long,test-07-1-1,1,1,pillow,bridge,0,0,match,is,pillow,bridge,The pillow far from the bridge [MASK] new.
+test,7,far from,new,long,test-07-1-1,1,1,pillow,bridge,0,1,conflict,is,pillow,bridges,The pillow far from the bridges [MASK] new.
+test,7,far from,new,long,test-07-1-1,1,1,pillow,bridge,1,0,conflict,are,pillows,bridge,The pillows far from the bridge [MASK] new.
+test,7,far from,new,long,test-07-1-1,1,1,pillow,bridge,1,1,match,are,pillows,bridges,The pillows far from the bridges [MASK] new.
+test,7,far from,new,long,test-07-2-0,2,0,towel,fence,0,0,match,is,towel,fence,The towel far from the fence [MASK] new.
+test,7,far from,new,long,test-07-2-0,2,0,towel,fence,0,1,conflict,is,towel,fences,The towel far from the fences [MASK] new.
+test,7,far from,new,long,test-07-2-0,2,0,towel,fence,1,0,conflict,are,towels,fence,The towels far from the fence [MASK] new.
+test,7,far from,new,long,test-07-2-0,2,0,towel,fence,1,1,match,are,towels,fences,The towels far from the fences [MASK] new.
+test,7,far from,new,long,test-07-2-1,2,1,jacket,fence,0,0,match,is,jacket,fence,The jacket far from the fence [MASK] new.
+test,7,far from,new,long,test-07-2-1,2,1,jacket,fence,0,1,conflict,is,jacket,fences,The jacket far from the fences [MASK] new.
+test,7,far from,new,long,test-07-2-1,2,1,jacket,fence,1,0,conflict,are,jackets,fence,The jackets far from the fence [MASK] new.
+test,7,far from,new,long,test-07-2-1,2,1,jacket,fence,1,1,match,are,jackets,fences,The jackets far from the fences [MASK] new.
+test,7,far from,new,long,test-07-3-0,3,0,rope,tower,0,0,match,is,rope,tower,The rope far from the tower [MASK] new.
+test,7,far from,new,long,test-07-3-0,3,0,rope,tower,0,1,conflict,is,rope,towers,The rope far from the towers [MASK] new.
+test,7,far from,new,long,test-07-3-0,3,0,rope,tower,1,0,conflict,are,ropes,tower,The ropes far from the tower [MASK] new.
+test,7,far from,new,long,test-07-3-0,3,0,rope,tower,1,1,match,are,ropes,towers,The ropes far from the towers [MASK] new.
+test,7,far from,new,long,test-07-3-1,3,1,cable,tower,0,0,match,is,cable,tower,The cable far from the tower [MASK] new.
+test,7,far from,new,long,test-07-3-1,3,1,cable,tower,0,1,conflict,is,cable,towers,The cable far from the towers [MASK] new.
+test,7,far from,new,long,test-07-3-1,3,1,cable,tower,1,0,conflict,are,cables,tower,The cables far from the tower [MASK] new.
+test,7,far from,new,long,test-07-3-1,3,1,cable,tower,1,1,match,are,cables,towers,The cables far from the towers [MASK] new.
+test,7,far from,new,long,test-07-4-0,4,0,ball,tree,0,0,match,is,ball,tree,The ball far from the tree [MASK] new.
+test,7,far from,new,long,test-07-4-0,4,0,ball,tree,0,1,conflict,is,ball,trees,The ball far from the trees [MASK] new.
+test,7,far from,new,long,test-07-4-0,4,0,ball,tree,1,0,conflict,are,balls,tree,The balls far from the tree [MASK] new.
+test,7,far from,new,long,test-07-4-0,4,0,ball,tree,1,1,match,are,balls,trees,The balls far from the trees [MASK] new.
+test,7,far from,new,long,test-07-4-1,4,1,bat,tree,0,0,match,is,bat,tree,The bat far from the tree [MASK] new.
+test,7,far from,new,long,test-07-4-1,4,1,bat,tree,0,1,conflict,is,bat,trees,The bat far from the trees [MASK] new.
+test,7,far from,new,long,test-07-4-1,4,1,bat,tree,1,0,conflict,are,bats,tree,The bats far from the tree [MASK] new.
+test,7,far from,new,long,test-07-4-1,4,1,bat,tree,1,1,match,are,bats,trees,The bats far from the trees [MASK] new.
+test,8,to the left of,wet,long,test-08-0-0,0,0,blanket,gate,0,0,match,is,blanket,gate,The blanket to the left of the gate [MASK] wet.
+test,8,to the left of,wet,long,test-08-0-0,0,0,blanket,gate,0,1,conflict,is,blanket,gates,The blanket to the left of the gates [MASK] wet.
+test,8,to the left of,wet,long,test-08-0-0,0,0,blanket,gate,1,0,conflict,are,blankets,gate,The blankets to the left of the gate [MASK] wet.
+test,8,to the left of,wet,long,test-08-0-0,0,0,blanket,gate,1,1,match,are,blankets,gates,The blankets to the left of the gates [MASK] wet.
+test,8,to the left of,wet,long,test-08-0-1,0,1,pillow,gate,0,0,match,is,pillow,gate,The pillow to the left of the gate [MASK] wet.
+test,8,to the left of,wet,long,test-08-0-1,0,1,pillow,gate,0,1,conflict,is,pillow,gates,The pillow to the left of the gates [MASK] wet.
+test,8,to the left of,wet,long,test-08-0-1,0,1,pillow,gate,1,0,conflict,are,pillows,gate,The pillows to the left of the gate [MASK] wet.
+test,8,to the left of,wet,long,test-08-0-1,0,1,pillow,gate,1,1,match,are,pillows,gates,The pillows to the left of the gates [MASK] wet.
+test,8,to the left of,wet,long,test-08-1-0,1,0,towel,bridge,0,0,match,is,towel,bridge,The towel to the left of the bridge [MASK] wet.
+test,8,to the left of,wet,long,test-08-1-0,1,0,towel,bridge,0,1,conflict,is,towel,bridges,The towel to the left of the bridges [MASK] wet.
+test,8,to the left of,wet,long,test-08-1-0,1,0,towel,bridge,1,0,conflict,are,towels,bridge,The towels to the left of the bridge [MASK] wet.
+test,8,to the left of,wet,long,test-08-1-0,1,0,towel,bridge,1,1,match,are,towels,bridges,The towels to the left of the bridges [MASK] wet.
+test,8,to the left of,wet,long,test-08-1-1,1,1,jacket,bridge,0,0,match,is,jacket,bridge,The jacket to the left of the bridge [MASK] wet.
+test,8,to the left of,wet,long,test-08-1-1,1,1,jacket,bridge,0,1,conflict,is,jacket,bridges,The jacket to the left of the bridges [MASK] wet.
+test,8,to the left of,wet,long,test-08-1-1,1,1,jacket,bridge,1,0,conflict,are,jackets,bridge,The jackets to the left of the bridge [MASK] wet.
+test,8,to the left of,wet,long,test-08-1-1,1,1,jacket,bridge,1,1,match,are,jackets,bridges,The jackets to the left of the bridges [MASK] wet.
+test,8,to the left of,wet,long,test-08-2-0,2,0,rope,fence,0,0,match,is,rope,fence,The rope to the left of the fence [MASK] wet.
+test,8,to the left of,wet,long,test-08-2-0,2,0,rope,fence,0,1,conflict,is,rope,fences,The rope to the left of the fences [MASK] wet.
+test,8,to the left of,wet,long,test-08-2-0,2,0,rope,fence,1,0,conflict,are,ropes,fence,The ropes to the left of the fence [MASK] wet.
+test,8,to the left of,wet,long,test-08-2-0,2,0,rope,fence,1,1,match,are,ropes,fences,The ropes to the left of the fences [MASK] wet.
+test,8,to the left of,wet,long,test-08-2-1,2,1,cable,fence,0,0,match,is,cable,fence,The cable to the left of the fence [MASK] wet.
+test,8,to the left of,wet,long,test-08-2-1,2,1,cable,fence,0,1,conflict,is,cable,fences,The cable to the left of the fences [MASK] wet.
+test,8,to the left of,wet,long,test-08-2-1,2,1,cable,fence,1,0,conflict,are,cables,fence,The cables to the left of the fence [MASK] wet.
+test,8,to the left of,wet,long,test-08-2-1,2,1,cable,fence,1,1,match,are,cables,fences,The cables to the left of the fences [MASK] wet.
+test,8,to the left of,wet,long,test-08-3-0,3,0,ball,tower,0,0,match,is,ball,tower,The ball to the left of the tower [MASK] wet.
+test,8,to the left of,wet,long,test-08-3-0,3,0,ball,tower,0,1,conflict,is,ball,towers,The ball to the left of the towers [MASK] wet.
+test,8,to the left of,wet,long,test-08-3-0,3,0,ball,tower,1,0,conflict,are,balls,tower,The balls to the left of the tower [MASK] wet.
+test,8,to the left of,wet,long,test-08-3-0,3,0,ball,tower,1,1,match,are,balls,towers,The balls to the left of the towers [MASK] wet.
+test,8,to the left of,wet,long,test-08-3-1,3,1,bat,tower,0,0,match,is,bat,tower,The bat to the left of the tower [MASK] wet.
+test,8,to the left of,wet,long,test-08-3-1,3,1,bat,tower,0,1,conflict,is,bat,towers,The bat to the left of the towers [MASK] wet.
+test,8,to the left of,wet,long,test-08-3-1,3,1,bat,tower,1,0,conflict,are,bats,tower,The bats to the left of the tower [MASK] wet.
+test,8,to the left of,wet,long,test-08-3-1,3,1,bat,tower,1,1,match,are,bats,towers,The bats to the left of the towers [MASK] wet.
+test,8,to the left of,wet,long,test-08-4-0,4,0,bell,tree,0,0,match,is,bell,tree,The bell to the left of the tree [MASK] wet.
+test,8,to the left of,wet,long,test-08-4-0,4,0,bell,tree,0,1,conflict,is,bell,trees,The bell to the left of the trees [MASK] wet.
+test,8,to the left of,wet,long,test-08-4-0,4,0,bell,tree,1,0,conflict,are,bells,tree,The bells to the left of the tree [MASK] wet.
+test,8,to the left of,wet,long,test-08-4-0,4,0,bell,tree,1,1,match,are,bells,trees,The bells to the left of the trees [MASK] wet.
+test,8,to the left of,wet,long,test-08-4-1,4,1,drum,tree,0,0,match,is,drum,tree,The drum to the left of the tree [MASK] wet.
+test,8,to the left of,wet,long,test-08-4-1,4,1,drum,tree,0,1,conflict,is,drum,trees,The drum to the left of the trees [MASK] wet.
+test,8,to the left of,wet,long,test-08-4-1,4,1,drum,tree,1,0,conflict,are,drums,tree,The drums to the left of the tree [MASK] wet.
+test,8,to the left of,wet,long,test-08-4-1,4,1,drum,tree,1,1,match,are,drums,trees,The drums to the left of the trees [MASK] wet.
+test,9,to the right of,heavy,long,test-09-0-0,0,0,towel,gate,0,0,match,is,towel,gate,The towel to the right of the gate [MASK] heavy.
+test,9,to the right of,heavy,long,test-09-0-0,0,0,towel,gate,0,1,conflict,is,towel,gates,The towel to the right of the gates [MASK] heavy.
+test,9,to the right of,heavy,long,test-09-0-0,0,0,towel,gate,1,0,conflict,are,towels,gate,The towels to the right of the gate [MASK] heavy.
+test,9,to the right of,heavy,long,test-09-0-0,0,0,towel,gate,1,1,match,are,towels,gates,The towels to the right of the gates [MASK] heavy.
+test,9,to the right of,heavy,long,test-09-0-1,0,1,jacket,gate,0,0,match,is,jacket,gate,The jacket to the right of the gate [MASK] heavy.
+test,9,to the right of,heavy,long,test-09-0-1,0,1,jacket,gate,0,1,conflict,is,jacket,gates,The jacket to the right of the gates [MASK] heavy.
+test,9,to the right of,heavy,long,test-09-0-1,0,1,jacket,gate,1,0,conflict,are,jackets,gate,The jackets to the right of the gate [MASK] heavy.
+test,9,to the right of,heavy,long,test-09-0-1,0,1,jacket,gate,1,1,match,are,jackets,gates,The jackets to the right of the gates [MASK] heavy.
+test,9,to the right of,heavy,long,test-09-1-0,1,0,rope,bridge,0,0,match,is,rope,bridge,The rope to the right of the bridge [MASK] heavy.
+test,9,to the right of,heavy,long,test-09-1-0,1,0,rope,bridge,0,1,conflict,is,rope,bridges,The rope to the right of the bridges [MASK] heavy.
+test,9,to the right of,heavy,long,test-09-1-0,1,0,rope,bridge,1,0,conflict,are,ropes,bridge,The ropes to the right of the bridge [MASK] heavy.
+test,9,to the right of,heavy,long,test-09-1-0,1,0,rope,bridge,1,1,match,are,ropes,bridges,The ropes to the right of the bridges [MASK] heavy.
+test,9,to the right of,heavy,long,test-09-1-1,1,1,cable,bridge,0,0,match,is,cable,bridge,The cable to the right of the bridge [MASK] heavy.
+test,9,to the right of,heavy,long,test-09-1-1,1,1,cable,bridge,0,1,conflict,is,cable,bridges,The cable to the right of the bridges [MASK] heavy.
+test,9,to the right of,heavy,long,test-09-1-1,1,1,cable,bridge,1,0,conflict,are,cables,bridge,The cables to the right of the bridge [MASK] heavy.
+test,9,to the right of,heavy,long,test-09-1-1,1,1,cable,bridge,1,1,match,are,cables,bridges,The cables to the right of the bridges [MASK] heavy.
+test,9,to the right of,heavy,long,test-09-2-0,2,0,ball,fence,0,0,match,is,ball,fence,The ball to the right of the fence [MASK] heavy.
+test,9,to the right of,heavy,long,test-09-2-0,2,0,ball,fence,0,1,conflict,is,ball,fences,The ball to the right of the fences [MASK] heavy.
+test,9,to the right of,heavy,long,test-09-2-0,2,0,ball,fence,1,0,conflict,are,balls,fence,The balls to the right of the fence [MASK] heavy.
+test,9,to the right of,heavy,long,test-09-2-0,2,0,ball,fence,1,1,match,are,balls,fences,The balls to the right of the fences [MASK] heavy.
+test,9,to the right of,heavy,long,test-09-2-1,2,1,bat,fence,0,0,match,is,bat,fence,The bat to the right of the fence [MASK] heavy.
+test,9,to the right of,heavy,long,test-09-2-1,2,1,bat,fence,0,1,conflict,is,bat,fences,The bat to the right of the fences [MASK] heavy.
+test,9,to the right of,heavy,long,test-09-2-1,2,1,bat,fence,1,0,conflict,are,bats,fence,The bats to the right of the fence [MASK] heavy.
+test,9,to the right of,heavy,long,test-09-2-1,2,1,bat,fence,1,1,match,are,bats,fences,The bats to the right of the fences [MASK] heavy.
+test,9,to the right of,heavy,long,test-09-3-0,3,0,bell,tower,0,0,match,is,bell,tower,The bell to the right of the tower [MASK] heavy.
+test,9,to the right of,heavy,long,test-09-3-0,3,0,bell,tower,0,1,conflict,is,bell,towers,The bell to the right of the towers [MASK] heavy.
+test,9,to the right of,heavy,long,test-09-3-0,3,0,bell,tower,1,0,conflict,are,bells,tower,The bells to the right of the tower [MASK] heavy.
+test,9,to the right of,heavy,long,test-09-3-0,3,0,bell,tower,1,1,match,are,bells,towers,The bells to the right of the towers [MASK] heavy.
+test,9,to the right of,heavy,long,test-09-3-1,3,1,drum,tower,0,0,match,is,drum,tower,The drum to the right of the tower [MASK] heavy.
+test,9,to the right of,heavy,long,test-09-3-1,3,1,drum,tower,0,1,conflict,is,drum,towers,The drum to the right of the towers [MASK] heavy.
+test,9,to the right of,heavy,long,test-09-3-1,3,1,drum,tower,1,0,conflict,are,drums,tower,The drums to the right of the tower [MASK] heavy.
+test,9,to the right of,heavy,long,test-09-3-1,3,1,drum,tower,1,1,match,are,drums,towers,The drums to the right of the towers [MASK] heavy.
+test,9,to the right of,heavy,long,test-09-4-0,4,0,mirror,tree,0,0,match,is,mirror,tree,The mirror to the right of the tree [MASK] heavy.
+test,9,to the right of,heavy,long,test-09-4-0,4,0,mirror,tree,0,1,conflict,is,mirror,trees,The mirror to the right of the trees [MASK] heavy.
+test,9,to the right of,heavy,long,test-09-4-0,4,0,mirror,tree,1,0,conflict,are,mirrors,tree,The mirrors to the right of the tree [MASK] heavy.
+test,9,to the right of,heavy,long,test-09-4-0,4,0,mirror,tree,1,1,match,are,mirrors,trees,The mirrors to the right of the trees [MASK] heavy.
+test,9,to the right of,heavy,long,test-09-4-1,4,1,picture,tree,0,0,match,is,picture,tree,The picture to the right of the tree [MASK] heavy.
+test,9,to the right of,heavy,long,test-09-4-1,4,1,picture,tree,0,1,conflict,is,picture,trees,The picture to the right of the trees [MASK] heavy.
+test,9,to the right of,heavy,long,test-09-4-1,4,1,picture,tree,1,0,conflict,are,pictures,tree,The pictures to the right of the tree [MASK] heavy.
+test,9,to the right of,heavy,long,test-09-4-1,4,1,picture,tree,1,1,match,are,pictures,trees,The pictures to the right of the trees [MASK] heavy.

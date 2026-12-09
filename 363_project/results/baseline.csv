@@ -1,0 +1,801 @@
+row,split,frame,phrase,predicate,distance,set_id,subgroup,variant,subject,attractor,subject_number,attractor_number,condition,target,noun_token,attractor_token,sentence,log_odds,margin,correct
+0,dev,0,near,missing,short,dev-00-0-0,0,0,key,cabinet,0,0,match,is,key,cabinet,The key near the cabinet [MASK] missing.,-7.956023693084717,7.956023693084717,True
+1,dev,0,near,missing,short,dev-00-0-0,0,0,key,cabinet,0,1,conflict,is,key,cabinets,The key near the cabinets [MASK] missing.,-7.459695816040039,7.459695816040039,True
+2,dev,0,near,missing,short,dev-00-0-0,0,0,key,cabinet,1,0,conflict,are,keys,cabinet,The keys near the cabinet [MASK] missing.,5.681912422180176,5.681912422180176,True
+3,dev,0,near,missing,short,dev-00-0-0,0,0,key,cabinet,1,1,match,are,keys,cabinets,The keys near the cabinets [MASK] missing.,6.5499491691589355,6.5499491691589355,True
+4,dev,0,near,missing,short,dev-00-0-1,0,1,coin,cabinet,0,0,match,is,coin,cabinet,The coin near the cabinet [MASK] missing.,-6.970800876617432,6.970800876617432,True
+5,dev,0,near,missing,short,dev-00-0-1,0,1,coin,cabinet,0,1,conflict,is,coin,cabinets,The coin near the cabinets [MASK] missing.,-5.8714118003845215,5.8714118003845215,True
+6,dev,0,near,missing,short,dev-00-0-1,0,1,coin,cabinet,1,0,conflict,are,coins,cabinet,The coins near the cabinet [MASK] missing.,5.161394119262695,5.161394119262695,True
+7,dev,0,near,missing,short,dev-00-0-1,0,1,coin,cabinet,1,1,match,are,coins,cabinets,The coins near the cabinets [MASK] missing.,5.789372444152832,5.789372444152832,True
+8,dev,0,near,missing,short,dev-00-1-0,1,0,pen,table,0,0,match,is,pen,table,The pen near the table [MASK] missing.,-7.92199182510376,7.92199182510376,True
+9,dev,0,near,missing,short,dev-00-1-0,1,0,pen,table,0,1,conflict,is,pen,tables,The pen near the tables [MASK] missing.,-6.675796031951904,6.675796031951904,True
+10,dev,0,near,missing,short,dev-00-1-0,1,0,pen,table,1,0,conflict,are,pens,table,The pens near the table [MASK] missing.,5.5052900314331055,5.5052900314331055,True
+11,dev,0,near,missing,short,dev-00-1-0,1,0,pen,table,1,1,match,are,pens,tables,The pens near the tables [MASK] missing.,6.037621974945068,6.037621974945068,True
+12,dev,0,near,missing,short,dev-00-1-1,1,1,ring,table,0,0,match,is,ring,table,The ring near the table [MASK] missing.,-7.87666654586792,7.87666654586792,True
+13,dev,0,near,missing,short,dev-00-1-1,1,1,ring,table,0,1,conflict,is,ring,tables,The ring near the tables [MASK] missing.,-7.284177303314209,7.284177303314209,True
+14,dev,0,near,missing,short,dev-00-1-1,1,1,ring,table,1,0,conflict,are,rings,table,The rings near the table [MASK] missing.,5.923806667327881,5.923806667327881,True
+15,dev,0,near,missing,short,dev-00-1-1,1,1,ring,table,1,1,match,are,rings,tables,The rings near the tables [MASK] missing.,6.2650651931762695,6.2650651931762695,True
+16,dev,0,near,missing,short,dev-00-2-0,2,0,chain,wall,0,0,match,is,chain,wall,The chain near the wall [MASK] missing.,-7.858199596405029,7.858199596405029,True
+17,dev,0,near,missing,short,dev-00-2-0,2,0,chain,wall,0,1,conflict,is,chain,walls,The chain near the walls [MASK] missing.,-6.839110374450684,6.839110374450684,True
+18,dev,0,near,missing,short,dev-00-2-0,2,0,chain,wall,1,0,conflict,are,chains,wall,The chains near the wall [MASK] missing.,6.121837139129639,6.121837139129639,True
+19,dev,0,near,missing,short,dev-00-2-0,2,0,chain,wall,1,1,match,are,chains,walls,The chains near the walls [MASK] missing.,6.60368013381958,6.60368013381958,True
+20,dev,0,near,missing,short,dev-00-2-1,2,1,book,wall,0,0,match,is,book,wall,The book near the wall [MASK] missing.,-8.187786102294922,8.187786102294922,True
+21,dev,0,near,missing,short,dev-00-2-1,2,1,book,wall,0,1,conflict,is,book,walls,The book near the walls [MASK] missing.,-6.935790538787842,6.935790538787842,True
+22,dev,0,near,missing,short,dev-00-2-1,2,1,book,wall,1,0,conflict,are,books,wall,The books near the wall [MASK] missing.,5.751598834991455,5.751598834991455,True
+23,dev,0,near,missing,short,dev-00-2-1,2,1,book,wall,1,1,match,are,books,walls,The books near the walls [MASK] missing.,6.262874603271484,6.262874603271484,True
+24,dev,0,near,missing,short,dev-00-3-0,3,0,map,door,0,0,match,is,map,door,The map near the door [MASK] missing.,-7.100113391876221,7.100113391876221,True
+25,dev,0,near,missing,short,dev-00-3-0,3,0,map,door,0,1,conflict,is,map,doors,The map near the doors [MASK] missing.,-6.042841911315918,6.042841911315918,True
+26,dev,0,near,missing,short,dev-00-3-0,3,0,map,door,1,0,conflict,are,maps,door,The maps near the door [MASK] missing.,4.280043601989746,4.280043601989746,True
+27,dev,0,near,missing,short,dev-00-3-0,3,0,map,door,1,1,match,are,maps,doors,The maps near the doors [MASK] missing.,4.63908576965332,4.63908576965332,True
+28,dev,0,near,missing,short,dev-00-3-1,3,1,cup,door,0,0,match,is,cup,door,The cup near the door [MASK] missing.,-7.187180995941162,7.187180995941162,True
+29,dev,0,near,missing,short,dev-00-3-1,3,1,cup,door,0,1,conflict,is,cup,doors,The cup near the doors [MASK] missing.,-4.75928258895874,4.75928258895874,True
+30,dev,0,near,missing,short,dev-00-3-1,3,1,cup,door,1,0,conflict,are,cups,door,The cups near the door [MASK] missing.,4.603670120239258,4.603670120239258,True
+31,dev,0,near,missing,short,dev-00-3-1,3,1,cup,door,1,1,match,are,cups,doors,The cups near the doors [MASK] missing.,5.208212375640869,5.208212375640869,True
+32,dev,0,near,missing,short,dev-00-4-0,4,0,plate,window,0,0,match,is,plate,window,The plate near the window [MASK] missing.,-7.124003887176514,7.124003887176514,True
+33,dev,0,near,missing,short,dev-00-4-0,4,0,plate,window,0,1,conflict,is,plate,windows,The plate near the windows [MASK] missing.,-6.112789630889893,6.112789630889893,True
+34,dev,0,near,missing,short,dev-00-4-0,4,0,plate,window,1,0,conflict,are,plates,window,The plates near the window [MASK] missing.,4.794612884521484,4.794612884521484,True
+35,dev,0,near,missing,short,dev-00-4-0,4,0,plate,window,1,1,match,are,plates,windows,The plates near the windows [MASK] missing.,5.365585803985596,5.365585803985596,True
+36,dev,0,near,missing,short,dev-00-4-1,4,1,bowl,window,0,0,match,is,bowl,window,The bowl near the window [MASK] missing.,-7.32893180847168,7.32893180847168,True
+37,dev,0,near,missing,short,dev-00-4-1,4,1,bowl,window,0,1,conflict,is,bowl,windows,The bowl near the windows [MASK] missing.,-6.175326824188232,6.175326824188232,True
+38,dev,0,near,missing,short,dev-00-4-1,4,1,bowl,window,1,0,conflict,are,bowls,window,The bowls near the window [MASK] missing.,4.059992790222168,4.059992790222168,True
+39,dev,0,near,missing,short,dev-00-4-1,4,1,bowl,window,1,1,match,are,bowls,windows,The bowls near the windows [MASK] missing.,4.984715461730957,4.984715461730957,True
+40,dev,1,behind,old,short,dev-01-0-0,0,0,pen,cabinet,0,0,match,is,pen,cabinet,The pen behind the cabinet [MASK] old.,-8.324506759643555,8.324506759643555,True
+41,dev,1,behind,old,short,dev-01-0-0,0,0,pen,cabinet,0,1,conflict,is,pen,cabinets,The pen behind the cabinets [MASK] old.,-6.8002400398254395,6.8002400398254395,True
+42,dev,1,behind,old,short,dev-01-0-0,0,0,pen,cabinet,1,0,conflict,are,pens,cabinet,The pens behind the cabinet [MASK] old.,4.920533657073975,4.920533657073975,True
+43,dev,1,behind,old,short,dev-01-0-0,0,0,pen,cabinet,1,1,match,are,pens,cabinets,The pens behind the cabinets [MASK] old.,6.462828636169434,6.462828636169434,True
+44,dev,1,behind,old,short,dev-01-0-1,0,1,ring,cabinet,0,0,match,is,ring,cabinet,The ring behind the cabinet [MASK] old.,-7.4760589599609375,7.4760589599609375,True
+45,dev,1,behind,old,short,dev-01-0-1,0,1,ring,cabinet,0,1,conflict,is,ring,cabinets,The ring behind the cabinets [MASK] old.,-4.569226264953613,4.569226264953613,True
+46,dev,1,behind,old,short,dev-01-0-1,0,1,ring,cabinet,1,0,conflict,are,rings,cabinet,The rings behind the cabinet [MASK] old.,3.5812692642211914,3.5812692642211914,True
+47,dev,1,behind,old,short,dev-01-0-1,0,1,ring,cabinet,1,1,match,are,rings,cabinets,The rings behind the cabinets [MASK] old.,4.225776195526123,4.225776195526123,True
+48,dev,1,behind,old,short,dev-01-1-0,1,0,chain,table,0,0,match,is,chain,table,The chain behind the table [MASK] old.,-8.91819953918457,8.91819953918457,True
+49,dev,1,behind,old,short,dev-01-1-0,1,0,chain,table,0,1,conflict,is,chain,tables,The chain behind the tables [MASK] old.,-8.037890434265137,8.037890434265137,True
+50,dev,1,behind,old,short,dev-01-1-0,1,0,chain,table,1,0,conflict,are,chains,table,The chains behind the table [MASK] old.,5.482742786407471,5.482742786407471,True
+51,dev,1,behind,old,short,dev-01-1-0,1,0,chain,table,1,1,match,are,chains,tables,The chains behind the tables [MASK] old.,6.334306716918945,6.334306716918945,True
+52,dev,1,behind,old,short,dev-01-1-1,1,1,book,table,0,0,match,is,book,table,The book behind the table [MASK] old.,-9.451744079589844,9.451744079589844,True
+53,dev,1,behind,old,short,dev-01-1-1,1,1,book,table,0,1,conflict,is,book,tables,The book behind the tables [MASK] old.,-8.71092414855957,8.71092414855957,True
+54,dev,1,behind,old,short,dev-01-1-1,1,1,book,table,1,0,conflict,are,books,table,The books behind the table [MASK] old.,7.181021690368652,7.181021690368652,True
+55,dev,1,behind,old,short,dev-01-1-1,1,1,book,table,1,1,match,are,books,tables,The books behind the tables [MASK] old.,7.462571620941162,7.462571620941162,True
+56,dev,1,behind,old,short,dev-01-2-0,2,0,map,wall,0,0,match,is,map,wall,The map behind the wall [MASK] old.,-9.525044441223145,9.525044441223145,True
+57,dev,1,behind,old,short,dev-01-2-0,2,0,map,wall,0,1,conflict,is,map,walls,The map behind the walls [MASK] old.,-8.730274200439453,8.730274200439453,True
+58,dev,1,behind,old,short,dev-01-2-0,2,0,map,wall,1,0,conflict,are,maps,wall,The maps behind the wall [MASK] old.,5.815023422241211,5.815023422241211,True
+59,dev,1,behind,old,short,dev-01-2-0,2,0,map,wall,1,1,match,are,maps,walls,The maps behind the walls [MASK] old.,5.5734710693359375,5.5734710693359375,True
+60,dev,1,behind,old,short,dev-01-2-1,2,1,cup,wall,0,0,match,is,cup,wall,The cup behind the wall [MASK] old.,-7.901201248168945,7.901201248168945,True
+61,dev,1,behind,old,short,dev-01-2-1,2,1,cup,wall,0,1,conflict,is,cup,walls,The cup behind the walls [MASK] old.,-5.084692001342773,5.084692001342773,True
+62,dev,1,behind,old,short,dev-01-2-1,2,1,cup,wall,1,0,conflict,are,cups,wall,The cups behind the wall [MASK] old.,4.058035373687744,4.058035373687744,True
+63,dev,1,behind,old,short,dev-01-2-1,2,1,cup,wall,1,1,match,are,cups,walls,The cups behind the walls [MASK] old.,4.339393615722656,4.339393615722656,True
+64,dev,1,behind,old,short,dev-01-3-0,3,0,plate,door,0,0,match,is,plate,door,The plate behind the door [MASK] old.,-6.7154927253723145,6.7154927253723145,True
+65,dev,1,behind,old,short,dev-01-3-0,3,0,plate,door,0,1,conflict,is,plate,doors,The plate behind the doors [MASK] old.,-4.376888275146484,4.376888275146484,True
+66,dev,1,behind,old,short,dev-01-3-0,3,0,plate,door,1,0,conflict,are,plates,door,The plates behind the door [MASK] old.,1.81689453125,1.81689453125,True
+67,dev,1,behind,old,short,dev-01-3-0,3,0,plate,door,1,1,match,are,plates,doors,The plates behind the doors [MASK] old.,3.4706029891967773,3.4706029891967773,True
+68,dev,1,behind,old,short,dev-01-3-1,3,1,bowl,door,0,0,match,is,bowl,door,The bowl behind the door [MASK] old.,-7.480678558349609,7.480678558349609,True
+69,dev,1,behind,old,short,dev-01-3-1,3,1,bowl,door,0,1,conflict,is,bowl,doors,The bowl behind the doors [MASK] old.,-5.991553783416748,5.991553783416748,True
+70,dev,1,behind,old,short,dev-01-3-1,3,1,bowl,door,1,0,conflict,are,bowls,door,The bowls behind the door [MASK] old.,-0.6392269134521484,-0.6392269134521484,False
+71,dev,1,behind,old,short,dev-01-3-1,3,1,bowl,door,1,1,match,are,bowls,doors,The bowls behind the doors [MASK] old.,0.5932636260986328,0.5932636260986328,True
+72,dev,1,behind,old,short,dev-01-4-0,4,0,lamp,window,0,0,match,is,lamp,window,The lamp behind the window [MASK] old.,-8.625578880310059,8.625578880310059,True
+73,dev,1,behind,old,short,dev-01-4-0,4,0,lamp,window,0,1,conflict,is,lamp,windows,The lamp behind the windows [MASK] old.,-7.708549499511719,7.708549499511719,True
+74,dev,1,behind,old,short,dev-01-4-0,4,0,lamp,window,1,0,conflict,are,lamps,window,The lamps behind the window [MASK] old.,6.781125545501709,6.781125545501709,True
+75,dev,1,behind,old,short,dev-01-4-0,4,0,lamp,window,1,1,match,are,lamps,windows,The lamps behind the windows [MASK] old.,6.921073913574219,6.921073913574219,True
+76,dev,1,behind,old,short,dev-01-4-1,4,1,clock,window,0,0,match,is,clock,window,The clock behind the window [MASK] old.,-8.92261791229248,8.92261791229248,True
+77,dev,1,behind,old,short,dev-01-4-1,4,1,clock,window,0,1,conflict,is,clock,windows,The clock behind the windows [MASK] old.,-7.992100715637207,7.992100715637207,True
+78,dev,1,behind,old,short,dev-01-4-1,4,1,clock,window,1,0,conflict,are,clocks,window,The clocks behind the window [MASK] old.,6.785012245178223,6.785012245178223,True
+79,dev,1,behind,old,short,dev-01-4-1,4,1,clock,window,1,1,match,are,clocks,windows,The clocks behind the windows [MASK] old.,6.75954008102417,6.75954008102417,True
+80,dev,2,beside,clean,short,dev-02-0-0,0,0,chain,cabinet,0,0,match,is,chain,cabinet,The chain beside the cabinet [MASK] clean.,-6.451468467712402,6.451468467712402,True
+81,dev,2,beside,clean,short,dev-02-0-0,0,0,chain,cabinet,0,1,conflict,is,chain,cabinets,The chain beside the cabinets [MASK] clean.,-5.261389255523682,5.261389255523682,True
+82,dev,2,beside,clean,short,dev-02-0-0,0,0,chain,cabinet,1,0,conflict,are,chains,cabinet,The chains beside the cabinet [MASK] clean.,5.2752156257629395,5.2752156257629395,True
+83,dev,2,beside,clean,short,dev-02-0-0,0,0,chain,cabinet,1,1,match,are,chains,cabinets,The chains beside the cabinets [MASK] clean.,5.879492282867432,5.879492282867432,True
+84,dev,2,beside,clean,short,dev-02-0-1,0,1,book,cabinet,0,0,match,is,book,cabinet,The book beside the cabinet [MASK] clean.,-7.655056953430176,7.655056953430176,True
+85,dev,2,beside,clean,short,dev-02-0-1,0,1,book,cabinet,0,1,conflict,is,book,cabinets,The book beside the cabinets [MASK] clean.,-6.738269805908203,6.738269805908203,True
+86,dev,2,beside,clean,short,dev-02-0-1,0,1,book,cabinet,1,0,conflict,are,books,cabinet,The books beside the cabinet [MASK] clean.,6.41303825378418,6.41303825378418,True
+87,dev,2,beside,clean,short,dev-02-0-1,0,1,book,cabinet,1,1,match,are,books,cabinets,The books beside the cabinets [MASK] clean.,7.031785488128662,7.031785488128662,True
+88,dev,2,beside,clean,short,dev-02-1-0,1,0,map,table,0,0,match,is,map,table,The map beside the table [MASK] clean.,-7.79517126083374,7.79517126083374,True
+89,dev,2,beside,clean,short,dev-02-1-0,1,0,map,table,0,1,conflict,is,map,tables,The map beside the tables [MASK] clean.,-6.684959888458252,6.684959888458252,True
+90,dev,2,beside,clean,short,dev-02-1-0,1,0,map,table,1,0,conflict,are,maps,table,The maps beside the table [MASK] clean.,6.597250461578369,6.597250461578369,True
+91,dev,2,beside,clean,short,dev-02-1-0,1,0,map,table,1,1,match,are,maps,tables,The maps beside the tables [MASK] clean.,6.632413864135742,6.632413864135742,True
+92,dev,2,beside,clean,short,dev-02-1-1,1,1,cup,table,0,0,match,is,cup,table,The cup beside the table [MASK] clean.,-7.706671714782715,7.706671714782715,True
+93,dev,2,beside,clean,short,dev-02-1-1,1,1,cup,table,0,1,conflict,is,cup,tables,The cup beside the tables [MASK] clean.,-5.509603023529053,5.509603023529053,True
+94,dev,2,beside,clean,short,dev-02-1-1,1,1,cup,table,1,0,conflict,are,cups,table,The cups beside the table [MASK] clean.,6.3569016456604,6.3569016456604,True
+95,dev,2,beside,clean,short,dev-02-1-1,1,1,cup,table,1,1,match,are,cups,tables,The cups beside the tables [MASK] clean.,6.0977935791015625,6.0977935791015625,True
+96,dev,2,beside,clean,short,dev-02-2-0,2,0,plate,wall,0,0,match,is,plate,wall,The plate beside the wall [MASK] clean.,-6.410145282745361,6.410145282745361,True
+97,dev,2,beside,clean,short,dev-02-2-0,2,0,plate,wall,0,1,conflict,is,plate,walls,The plate beside the walls [MASK] clean.,-4.113996982574463,4.113996982574463,True
+98,dev,2,beside,clean,short,dev-02-2-0,2,0,plate,wall,1,0,conflict,are,plates,wall,The plates beside the wall [MASK] clean.,5.366623878479004,5.366623878479004,True
+99,dev,2,beside,clean,short,dev-02-2-0,2,0,plate,wall,1,1,match,are,plates,walls,The plates beside the walls [MASK] clean.,5.62628698348999,5.62628698348999,True
+100,dev,2,beside,clean,short,dev-02-2-1,2,1,bowl,wall,0,0,match,is,bowl,wall,The bowl beside the wall [MASK] clean.,-7.0522308349609375,7.0522308349609375,True
+101,dev,2,beside,clean,short,dev-02-2-1,2,1,bowl,wall,0,1,conflict,is,bowl,walls,The bowl beside the walls [MASK] clean.,-5.736324310302734,5.736324310302734,True
+102,dev,2,beside,clean,short,dev-02-2-1,2,1,bowl,wall,1,0,conflict,are,bowls,wall,The bowls beside the wall [MASK] clean.,5.790369033813477,5.790369033813477,True
+103,dev,2,beside,clean,short,dev-02-2-1,2,1,bowl,wall,1,1,match,are,bowls,walls,The bowls beside the walls [MASK] clean.,6.059504985809326,6.059504985809326,True
+104,dev,2,beside,clean,short,dev-02-3-0,3,0,lamp,door,0,0,match,is,lamp,door,The lamp beside the door [MASK] clean.,-6.994978904724121,6.994978904724121,True
+105,dev,2,beside,clean,short,dev-02-3-0,3,0,lamp,door,0,1,conflict,is,lamp,doors,The lamp beside the doors [MASK] clean.,-5.925461769104004,5.925461769104004,True
+106,dev,2,beside,clean,short,dev-02-3-0,3,0,lamp,door,1,0,conflict,are,lamps,door,The lamps beside the door [MASK] clean.,5.908366680145264,5.908366680145264,True
+107,dev,2,beside,clean,short,dev-02-3-0,3,0,lamp,door,1,1,match,are,lamps,doors,The lamps beside the doors [MASK] clean.,6.204772472381592,6.204772472381592,True
+108,dev,2,beside,clean,short,dev-02-3-1,3,1,clock,door,0,0,match,is,clock,door,The clock beside the door [MASK] clean.,-7.472963809967041,7.472963809967041,True
+109,dev,2,beside,clean,short,dev-02-3-1,3,1,clock,door,0,1,conflict,is,clock,doors,The clock beside the doors [MASK] clean.,-6.550869941711426,6.550869941711426,True
+110,dev,2,beside,clean,short,dev-02-3-1,3,1,clock,door,1,0,conflict,are,clocks,door,The clocks beside the door [MASK] clean.,5.617120742797852,5.617120742797852,True
+111,dev,2,beside,clean,short,dev-02-3-1,3,1,clock,door,1,1,match,are,clocks,doors,The clocks beside the doors [MASK] clean.,6.059592247009277,6.059592247009277,True
+112,dev,2,beside,clean,short,dev-02-4-0,4,0,coat,window,0,0,match,is,coat,window,The coat beside the window [MASK] clean.,-7.065124034881592,7.065124034881592,True
+113,dev,2,beside,clean,short,dev-02-4-0,4,0,coat,window,0,1,conflict,is,coat,windows,The coat beside the windows [MASK] clean.,-5.314746379852295,5.314746379852295,True
+114,dev,2,beside,clean,short,dev-02-4-0,4,0,coat,window,1,0,conflict,are,coats,window,The coats beside the window [MASK] clean.,3.2708311080932617,3.2708311080932617,True
+115,dev,2,beside,clean,short,dev-02-4-0,4,0,coat,window,1,1,match,are,coats,windows,The coats beside the windows [MASK] clean.,4.161899566650391,4.161899566650391,True
+116,dev,2,beside,clean,short,dev-02-4-1,4,1,shirt,window,0,0,match,is,shirt,window,The shirt beside the window [MASK] clean.,-6.6873698234558105,6.6873698234558105,True
+117,dev,2,beside,clean,short,dev-02-4-1,4,1,shirt,window,0,1,conflict,is,shirt,windows,The shirt beside the windows [MASK] clean.,-4.901197910308838,4.901197910308838,True
+118,dev,2,beside,clean,short,dev-02-4-1,4,1,shirt,window,1,0,conflict,are,shirts,window,The shirts beside the window [MASK] clean.,2.587099075317383,2.587099075317383,True
+119,dev,2,beside,clean,short,dev-02-4-1,4,1,shirt,window,1,1,match,are,shirts,windows,The shirts beside the windows [MASK] clean.,3.589712142944336,3.589712142944336,True
+120,dev,3,beneath,visible,short,dev-03-0-0,0,0,map,cabinet,0,0,match,is,map,cabinet,The map beneath the cabinet [MASK] visible.,-6.139370441436768,6.139370441436768,True
+121,dev,3,beneath,visible,short,dev-03-0-0,0,0,map,cabinet,0,1,conflict,is,map,cabinets,The map beneath the cabinets [MASK] visible.,-5.27200984954834,5.27200984954834,True
+122,dev,3,beneath,visible,short,dev-03-0-0,0,0,map,cabinet,1,0,conflict,are,maps,cabinet,The maps beneath the cabinet [MASK] visible.,4.614947319030762,4.614947319030762,True
+123,dev,3,beneath,visible,short,dev-03-0-0,0,0,map,cabinet,1,1,match,are,maps,cabinets,The maps beneath the cabinets [MASK] visible.,5.035269260406494,5.035269260406494,True
+124,dev,3,beneath,visible,short,dev-03-0-1,0,1,cup,cabinet,0,0,match,is,cup,cabinet,The cup beneath the cabinet [MASK] visible.,-6.358494281768799,6.358494281768799,True
+125,dev,3,beneath,visible,short,dev-03-0-1,0,1,cup,cabinet,0,1,conflict,is,cup,cabinets,The cup beneath the cabinets [MASK] visible.,-4.736995697021484,4.736995697021484,True
+126,dev,3,beneath,visible,short,dev-03-0-1,0,1,cup,cabinet,1,0,conflict,are,cups,cabinet,The cups beneath the cabinet [MASK] visible.,4.745675563812256,4.745675563812256,True
+127,dev,3,beneath,visible,short,dev-03-0-1,0,1,cup,cabinet,1,1,match,are,cups,cabinets,The cups beneath the cabinets [MASK] visible.,5.301518440246582,5.301518440246582,True
+128,dev,3,beneath,visible,short,dev-03-1-0,1,0,plate,table,0,0,match,is,plate,table,The plate beneath the table [MASK] visible.,-6.117706775665283,6.117706775665283,True
+129,dev,3,beneath,visible,short,dev-03-1-0,1,0,plate,table,0,1,conflict,is,plate,tables,The plate beneath the tables [MASK] visible.,-4.978208541870117,4.978208541870117,True
+130,dev,3,beneath,visible,short,dev-03-1-0,1,0,plate,table,1,0,conflict,are,plates,table,The plates beneath the table [MASK] visible.,5.041946887969971,5.041946887969971,True
+131,dev,3,beneath,visible,short,dev-03-1-0,1,0,plate,table,1,1,match,are,plates,tables,The plates beneath the tables [MASK] visible.,5.257234573364258,5.257234573364258,True
+132,dev,3,beneath,visible,short,dev-03-1-1,1,1,bowl,table,0,0,match,is,bowl,table,The bowl beneath the table [MASK] visible.,-6.249732971191406,6.249732971191406,True
+133,dev,3,beneath,visible,short,dev-03-1-1,1,1,bowl,table,0,1,conflict,is,bowl,tables,The bowl beneath the tables [MASK] visible.,-4.967108249664307,4.967108249664307,True
+134,dev,3,beneath,visible,short,dev-03-1-1,1,1,bowl,table,1,0,conflict,are,bowls,table,The bowls beneath the table [MASK] visible.,5.145809173583984,5.145809173583984,True
+135,dev,3,beneath,visible,short,dev-03-1-1,1,1,bowl,table,1,1,match,are,bowls,tables,The bowls beneath the tables [MASK] visible.,5.433777809143066,5.433777809143066,True
+136,dev,3,beneath,visible,short,dev-03-2-0,2,0,lamp,wall,0,0,match,is,lamp,wall,The lamp beneath the wall [MASK] visible.,-6.164999961853027,6.164999961853027,True
+137,dev,3,beneath,visible,short,dev-03-2-0,2,0,lamp,wall,0,1,conflict,is,lamp,walls,The lamp beneath the walls [MASK] visible.,-4.966643810272217,4.966643810272217,True
+138,dev,3,beneath,visible,short,dev-03-2-0,2,0,lamp,wall,1,0,conflict,are,lamps,wall,The lamps beneath the wall [MASK] visible.,4.892127990722656,4.892127990722656,True
+139,dev,3,beneath,visible,short,dev-03-2-0,2,0,lamp,wall,1,1,match,are,lamps,walls,The lamps beneath the walls [MASK] visible.,5.262484550476074,5.262484550476074,True
+140,dev,3,beneath,visible,short,dev-03-2-1,2,1,clock,wall,0,0,match,is,clock,wall,The clock beneath the wall [MASK] visible.,-6.47364616394043,6.47364616394043,True
+141,dev,3,beneath,visible,short,dev-03-2-1,2,1,clock,wall,0,1,conflict,is,clock,walls,The clock beneath the walls [MASK] visible.,-4.709434986114502,4.709434986114502,True
+142,dev,3,beneath,visible,short,dev-03-2-1,2,1,clock,wall,1,0,conflict,are,clocks,wall,The clocks beneath the wall [MASK] visible.,3.502051830291748,3.502051830291748,True
+143,dev,3,beneath,visible,short,dev-03-2-1,2,1,clock,wall,1,1,match,are,clocks,walls,The clocks beneath the walls [MASK] visible.,2.3756179809570312,2.3756179809570312,True
+144,dev,3,beneath,visible,short,dev-03-3-0,3,0,coat,door,0,0,match,is,coat,door,The coat beneath the door [MASK] visible.,-5.205690860748291,5.205690860748291,True
+145,dev,3,beneath,visible,short,dev-03-3-0,3,0,coat,door,0,1,conflict,is,coat,doors,The coat beneath the doors [MASK] visible.,-3.6521754264831543,3.6521754264831543,True
+146,dev,3,beneath,visible,short,dev-03-3-0,3,0,coat,door,1,0,conflict,are,coats,door,The coats beneath the door [MASK] visible.,2.761406898498535,2.761406898498535,True
+147,dev,3,beneath,visible,short,dev-03-3-0,3,0,coat,door,1,1,match,are,coats,doors,The coats beneath the doors [MASK] visible.,3.3914847373962402,3.3914847373962402,True
+148,dev,3,beneath,visible,short,dev-03-3-1,3,1,shirt,door,0,0,match,is,shirt,door,The shirt beneath the door [MASK] visible.,-4.322630882263184,4.322630882263184,True
+149,dev,3,beneath,visible,short,dev-03-3-1,3,1,shirt,door,0,1,conflict,is,shirt,doors,The shirt beneath the doors [MASK] visible.,-2.4111413955688477,2.4111413955688477,True
+150,dev,3,beneath,visible,short,dev-03-3-1,3,1,shirt,door,1,0,conflict,are,shirts,door,The shirts beneath the door [MASK] visible.,0.6396512985229492,0.6396512985229492,True
+151,dev,3,beneath,visible,short,dev-03-3-1,3,1,shirt,door,1,1,match,are,shirts,doors,The shirts beneath the doors [MASK] visible.,1.6627464294433594,1.6627464294433594,True
+152,dev,3,beneath,visible,short,dev-03-4-0,4,0,bag,window,0,0,match,is,bag,window,The bag beneath the window [MASK] visible.,-5.920934677124023,5.920934677124023,True
+153,dev,3,beneath,visible,short,dev-03-4-0,4,0,bag,window,0,1,conflict,is,bag,windows,The bag beneath the windows [MASK] visible.,-3.292119026184082,3.292119026184082,True
+154,dev,3,beneath,visible,short,dev-03-4-0,4,0,bag,window,1,0,conflict,are,bags,window,The bags beneath the window [MASK] visible.,2.3145580291748047,2.3145580291748047,True
+155,dev,3,beneath,visible,short,dev-03-4-0,4,0,bag,window,1,1,match,are,bags,windows,The bags beneath the windows [MASK] visible.,2.50784969329834,2.50784969329834,True
+156,dev,3,beneath,visible,short,dev-03-4-1,4,1,box,window,0,0,match,is,box,window,The box beneath the window [MASK] visible.,-6.516078472137451,6.516078472137451,True
+157,dev,3,beneath,visible,short,dev-03-4-1,4,1,box,window,0,1,conflict,is,box,windows,The box beneath the windows [MASK] visible.,-5.670629024505615,5.670629024505615,True
+158,dev,3,beneath,visible,short,dev-03-4-1,4,1,box,window,1,0,conflict,are,boxes,window,The boxes beneath the window [MASK] visible.,4.466884136199951,4.466884136199951,True
+159,dev,3,beneath,visible,short,dev-03-4-1,4,1,box,window,1,1,match,are,boxes,windows,The boxes beneath the windows [MASK] visible.,4.530819892883301,4.530819892883301,True
+160,dev,4,beyond,new,short,dev-04-0-0,0,0,plate,cabinet,0,0,match,is,plate,cabinet,The plate beyond the cabinet [MASK] new.,-5.821551322937012,5.821551322937012,True
+161,dev,4,beyond,new,short,dev-04-0-0,0,0,plate,cabinet,0,1,conflict,is,plate,cabinets,The plate beyond the cabinets [MASK] new.,-4.075390815734863,4.075390815734863,True
+162,dev,4,beyond,new,short,dev-04-0-0,0,0,plate,cabinet,1,0,conflict,are,plates,cabinet,The plates beyond the cabinet [MASK] new.,4.261472225189209,4.261472225189209,True
+163,dev,4,beyond,new,short,dev-04-0-0,0,0,plate,cabinet,1,1,match,are,plates,cabinets,The plates beyond the cabinets [MASK] new.,4.694212913513184,4.694212913513184,True
+164,dev,4,beyond,new,short,dev-04-0-1,0,1,bowl,cabinet,0,0,match,is,bowl,cabinet,The bowl beyond the cabinet [MASK] new.,-7.051558971405029,7.051558971405029,True
+165,dev,4,beyond,new,short,dev-04-0-1,0,1,bowl,cabinet,0,1,conflict,is,bowl,cabinets,The bowl beyond the cabinets [MASK] new.,-6.498934268951416,6.498934268951416,True
+166,dev,4,beyond,new,short,dev-04-0-1,0,1,bowl,cabinet,1,0,conflict,are,bowls,cabinet,The bowls beyond the cabinet [MASK] new.,3.6760473251342773,3.6760473251342773,True
+167,dev,4,beyond,new,short,dev-04-0-1,0,1,bowl,cabinet,1,1,match,are,bowls,cabinets,The bowls beyond the cabinets [MASK] new.,5.537328720092773,5.537328720092773,True
+168,dev,4,beyond,new,short,dev-04-1-0,1,0,lamp,table,0,0,match,is,lamp,table,The lamp beyond the table [MASK] new.,-8.401973724365234,8.401973724365234,True
+169,dev,4,beyond,new,short,dev-04-1-0,1,0,lamp,table,0,1,conflict,is,lamp,tables,The lamp beyond the tables [MASK] new.,-7.739101886749268,7.739101886749268,True
+170,dev,4,beyond,new,short,dev-04-1-0,1,0,lamp,table,1,0,conflict,are,lamps,table,The lamps beyond the table [MASK] new.,5.729677677154541,5.729677677154541,True
+171,dev,4,beyond,new,short,dev-04-1-0,1,0,lamp,table,1,1,match,are,lamps,tables,The lamps beyond the tables [MASK] new.,6.2060112953186035,6.2060112953186035,True
+172,dev,4,beyond,new,short,dev-04-1-1,1,1,clock,table,0,0,match,is,clock,table,The clock beyond the table [MASK] new.,-8.560200691223145,8.560200691223145,True
+173,dev,4,beyond,new,short,dev-04-1-1,1,1,clock,table,0,1,conflict,is,clock,tables,The clock beyond the tables [MASK] new.,-7.723689079284668,7.723689079284668,True
+174,dev,4,beyond,new,short,dev-04-1-1,1,1,clock,table,1,0,conflict,are,clocks,table,The clocks beyond the table [MASK] new.,6.102241516113281,6.102241516113281,True
+175,dev,4,beyond,new,short,dev-04-1-1,1,1,clock,table,1,1,match,are,clocks,tables,The clocks beyond the tables [MASK] new.,6.52640438079834,6.52640438079834,True
+176,dev,4,beyond,new,short,dev-04-2-0,2,0,coat,wall,0,0,match,is,coat,wall,The coat beyond the wall [MASK] new.,-6.062861919403076,6.062861919403076,True
+177,dev,4,beyond,new,short,dev-04-2-0,2,0,coat,wall,0,1,conflict,is,coat,walls,The coat beyond the walls [MASK] new.,-3.5997962951660156,3.5997962951660156,True
+178,dev,4,beyond,new,short,dev-04-2-0,2,0,coat,wall,1,0,conflict,are,coats,wall,The coats beyond the wall [MASK] new.,1.889721393585205,1.889721393585205,True
+179,dev,4,beyond,new,short,dev-04-2-0,2,0,coat,wall,1,1,match,are,coats,walls,The coats beyond the walls [MASK] new.,2.163590908050537,2.163590908050537,True
+180,dev,4,beyond,new,short,dev-04-2-1,2,1,shirt,wall,0,0,match,is,shirt,wall,The shirt beyond the wall [MASK] new.,-3.884687900543213,3.884687900543213,True
+181,dev,4,beyond,new,short,dev-04-2-1,2,1,shirt,wall,0,1,conflict,is,shirt,walls,The shirt beyond the walls [MASK] new.,-2.0351128578186035,2.0351128578186035,True
+182,dev,4,beyond,new,short,dev-04-2-1,2,1,shirt,wall,1,0,conflict,are,shirts,wall,The shirts beyond the wall [MASK] new.,0.6816263198852539,0.6816263198852539,True
+183,dev,4,beyond,new,short,dev-04-2-1,2,1,shirt,wall,1,1,match,are,shirts,walls,The shirts beyond the walls [MASK] new.,0.7732744216918945,0.7732744216918945,True
+184,dev,4,beyond,new,short,dev-04-3-0,3,0,bag,door,0,0,match,is,bag,door,The bag beyond the door [MASK] new.,-8.397945404052734,8.397945404052734,True
+185,dev,4,beyond,new,short,dev-04-3-0,3,0,bag,door,0,1,conflict,is,bag,doors,The bag beyond the doors [MASK] new.,-6.886261940002441,6.886261940002441,True
+186,dev,4,beyond,new,short,dev-04-3-0,3,0,bag,door,1,0,conflict,are,bags,door,The bags beyond the door [MASK] new.,3.018326759338379,3.018326759338379,True
+187,dev,4,beyond,new,short,dev-04-3-0,3,0,bag,door,1,1,match,are,bags,doors,The bags beyond the doors [MASK] new.,3.385751724243164,3.385751724243164,True
+188,dev,4,beyond,new,short,dev-04-3-1,3,1,box,door,0,0,match,is,box,door,The box beyond the door [MASK] new.,-8.458507537841797,8.458507537841797,True
+189,dev,4,beyond,new,short,dev-04-3-1,3,1,box,door,0,1,conflict,is,box,doors,The box beyond the doors [MASK] new.,-7.511363983154297,7.511363983154297,True
+190,dev,4,beyond,new,short,dev-04-3-1,3,1,box,door,1,0,conflict,are,boxes,door,The boxes beyond the door [MASK] new.,5.316625118255615,5.316625118255615,True
+191,dev,4,beyond,new,short,dev-04-3-1,3,1,box,door,1,1,match,are,boxes,doors,The boxes beyond the doors [MASK] new.,5.658526420593262,5.658526420593262,True
+192,dev,4,beyond,new,short,dev-04-4-0,4,0,bottle,window,0,0,match,is,bottle,window,The bottle beyond the window [MASK] new.,-6.7552809715271,6.7552809715271,True
+193,dev,4,beyond,new,short,dev-04-4-0,4,0,bottle,window,0,1,conflict,is,bottle,windows,The bottle beyond the windows [MASK] new.,-3.7279105186462402,3.7279105186462402,True
+194,dev,4,beyond,new,short,dev-04-4-0,4,0,bottle,window,1,0,conflict,are,bottles,window,The bottles beyond the window [MASK] new.,3.718906879425049,3.718906879425049,True
+195,dev,4,beyond,new,short,dev-04-4-0,4,0,bottle,window,1,1,match,are,bottles,windows,The bottles beyond the windows [MASK] new.,3.199188709259033,3.199188709259033,True
+196,dev,4,beyond,new,short,dev-04-4-1,4,1,glass,window,0,0,match,is,glass,window,The glass beyond the window [MASK] new.,-7.343874931335449,7.343874931335449,True
+197,dev,4,beyond,new,short,dev-04-4-1,4,1,glass,window,0,1,conflict,is,glass,windows,The glass beyond the windows [MASK] new.,-6.586122512817383,6.586122512817383,True
+198,dev,4,beyond,new,short,dev-04-4-1,4,1,glass,window,1,0,conflict,are,glasses,window,The glasses beyond the window [MASK] new.,4.374234676361084,4.374234676361084,True
+199,dev,4,beyond,new,short,dev-04-4-1,4,1,glass,window,1,1,match,are,glasses,windows,The glasses beyond the windows [MASK] new.,3.8655953407287598,3.8655953407287598,True
+200,dev,5,next to,damaged,long,dev-05-0-0,0,0,lamp,cabinet,0,0,match,is,lamp,cabinet,The lamp next to the cabinet [MASK] damaged.,-7.055227756500244,7.055227756500244,True
+201,dev,5,next to,damaged,long,dev-05-0-0,0,0,lamp,cabinet,0,1,conflict,is,lamp,cabinets,The lamp next to the cabinets [MASK] damaged.,-5.098830223083496,5.098830223083496,True
+202,dev,5,next to,damaged,long,dev-05-0-0,0,0,lamp,cabinet,1,0,conflict,are,lamps,cabinet,The lamps next to the cabinet [MASK] damaged.,5.193249702453613,5.193249702453613,True
+203,dev,5,next to,damaged,long,dev-05-0-0,0,0,lamp,cabinet,1,1,match,are,lamps,cabinets,The lamps next to the cabinets [MASK] damaged.,6.117493629455566,6.117493629455566,True
+204,dev,5,next to,damaged,long,dev-05-0-1,0,1,clock,cabinet,0,0,match,is,clock,cabinet,The clock next to the cabinet [MASK] damaged.,-7.297723293304443,7.297723293304443,True
+205,dev,5,next to,damaged,long,dev-05-0-1,0,1,clock,cabinet,0,1,conflict,is,clock,cabinets,The clock next to the cabinets [MASK] damaged.,-5.4308295249938965,5.4308295249938965,True
+206,dev,5,next to,damaged,long,dev-05-0-1,0,1,clock,cabinet,1,0,conflict,are,clocks,cabinet,The clocks next to the cabinet [MASK] damaged.,5.686777591705322,5.686777591705322,True
+207,dev,5,next to,damaged,long,dev-05-0-1,0,1,clock,cabinet,1,1,match,are,clocks,cabinets,The clocks next to the cabinets [MASK] damaged.,6.426571369171143,6.426571369171143,True
+208,dev,5,next to,damaged,long,dev-05-1-0,1,0,coat,table,0,0,match,is,coat,table,The coat next to the table [MASK] damaged.,-6.439682483673096,6.439682483673096,True
+209,dev,5,next to,damaged,long,dev-05-1-0,1,0,coat,table,0,1,conflict,is,coat,tables,The coat next to the tables [MASK] damaged.,-3.6095547676086426,3.6095547676086426,True
+210,dev,5,next to,damaged,long,dev-05-1-0,1,0,coat,table,1,0,conflict,are,coats,table,The coats next to the table [MASK] damaged.,2.372502326965332,2.372502326965332,True
+211,dev,5,next to,damaged,long,dev-05-1-0,1,0,coat,table,1,1,match,are,coats,tables,The coats next to the tables [MASK] damaged.,4.323343753814697,4.323343753814697,True
+212,dev,5,next to,damaged,long,dev-05-1-1,1,1,shirt,table,0,0,match,is,shirt,table,The shirt next to the table [MASK] damaged.,-7.435750961303711,7.435750961303711,True
+213,dev,5,next to,damaged,long,dev-05-1-1,1,1,shirt,table,0,1,conflict,is,shirt,tables,The shirt next to the tables [MASK] damaged.,-4.0021233558654785,4.0021233558654785,True
+214,dev,5,next to,damaged,long,dev-05-1-1,1,1,shirt,table,1,0,conflict,are,shirts,table,The shirts next to the table [MASK] damaged.,2.872920036315918,2.872920036315918,True
+215,dev,5,next to,damaged,long,dev-05-1-1,1,1,shirt,table,1,1,match,are,shirts,tables,The shirts next to the tables [MASK] damaged.,3.716771125793457,3.716771125793457,True
+216,dev,5,next to,damaged,long,dev-05-2-0,2,0,bag,wall,0,0,match,is,bag,wall,The bag next to the wall [MASK] damaged.,-7.695667266845703,7.695667266845703,True
+217,dev,5,next to,damaged,long,dev-05-2-0,2,0,bag,wall,0,1,conflict,is,bag,walls,The bag next to the walls [MASK] damaged.,-5.023227691650391,5.023227691650391,True
+218,dev,5,next to,damaged,long,dev-05-2-0,2,0,bag,wall,1,0,conflict,are,bags,wall,The bags next to the wall [MASK] damaged.,3.7045717239379883,3.7045717239379883,True
+219,dev,5,next to,damaged,long,dev-05-2-0,2,0,bag,wall,1,1,match,are,bags,walls,The bags next to the walls [MASK] damaged.,4.3787078857421875,4.3787078857421875,True
+220,dev,5,next to,damaged,long,dev-05-2-1,2,1,box,wall,0,0,match,is,box,wall,The box next to the wall [MASK] damaged.,-7.764857292175293,7.764857292175293,True
+221,dev,5,next to,damaged,long,dev-05-2-1,2,1,box,wall,0,1,conflict,is,box,walls,The box next to the walls [MASK] damaged.,-5.681672096252441,5.681672096252441,True
+222,dev,5,next to,damaged,long,dev-05-2-1,2,1,box,wall,1,0,conflict,are,boxes,wall,The boxes next to the wall [MASK] damaged.,5.331601619720459,5.331601619720459,True
+223,dev,5,next to,damaged,long,dev-05-2-1,2,1,box,wall,1,1,match,are,boxes,walls,The boxes next to the walls [MASK] damaged.,6.029813289642334,6.029813289642334,True
+224,dev,5,next to,damaged,long,dev-05-3-0,3,0,bottle,door,0,0,match,is,bottle,door,The bottle next to the door [MASK] damaged.,-7.168444633483887,7.168444633483887,True
+225,dev,5,next to,damaged,long,dev-05-3-0,3,0,bottle,door,0,1,conflict,is,bottle,doors,The bottle next to the doors [MASK] damaged.,-3.632638454437256,3.632638454437256,True
+226,dev,5,next to,damaged,long,dev-05-3-0,3,0,bottle,door,1,0,conflict,are,bottles,door,The bottles next to the door [MASK] damaged.,4.461463928222656,4.461463928222656,True
+227,dev,5,next to,damaged,long,dev-05-3-0,3,0,bottle,door,1,1,match,are,bottles,doors,The bottles next to the doors [MASK] damaged.,5.301510810852051,5.301510810852051,True
+228,dev,5,next to,damaged,long,dev-05-3-1,3,1,glass,door,0,0,match,is,glass,door,The glass next to the door [MASK] damaged.,-6.301632881164551,6.301632881164551,True
+229,dev,5,next to,damaged,long,dev-05-3-1,3,1,glass,door,0,1,conflict,is,glass,doors,The glass next to the doors [MASK] damaged.,-3.50050687789917,3.50050687789917,True
+230,dev,5,next to,damaged,long,dev-05-3-1,3,1,glass,door,1,0,conflict,are,glasses,door,The glasses next to the door [MASK] damaged.,3.1849403381347656,3.1849403381347656,True
+231,dev,5,next to,damaged,long,dev-05-3-1,3,1,glass,door,1,1,match,are,glasses,doors,The glasses next to the doors [MASK] damaged.,4.3709716796875,4.3709716796875,True
+232,dev,5,next to,damaged,long,dev-05-4-0,4,0,shell,window,0,0,match,is,shell,window,The shell next to the window [MASK] damaged.,-5.934135437011719,5.934135437011719,True
+233,dev,5,next to,damaged,long,dev-05-4-0,4,0,shell,window,0,1,conflict,is,shell,windows,The shell next to the windows [MASK] damaged.,-3.551520347595215,3.551520347595215,True
+234,dev,5,next to,damaged,long,dev-05-4-0,4,0,shell,window,1,0,conflict,are,shells,window,The shells next to the window [MASK] damaged.,3.8130059242248535,3.8130059242248535,True
+235,dev,5,next to,damaged,long,dev-05-4-0,4,0,shell,window,1,1,match,are,shells,windows,The shells next to the windows [MASK] damaged.,5.219023704528809,5.219023704528809,True
+236,dev,5,next to,damaged,long,dev-05-4-1,4,1,stone,window,0,0,match,is,stone,window,The stone next to the window [MASK] damaged.,-5.0239973068237305,5.0239973068237305,True
+237,dev,5,next to,damaged,long,dev-05-4-1,4,1,stone,window,0,1,conflict,is,stone,windows,The stone next to the windows [MASK] damaged.,-2.8733596801757812,2.8733596801757812,True
+238,dev,5,next to,damaged,long,dev-05-4-1,4,1,stone,window,1,0,conflict,are,stones,window,The stones next to the window [MASK] damaged.,4.4342169761657715,4.4342169761657715,True
+239,dev,5,next to,damaged,long,dev-05-4-1,4,1,stone,window,1,1,match,are,stones,windows,The stones next to the windows [MASK] damaged.,5.325916290283203,5.325916290283203,True
+240,dev,6,in front of,dirty,long,dev-06-0-0,0,0,coat,cabinet,0,0,match,is,coat,cabinet,The coat in front of the cabinet [MASK] dirty.,-6.777761459350586,6.777761459350586,True
+241,dev,6,in front of,dirty,long,dev-06-0-0,0,0,coat,cabinet,0,1,conflict,is,coat,cabinets,The coat in front of the cabinets [MASK] dirty.,-4.973903179168701,4.973903179168701,True
+242,dev,6,in front of,dirty,long,dev-06-0-0,0,0,coat,cabinet,1,0,conflict,are,coats,cabinet,The coats in front of the cabinet [MASK] dirty.,4.883415222167969,4.883415222167969,True
+243,dev,6,in front of,dirty,long,dev-06-0-0,0,0,coat,cabinet,1,1,match,are,coats,cabinets,The coats in front of the cabinets [MASK] dirty.,5.285545825958252,5.285545825958252,True
+244,dev,6,in front of,dirty,long,dev-06-0-1,0,1,shirt,cabinet,0,0,match,is,shirt,cabinet,The shirt in front of the cabinet [MASK] dirty.,-6.906787395477295,6.906787395477295,True
+245,dev,6,in front of,dirty,long,dev-06-0-1,0,1,shirt,cabinet,0,1,conflict,is,shirt,cabinets,The shirt in front of the cabinets [MASK] dirty.,-5.360406875610352,5.360406875610352,True
+246,dev,6,in front of,dirty,long,dev-06-0-1,0,1,shirt,cabinet,1,0,conflict,are,shirts,cabinet,The shirts in front of the cabinet [MASK] dirty.,5.453097343444824,5.453097343444824,True
+247,dev,6,in front of,dirty,long,dev-06-0-1,0,1,shirt,cabinet,1,1,match,are,shirts,cabinets,The shirts in front of the cabinets [MASK] dirty.,5.770586967468262,5.770586967468262,True
+248,dev,6,in front of,dirty,long,dev-06-1-0,1,0,bag,table,0,0,match,is,bag,table,The bag in front of the table [MASK] dirty.,-7.842221260070801,7.842221260070801,True
+249,dev,6,in front of,dirty,long,dev-06-1-0,1,0,bag,table,0,1,conflict,is,bag,tables,The bag in front of the tables [MASK] dirty.,-7.052982330322266,7.052982330322266,True
+250,dev,6,in front of,dirty,long,dev-06-1-0,1,0,bag,table,1,0,conflict,are,bags,table,The bags in front of the table [MASK] dirty.,5.504463195800781,5.504463195800781,True
+251,dev,6,in front of,dirty,long,dev-06-1-0,1,0,bag,table,1,1,match,are,bags,tables,The bags in front of the tables [MASK] dirty.,5.690340995788574,5.690340995788574,True
+252,dev,6,in front of,dirty,long,dev-06-1-1,1,1,box,table,0,0,match,is,box,table,The box in front of the table [MASK] dirty.,-7.838675498962402,7.838675498962402,True
+253,dev,6,in front of,dirty,long,dev-06-1-1,1,1,box,table,0,1,conflict,is,box,tables,The box in front of the tables [MASK] dirty.,-6.97669792175293,6.97669792175293,True
+254,dev,6,in front of,dirty,long,dev-06-1-1,1,1,box,table,1,0,conflict,are,boxes,table,The boxes in front of the table [MASK] dirty.,6.161489009857178,6.161489009857178,True
+255,dev,6,in front of,dirty,long,dev-06-1-1,1,1,box,table,1,1,match,are,boxes,tables,The boxes in front of the tables [MASK] dirty.,6.4062323570251465,6.4062323570251465,True
+256,dev,6,in front of,dirty,long,dev-06-2-0,2,0,bottle,wall,0,0,match,is,bottle,wall,The bottle in front of the wall [MASK] dirty.,-7.126208782196045,7.126208782196045,True
+257,dev,6,in front of,dirty,long,dev-06-2-0,2,0,bottle,wall,0,1,conflict,is,bottle,walls,The bottle in front of the walls [MASK] dirty.,-4.7201924324035645,4.7201924324035645,True
+258,dev,6,in front of,dirty,long,dev-06-2-0,2,0,bottle,wall,1,0,conflict,are,bottles,wall,The bottles in front of the wall [MASK] dirty.,6.023195743560791,6.023195743560791,True
+259,dev,6,in front of,dirty,long,dev-06-2-0,2,0,bottle,wall,1,1,match,are,bottles,walls,The bottles in front of the walls [MASK] dirty.,6.1451873779296875,6.1451873779296875,True
+260,dev,6,in front of,dirty,long,dev-06-2-1,2,1,glass,wall,0,0,match,is,glass,wall,The glass in front of the wall [MASK] dirty.,-5.656108856201172,5.656108856201172,True
+261,dev,6,in front of,dirty,long,dev-06-2-1,2,1,glass,wall,0,1,conflict,is,glass,walls,The glass in front of the walls [MASK] dirty.,-4.161463737487793,4.161463737487793,True
+262,dev,6,in front of,dirty,long,dev-06-2-1,2,1,glass,wall,1,0,conflict,are,glasses,wall,The glasses in front of the wall [MASK] dirty.,5.786774635314941,5.786774635314941,True
+263,dev,6,in front of,dirty,long,dev-06-2-1,2,1,glass,wall,1,1,match,are,glasses,walls,The glasses in front of the walls [MASK] dirty.,5.923365592956543,5.923365592956543,True
+264,dev,6,in front of,dirty,long,dev-06-3-0,3,0,shell,door,0,0,match,is,shell,door,The shell in front of the door [MASK] dirty.,-5.841154098510742,5.841154098510742,True
+265,dev,6,in front of,dirty,long,dev-06-3-0,3,0,shell,door,0,1,conflict,is,shell,doors,The shell in front of the doors [MASK] dirty.,-4.761091232299805,4.761091232299805,True
+266,dev,6,in front of,dirty,long,dev-06-3-0,3,0,shell,door,1,0,conflict,are,shells,door,The shells in front of the door [MASK] dirty.,4.0510478019714355,4.0510478019714355,True
+267,dev,6,in front of,dirty,long,dev-06-3-0,3,0,shell,door,1,1,match,are,shells,doors,The shells in front of the doors [MASK] dirty.,5.073798656463623,5.073798656463623,True
+268,dev,6,in front of,dirty,long,dev-06-3-1,3,1,stone,door,0,0,match,is,stone,door,The stone in front of the door [MASK] dirty.,-4.750130653381348,4.750130653381348,True
+269,dev,6,in front of,dirty,long,dev-06-3-1,3,1,stone,door,0,1,conflict,is,stone,doors,The stone in front of the doors [MASK] dirty.,-3.571104049682617,3.571104049682617,True
+270,dev,6,in front of,dirty,long,dev-06-3-1,3,1,stone,door,1,0,conflict,are,stones,door,The stones in front of the door [MASK] dirty.,4.799501895904541,4.799501895904541,True
+271,dev,6,in front of,dirty,long,dev-06-3-1,3,1,stone,door,1,1,match,are,stones,doors,The stones in front of the doors [MASK] dirty.,5.167584419250488,5.167584419250488,True
+272,dev,6,in front of,dirty,long,dev-06-4-0,4,0,key,window,0,0,match,is,key,window,The key in front of the window [MASK] dirty.,-6.913885593414307,6.913885593414307,True
+273,dev,6,in front of,dirty,long,dev-06-4-0,4,0,key,window,0,1,conflict,is,key,windows,The key in front of the windows [MASK] dirty.,-5.795474052429199,5.795474052429199,True
+274,dev,6,in front of,dirty,long,dev-06-4-0,4,0,key,window,1,0,conflict,are,keys,window,The keys in front of the window [MASK] dirty.,5.437008857727051,5.437008857727051,True
+275,dev,6,in front of,dirty,long,dev-06-4-0,4,0,key,window,1,1,match,are,keys,windows,The keys in front of the windows [MASK] dirty.,5.869594097137451,5.869594097137451,True
+276,dev,6,in front of,dirty,long,dev-06-4-1,4,1,coin,window,0,0,match,is,coin,window,The coin in front of the window [MASK] dirty.,-6.55669641494751,6.55669641494751,True
+277,dev,6,in front of,dirty,long,dev-06-4-1,4,1,coin,window,0,1,conflict,is,coin,windows,The coin in front of the windows [MASK] dirty.,-4.159414768218994,4.159414768218994,True
+278,dev,6,in front of,dirty,long,dev-06-4-1,4,1,coin,window,1,0,conflict,are,coins,window,The coins in front of the window [MASK] dirty.,4.7750325202941895,4.7750325202941895,True
+279,dev,6,in front of,dirty,long,dev-06-4-1,4,1,coin,window,1,1,match,are,coins,windows,The coins in front of the windows [MASK] dirty.,4.7948503494262695,4.7948503494262695,True
+280,dev,7,close to,heavy,long,dev-07-0-0,0,0,bag,cabinet,0,0,match,is,bag,cabinet,The bag close to the cabinet [MASK] heavy.,-7.949280738830566,7.949280738830566,True
+281,dev,7,close to,heavy,long,dev-07-0-0,0,0,bag,cabinet,0,1,conflict,is,bag,cabinets,The bag close to the cabinets [MASK] heavy.,-6.837716102600098,6.837716102600098,True
+282,dev,7,close to,heavy,long,dev-07-0-0,0,0,bag,cabinet,1,0,conflict,are,bags,cabinet,The bags close to the cabinet [MASK] heavy.,4.527589321136475,4.527589321136475,True
+283,dev,7,close to,heavy,long,dev-07-0-0,0,0,bag,cabinet,1,1,match,are,bags,cabinets,The bags close to the cabinets [MASK] heavy.,5.030275821685791,5.030275821685791,True
+284,dev,7,close to,heavy,long,dev-07-0-1,0,1,box,cabinet,0,0,match,is,box,cabinet,The box close to the cabinet [MASK] heavy.,-8.063373565673828,8.063373565673828,True
+285,dev,7,close to,heavy,long,dev-07-0-1,0,1,box,cabinet,0,1,conflict,is,box,cabinets,The box close to the cabinets [MASK] heavy.,-7.03316068649292,7.03316068649292,True
+286,dev,7,close to,heavy,long,dev-07-0-1,0,1,box,cabinet,1,0,conflict,are,boxes,cabinet,The boxes close to the cabinet [MASK] heavy.,5.587581157684326,5.587581157684326,True
+287,dev,7,close to,heavy,long,dev-07-0-1,0,1,box,cabinet,1,1,match,are,boxes,cabinets,The boxes close to the cabinets [MASK] heavy.,6.1731061935424805,6.1731061935424805,True
+288,dev,7,close to,heavy,long,dev-07-1-0,1,0,bottle,table,0,0,match,is,bottle,table,The bottle close to the table [MASK] heavy.,-7.526477336883545,7.526477336883545,True
+289,dev,7,close to,heavy,long,dev-07-1-0,1,0,bottle,table,0,1,conflict,is,bottle,tables,The bottle close to the tables [MASK] heavy.,-5.6372785568237305,5.6372785568237305,True
+290,dev,7,close to,heavy,long,dev-07-1-0,1,0,bottle,table,1,0,conflict,are,bottles,table,The bottles close to the table [MASK] heavy.,5.049706935882568,5.049706935882568,True
+291,dev,7,close to,heavy,long,dev-07-1-0,1,0,bottle,table,1,1,match,are,bottles,tables,The bottles close to the tables [MASK] heavy.,5.550133228302002,5.550133228302002,True
+292,dev,7,close to,heavy,long,dev-07-1-1,1,1,glass,table,0,0,match,is,glass,table,The glass close to the table [MASK] heavy.,-6.979987621307373,6.979987621307373,True
+293,dev,7,close to,heavy,long,dev-07-1-1,1,1,glass,table,0,1,conflict,is,glass,tables,The glass close to the tables [MASK] heavy.,-4.6305999755859375,4.6305999755859375,True
+294,dev,7,close to,heavy,long,dev-07-1-1,1,1,glass,table,1,0,conflict,are,glasses,table,The glasses close to the table [MASK] heavy.,5.015860080718994,5.015860080718994,True
+295,dev,7,close to,heavy,long,dev-07-1-1,1,1,glass,table,1,1,match,are,glasses,tables,The glasses close to the tables [MASK] heavy.,5.50734281539917,5.50734281539917,True
+296,dev,7,close to,heavy,long,dev-07-2-0,2,0,shell,wall,0,0,match,is,shell,wall,The shell close to the wall [MASK] heavy.,-6.271457672119141,6.271457672119141,True
+297,dev,7,close to,heavy,long,dev-07-2-0,2,0,shell,wall,0,1,conflict,is,shell,walls,The shell close to the walls [MASK] heavy.,-4.404156684875488,4.404156684875488,True
+298,dev,7,close to,heavy,long,dev-07-2-0,2,0,shell,wall,1,0,conflict,are,shells,wall,The shells close to the wall [MASK] heavy.,4.857308864593506,4.857308864593506,True
+299,dev,7,close to,heavy,long,dev-07-2-0,2,0,shell,wall,1,1,match,are,shells,walls,The shells close to the walls [MASK] heavy.,4.959253787994385,4.959253787994385,True
+300,dev,7,close to,heavy,long,dev-07-2-1,2,1,stone,wall,0,0,match,is,stone,wall,The stone close to the wall [MASK] heavy.,-4.916438579559326,4.916438579559326,True
+301,dev,7,close to,heavy,long,dev-07-2-1,2,1,stone,wall,0,1,conflict,is,stone,walls,The stone close to the walls [MASK] heavy.,-3.72723388671875,3.72723388671875,True
+302,dev,7,close to,heavy,long,dev-07-2-1,2,1,stone,wall,1,0,conflict,are,stones,wall,The stones close to the wall [MASK] heavy.,5.700904369354248,5.700904369354248,True
+303,dev,7,close to,heavy,long,dev-07-2-1,2,1,stone,wall,1,1,match,are,stones,walls,The stones close to the walls [MASK] heavy.,6.084420204162598,6.084420204162598,True
+304,dev,7,close to,heavy,long,dev-07-3-0,3,0,key,door,0,0,match,is,key,door,The key close to the door [MASK] heavy.,-8.686044692993164,8.686044692993164,True
+305,dev,7,close to,heavy,long,dev-07-3-0,3,0,key,door,0,1,conflict,is,key,doors,The key close to the doors [MASK] heavy.,-7.691488742828369,7.691488742828369,True
+306,dev,7,close to,heavy,long,dev-07-3-0,3,0,key,door,1,0,conflict,are,keys,door,The keys close to the door [MASK] heavy.,5.957398891448975,5.957398891448975,True
+307,dev,7,close to,heavy,long,dev-07-3-0,3,0,key,door,1,1,match,are,keys,doors,The keys close to the doors [MASK] heavy.,6.157575607299805,6.157575607299805,True
+308,dev,7,close to,heavy,long,dev-07-3-1,3,1,coin,door,0,0,match,is,coin,door,The coin close to the door [MASK] heavy.,-5.959316253662109,5.959316253662109,True
+309,dev,7,close to,heavy,long,dev-07-3-1,3,1,coin,door,0,1,conflict,is,coin,doors,The coin close to the doors [MASK] heavy.,-4.341211318969727,4.341211318969727,True
+310,dev,7,close to,heavy,long,dev-07-3-1,3,1,coin,door,1,0,conflict,are,coins,door,The coins close to the door [MASK] heavy.,4.091672420501709,4.091672420501709,True
+311,dev,7,close to,heavy,long,dev-07-3-1,3,1,coin,door,1,1,match,are,coins,doors,The coins close to the doors [MASK] heavy.,4.444027900695801,4.444027900695801,True
+312,dev,7,close to,heavy,long,dev-07-4-0,4,0,pen,window,0,0,match,is,pen,window,The pen close to the window [MASK] heavy.,-7.1161909103393555,7.1161909103393555,True
+313,dev,7,close to,heavy,long,dev-07-4-0,4,0,pen,window,0,1,conflict,is,pen,windows,The pen close to the windows [MASK] heavy.,-4.211422443389893,4.211422443389893,True
+314,dev,7,close to,heavy,long,dev-07-4-0,4,0,pen,window,1,0,conflict,are,pens,window,The pens close to the window [MASK] heavy.,4.127769947052002,4.127769947052002,True
+315,dev,7,close to,heavy,long,dev-07-4-0,4,0,pen,window,1,1,match,are,pens,windows,The pens close to the windows [MASK] heavy.,4.026255130767822,4.026255130767822,True
+316,dev,7,close to,heavy,long,dev-07-4-1,4,1,ring,window,0,0,match,is,ring,window,The ring close to the window [MASK] heavy.,-7.0113396644592285,7.0113396644592285,True
+317,dev,7,close to,heavy,long,dev-07-4-1,4,1,ring,window,0,1,conflict,is,ring,windows,The ring close to the windows [MASK] heavy.,-5.5948896408081055,5.5948896408081055,True
+318,dev,7,close to,heavy,long,dev-07-4-1,4,1,ring,window,1,0,conflict,are,rings,window,The rings close to the window [MASK] heavy.,5.14145565032959,5.14145565032959,True
+319,dev,7,close to,heavy,long,dev-07-4-1,4,1,ring,window,1,1,match,are,rings,windows,The rings close to the windows [MASK] heavy.,4.936929702758789,4.936929702758789,True
+320,dev,8,on top of,wet,long,dev-08-0-0,0,0,bottle,cabinet,0,0,match,is,bottle,cabinet,The bottle on top of the cabinet [MASK] wet.,-7.188624382019043,7.188624382019043,True
+321,dev,8,on top of,wet,long,dev-08-0-0,0,0,bottle,cabinet,0,1,conflict,is,bottle,cabinets,The bottle on top of the cabinets [MASK] wet.,-5.313114166259766,5.313114166259766,True
+322,dev,8,on top of,wet,long,dev-08-0-0,0,0,bottle,cabinet,1,0,conflict,are,bottles,cabinet,The bottles on top of the cabinet [MASK] wet.,5.486134052276611,5.486134052276611,True
+323,dev,8,on top of,wet,long,dev-08-0-0,0,0,bottle,cabinet,1,1,match,are,bottles,cabinets,The bottles on top of the cabinets [MASK] wet.,5.92882776260376,5.92882776260376,True
+324,dev,8,on top of,wet,long,dev-08-0-1,0,1,glass,cabinet,0,0,match,is,glass,cabinet,The glass on top of the cabinet [MASK] wet.,-6.21640682220459,6.21640682220459,True
+325,dev,8,on top of,wet,long,dev-08-0-1,0,1,glass,cabinet,0,1,conflict,is,glass,cabinets,The glass on top of the cabinets [MASK] wet.,-3.7873220443725586,3.7873220443725586,True
+326,dev,8,on top of,wet,long,dev-08-0-1,0,1,glass,cabinet,1,0,conflict,are,glasses,cabinet,The glasses on top of the cabinet [MASK] wet.,5.761382102966309,5.761382102966309,True
+327,dev,8,on top of,wet,long,dev-08-0-1,0,1,glass,cabinet,1,1,match,are,glasses,cabinets,The glasses on top of the cabinets [MASK] wet.,6.244393348693848,6.244393348693848,True
+328,dev,8,on top of,wet,long,dev-08-1-0,1,0,shell,table,0,0,match,is,shell,table,The shell on top of the table [MASK] wet.,-6.1229634284973145,6.1229634284973145,True
+329,dev,8,on top of,wet,long,dev-08-1-0,1,0,shell,table,0,1,conflict,is,shell,tables,The shell on top of the tables [MASK] wet.,-3.1331281661987305,3.1331281661987305,True
+330,dev,8,on top of,wet,long,dev-08-1-0,1,0,shell,table,1,0,conflict,are,shells,table,The shells on top of the table [MASK] wet.,4.784592628479004,4.784592628479004,True
+331,dev,8,on top of,wet,long,dev-08-1-0,1,0,shell,table,1,1,match,are,shells,tables,The shells on top of the tables [MASK] wet.,5.126666069030762,5.126666069030762,True
+332,dev,8,on top of,wet,long,dev-08-1-1,1,1,stone,table,0,0,match,is,stone,table,The stone on top of the table [MASK] wet.,-5.5816216468811035,5.5816216468811035,True
+333,dev,8,on top of,wet,long,dev-08-1-1,1,1,stone,table,0,1,conflict,is,stone,tables,The stone on top of the tables [MASK] wet.,-3.006333351135254,3.006333351135254,True
+334,dev,8,on top of,wet,long,dev-08-1-1,1,1,stone,table,1,0,conflict,are,stones,table,The stones on top of the table [MASK] wet.,4.749369144439697,4.749369144439697,True
+335,dev,8,on top of,wet,long,dev-08-1-1,1,1,stone,table,1,1,match,are,stones,tables,The stones on top of the tables [MASK] wet.,5.117691993713379,5.117691993713379,True
+336,dev,8,on top of,wet,long,dev-08-2-0,2,0,key,wall,0,0,match,is,key,wall,The key on top of the wall [MASK] wet.,-6.891499996185303,6.891499996185303,True
+337,dev,8,on top of,wet,long,dev-08-2-0,2,0,key,wall,0,1,conflict,is,key,walls,The key on top of the walls [MASK] wet.,-3.3734793663024902,3.3734793663024902,True
+338,dev,8,on top of,wet,long,dev-08-2-0,2,0,key,wall,1,0,conflict,are,keys,wall,The keys on top of the wall [MASK] wet.,5.448369026184082,5.448369026184082,True
+339,dev,8,on top of,wet,long,dev-08-2-0,2,0,key,wall,1,1,match,are,keys,walls,The keys on top of the walls [MASK] wet.,5.765458106994629,5.765458106994629,True
+340,dev,8,on top of,wet,long,dev-08-2-1,2,1,coin,wall,0,0,match,is,coin,wall,The coin on top of the wall [MASK] wet.,-5.610117435455322,5.610117435455322,True
+341,dev,8,on top of,wet,long,dev-08-2-1,2,1,coin,wall,0,1,conflict,is,coin,walls,The coin on top of the walls [MASK] wet.,-1.5311012268066406,1.5311012268066406,True
+342,dev,8,on top of,wet,long,dev-08-2-1,2,1,coin,wall,1,0,conflict,are,coins,wall,The coins on top of the wall [MASK] wet.,4.577639102935791,4.577639102935791,True
+343,dev,8,on top of,wet,long,dev-08-2-1,2,1,coin,wall,1,1,match,are,coins,walls,The coins on top of the walls [MASK] wet.,4.832956790924072,4.832956790924072,True
+344,dev,8,on top of,wet,long,dev-08-3-0,3,0,pen,door,0,0,match,is,pen,door,The pen on top of the door [MASK] wet.,-6.466680526733398,6.466680526733398,True
+345,dev,8,on top of,wet,long,dev-08-3-0,3,0,pen,door,0,1,conflict,is,pen,doors,The pen on top of the doors [MASK] wet.,-3.7830491065979004,3.7830491065979004,True
+346,dev,8,on top of,wet,long,dev-08-3-0,3,0,pen,door,1,0,conflict,are,pens,door,The pens on top of the door [MASK] wet.,3.9509124755859375,3.9509124755859375,True
+347,dev,8,on top of,wet,long,dev-08-3-0,3,0,pen,door,1,1,match,are,pens,doors,The pens on top of the doors [MASK] wet.,5.116603374481201,5.116603374481201,True
+348,dev,8,on top of,wet,long,dev-08-3-1,3,1,ring,door,0,0,match,is,ring,door,The ring on top of the door [MASK] wet.,-6.042826175689697,6.042826175689697,True
+349,dev,8,on top of,wet,long,dev-08-3-1,3,1,ring,door,0,1,conflict,is,ring,doors,The ring on top of the doors [MASK] wet.,-4.092156410217285,4.092156410217285,True
+350,dev,8,on top of,wet,long,dev-08-3-1,3,1,ring,door,1,0,conflict,are,rings,door,The rings on top of the door [MASK] wet.,4.206748962402344,4.206748962402344,True
+351,dev,8,on top of,wet,long,dev-08-3-1,3,1,ring,door,1,1,match,are,rings,doors,The rings on top of the doors [MASK] wet.,5.2717180252075195,5.2717180252075195,True
+352,dev,8,on top of,wet,long,dev-08-4-0,4,0,chain,window,0,0,match,is,chain,window,The chain on top of the window [MASK] wet.,-6.178783893585205,6.178783893585205,True
+353,dev,8,on top of,wet,long,dev-08-4-0,4,0,chain,window,0,1,conflict,is,chain,windows,The chain on top of the windows [MASK] wet.,-4.279774188995361,4.279774188995361,True
+354,dev,8,on top of,wet,long,dev-08-4-0,4,0,chain,window,1,0,conflict,are,chains,window,The chains on top of the window [MASK] wet.,4.451726913452148,4.451726913452148,True
+355,dev,8,on top of,wet,long,dev-08-4-0,4,0,chain,window,1,1,match,are,chains,windows,The chains on top of the windows [MASK] wet.,5.359903812408447,5.359903812408447,True
+356,dev,8,on top of,wet,long,dev-08-4-1,4,1,book,window,0,0,match,is,book,window,The book on top of the window [MASK] wet.,-7.057178497314453,7.057178497314453,True
+357,dev,8,on top of,wet,long,dev-08-4-1,4,1,book,window,0,1,conflict,is,book,windows,The book on top of the windows [MASK] wet.,-5.979824542999268,5.979824542999268,True
+358,dev,8,on top of,wet,long,dev-08-4-1,4,1,book,window,1,0,conflict,are,books,window,The books on top of the window [MASK] wet.,4.567024230957031,4.567024230957031,True
+359,dev,8,on top of,wet,long,dev-08-4-1,4,1,book,window,1,1,match,are,books,windows,The books on top of the windows [MASK] wet.,5.670659065246582,5.670659065246582,True
+360,dev,9,across from,broken,long,dev-09-0-0,0,0,shell,cabinet,0,0,match,is,shell,cabinet,The shell across from the cabinet [MASK] broken.,-7.4126739501953125,7.4126739501953125,True
+361,dev,9,across from,broken,long,dev-09-0-0,0,0,shell,cabinet,0,1,conflict,is,shell,cabinets,The shell across from the cabinets [MASK] broken.,-5.8656086921691895,5.8656086921691895,True
+362,dev,9,across from,broken,long,dev-09-0-0,0,0,shell,cabinet,1,0,conflict,are,shells,cabinet,The shells across from the cabinet [MASK] broken.,3.5603103637695312,3.5603103637695312,True
+363,dev,9,across from,broken,long,dev-09-0-0,0,0,shell,cabinet,1,1,match,are,shells,cabinets,The shells across from the cabinets [MASK] broken.,5.279318809509277,5.279318809509277,True
+364,dev,9,across from,broken,long,dev-09-0-1,0,1,stone,cabinet,0,0,match,is,stone,cabinet,The stone across from the cabinet [MASK] broken.,-6.8510918617248535,6.8510918617248535,True
+365,dev,9,across from,broken,long,dev-09-0-1,0,1,stone,cabinet,0,1,conflict,is,stone,cabinets,The stone across from the cabinets [MASK] broken.,-4.276605606079102,4.276605606079102,True
+366,dev,9,across from,broken,long,dev-09-0-1,0,1,stone,cabinet,1,0,conflict,are,stones,cabinet,The stones across from the cabinet [MASK] broken.,4.2722554206848145,4.2722554206848145,True
+367,dev,9,across from,broken,long,dev-09-0-1,0,1,stone,cabinet,1,1,match,are,stones,cabinets,The stones across from the cabinets [MASK] broken.,5.656507968902588,5.656507968902588,True
+368,dev,9,across from,broken,long,dev-09-1-0,1,0,key,table,0,0,match,is,key,table,The key across from the table [MASK] broken.,-9.053617477416992,9.053617477416992,True
+369,dev,9,across from,broken,long,dev-09-1-0,1,0,key,table,0,1,conflict,is,key,tables,The key across from the tables [MASK] broken.,-7.978094100952148,7.978094100952148,True
+370,dev,9,across from,broken,long,dev-09-1-0,1,0,key,table,1,0,conflict,are,keys,table,The keys across from the table [MASK] broken.,5.786463260650635,5.786463260650635,True
+371,dev,9,across from,broken,long,dev-09-1-0,1,0,key,table,1,1,match,are,keys,tables,The keys across from the tables [MASK] broken.,6.171962738037109,6.171962738037109,True
+372,dev,9,across from,broken,long,dev-09-1-1,1,1,coin,table,0,0,match,is,coin,table,The coin across from the table [MASK] broken.,-8.5610990524292,8.5610990524292,True
+373,dev,9,across from,broken,long,dev-09-1-1,1,1,coin,table,0,1,conflict,is,coin,tables,The coin across from the tables [MASK] broken.,-7.196456432342529,7.196456432342529,True
+374,dev,9,across from,broken,long,dev-09-1-1,1,1,coin,table,1,0,conflict,are,coins,table,The coins across from the table [MASK] broken.,5.121176719665527,5.121176719665527,True
+375,dev,9,across from,broken,long,dev-09-1-1,1,1,coin,table,1,1,match,are,coins,tables,The coins across from the tables [MASK] broken.,5.508808612823486,5.508808612823486,True
+376,dev,9,across from,broken,long,dev-09-2-0,2,0,pen,wall,0,0,match,is,pen,wall,The pen across from the wall [MASK] broken.,-7.61247444152832,7.61247444152832,True
+377,dev,9,across from,broken,long,dev-09-2-0,2,0,pen,wall,0,1,conflict,is,pen,walls,The pen across from the walls [MASK] broken.,-4.988552093505859,4.988552093505859,True
+378,dev,9,across from,broken,long,dev-09-2-0,2,0,pen,wall,1,0,conflict,are,pens,wall,The pens across from the wall [MASK] broken.,4.947909832000732,4.947909832000732,True
+379,dev,9,across from,broken,long,dev-09-2-0,2,0,pen,wall,1,1,match,are,pens,walls,The pens across from the walls [MASK] broken.,5.797029495239258,5.797029495239258,True
+380,dev,9,across from,broken,long,dev-09-2-1,2,1,ring,wall,0,0,match,is,ring,wall,The ring across from the wall [MASK] broken.,-7.710444450378418,7.710444450378418,True
+381,dev,9,across from,broken,long,dev-09-2-1,2,1,ring,wall,0,1,conflict,is,ring,walls,The ring across from the walls [MASK] broken.,-6.0417280197143555,6.0417280197143555,True
+382,dev,9,across from,broken,long,dev-09-2-1,2,1,ring,wall,1,0,conflict,are,rings,wall,The rings across from the wall [MASK] broken.,4.929593086242676,4.929593086242676,True
+383,dev,9,across from,broken,long,dev-09-2-1,2,1,ring,wall,1,1,match,are,rings,walls,The rings across from the walls [MASK] broken.,5.505474090576172,5.505474090576172,True
+384,dev,9,across from,broken,long,dev-09-3-0,3,0,chain,door,0,0,match,is,chain,door,The chain across from the door [MASK] broken.,-8.551863670349121,8.551863670349121,True
+385,dev,9,across from,broken,long,dev-09-3-0,3,0,chain,door,0,1,conflict,is,chain,doors,The chain across from the doors [MASK] broken.,-7.776389122009277,7.776389122009277,True
+386,dev,9,across from,broken,long,dev-09-3-0,3,0,chain,door,1,0,conflict,are,chains,door,The chains across from the door [MASK] broken.,5.267014026641846,5.267014026641846,True
+387,dev,9,across from,broken,long,dev-09-3-0,3,0,chain,door,1,1,match,are,chains,doors,The chains across from the doors [MASK] broken.,5.865767955780029,5.865767955780029,True
+388,dev,9,across from,broken,long,dev-09-3-1,3,1,book,door,0,0,match,is,book,door,The book across from the door [MASK] broken.,-8.679801940917969,8.679801940917969,True
+389,dev,9,across from,broken,long,dev-09-3-1,3,1,book,door,0,1,conflict,is,book,doors,The book across from the doors [MASK] broken.,-7.471479415893555,7.471479415893555,True
+390,dev,9,across from,broken,long,dev-09-3-1,3,1,book,door,1,0,conflict,are,books,door,The books across from the door [MASK] broken.,5.150516986846924,5.150516986846924,True
+391,dev,9,across from,broken,long,dev-09-3-1,3,1,book,door,1,1,match,are,books,doors,The books across from the doors [MASK] broken.,5.7864556312561035,5.7864556312561035,True
+392,dev,9,across from,broken,long,dev-09-4-0,4,0,map,window,0,0,match,is,map,window,The map across from the window [MASK] broken.,-7.794960975646973,7.794960975646973,True
+393,dev,9,across from,broken,long,dev-09-4-0,4,0,map,window,0,1,conflict,is,map,windows,The map across from the windows [MASK] broken.,-6.83857536315918,6.83857536315918,True
+394,dev,9,across from,broken,long,dev-09-4-0,4,0,map,window,1,0,conflict,are,maps,window,The maps across from the window [MASK] broken.,3.6354684829711914,3.6354684829711914,True
+395,dev,9,across from,broken,long,dev-09-4-0,4,0,map,window,1,1,match,are,maps,windows,The maps across from the windows [MASK] broken.,4.956182956695557,4.956182956695557,True
+396,dev,9,across from,broken,long,dev-09-4-1,4,1,cup,window,0,0,match,is,cup,window,The cup across from the window [MASK] broken.,-8.193297386169434,8.193297386169434,True
+397,dev,9,across from,broken,long,dev-09-4-1,4,1,cup,window,0,1,conflict,is,cup,windows,The cup across from the windows [MASK] broken.,-6.589568138122559,6.589568138122559,True
+398,dev,9,across from,broken,long,dev-09-4-1,4,1,cup,window,1,0,conflict,are,cups,window,The cups across from the window [MASK] broken.,4.691070556640625,4.691070556640625,True
+399,dev,9,across from,broken,long,dev-09-4-1,4,1,cup,window,1,1,match,are,cups,windows,The cups across from the windows [MASK] broken.,5.474493980407715,5.474493980407715,True
+400,test,0,by,old,short,test-00-0-0,0,0,rope,gate,0,0,match,is,rope,gate,The rope by the gate [MASK] old.,-7.403063774108887,7.403063774108887,True
+401,test,0,by,old,short,test-00-0-0,0,0,rope,gate,0,1,conflict,is,rope,gates,The rope by the gates [MASK] old.,-6.2028679847717285,6.2028679847717285,True
+402,test,0,by,old,short,test-00-0-0,0,0,rope,gate,1,0,conflict,are,ropes,gate,The ropes by the gate [MASK] old.,2.122227668762207,2.122227668762207,True
+403,test,0,by,old,short,test-00-0-0,0,0,rope,gate,1,1,match,are,ropes,gates,The ropes by the gates [MASK] old.,2.818718910217285,2.818718910217285,True
+404,test,0,by,old,short,test-00-0-1,0,1,cable,gate,0,0,match,is,cable,gate,The cable by the gate [MASK] old.,-6.3416829109191895,6.3416829109191895,True
+405,test,0,by,old,short,test-00-0-1,0,1,cable,gate,0,1,conflict,is,cable,gates,The cable by the gates [MASK] old.,-4.9782795906066895,4.9782795906066895,True
+406,test,0,by,old,short,test-00-0-1,0,1,cable,gate,1,0,conflict,are,cables,gate,The cables by the gate [MASK] old.,0.9036407470703125,0.9036407470703125,True
+407,test,0,by,old,short,test-00-0-1,0,1,cable,gate,1,1,match,are,cables,gates,The cables by the gates [MASK] old.,2.7665462493896484,2.7665462493896484,True
+408,test,0,by,old,short,test-00-1-0,1,0,ball,bridge,0,0,match,is,ball,bridge,The ball by the bridge [MASK] old.,-6.229495048522949,6.229495048522949,True
+409,test,0,by,old,short,test-00-1-0,1,0,ball,bridge,0,1,conflict,is,ball,bridges,The ball by the bridges [MASK] old.,-1.9097747802734375,1.9097747802734375,True
+410,test,0,by,old,short,test-00-1-0,1,0,ball,bridge,1,0,conflict,are,balls,bridge,The balls by the bridge [MASK] old.,-0.1709585189819336,-0.1709585189819336,False
+411,test,0,by,old,short,test-00-1-0,1,0,ball,bridge,1,1,match,are,balls,bridges,The balls by the bridges [MASK] old.,0.7557477951049805,0.7557477951049805,True
+412,test,0,by,old,short,test-00-1-1,1,1,bat,bridge,0,0,match,is,bat,bridge,The bat by the bridge [MASK] old.,-3.657522201538086,3.657522201538086,True
+413,test,0,by,old,short,test-00-1-1,1,1,bat,bridge,0,1,conflict,is,bat,bridges,The bat by the bridges [MASK] old.,-0.9076805114746094,0.9076805114746094,True
+414,test,0,by,old,short,test-00-1-1,1,1,bat,bridge,1,0,conflict,are,bats,bridge,The bats by the bridge [MASK] old.,-1.1079015731811523,-1.1079015731811523,False
+415,test,0,by,old,short,test-00-1-1,1,1,bat,bridge,1,1,match,are,bats,bridges,The bats by the bridges [MASK] old.,0.011563301086425781,0.011563301086425781,True
+416,test,0,by,old,short,test-00-2-0,2,0,bell,fence,0,0,match,is,bell,fence,The bell by the fence [MASK] old.,-8.802270889282227,8.802270889282227,True
+417,test,0,by,old,short,test-00-2-0,2,0,bell,fence,0,1,conflict,is,bell,fences,The bell by the fences [MASK] old.,-7.4184064865112305,7.4184064865112305,True
+418,test,0,by,old,short,test-00-2-0,2,0,bell,fence,1,0,conflict,are,bells,fence,The bells by the fence [MASK] old.,6.71589469909668,6.71589469909668,True
+419,test,0,by,old,short,test-00-2-0,2,0,bell,fence,1,1,match,are,bells,fences,The bells by the fences [MASK] old.,6.92189884185791,6.92189884185791,True
+420,test,0,by,old,short,test-00-2-1,2,1,drum,fence,0,0,match,is,drum,fence,The drum by the fence [MASK] old.,-7.554145336151123,7.554145336151123,True
+421,test,0,by,old,short,test-00-2-1,2,1,drum,fence,0,1,conflict,is,drum,fences,The drum by the fences [MASK] old.,-5.254988193511963,5.254988193511963,True
+422,test,0,by,old,short,test-00-2-1,2,1,drum,fence,1,0,conflict,are,drums,fence,The drums by the fence [MASK] old.,0.9357385635375977,0.9357385635375977,True
+423,test,0,by,old,short,test-00-2-1,2,1,drum,fence,1,1,match,are,drums,fences,The drums by the fences [MASK] old.,3.736867904663086,3.736867904663086,True
+424,test,0,by,old,short,test-00-3-0,3,0,mirror,tower,0,0,match,is,mirror,tower,The mirror by the tower [MASK] old.,-7.013964653015137,7.013964653015137,True
+425,test,0,by,old,short,test-00-3-0,3,0,mirror,tower,0,1,conflict,is,mirror,towers,The mirror by the towers [MASK] old.,-6.453012466430664,6.453012466430664,True
+426,test,0,by,old,short,test-00-3-0,3,0,mirror,tower,1,0,conflict,are,mirrors,tower,The mirrors by the tower [MASK] old.,2.444554328918457,2.444554328918457,True
+427,test,0,by,old,short,test-00-3-0,3,0,mirror,tower,1,1,match,are,mirrors,towers,The mirrors by the towers [MASK] old.,3.6367263793945312,3.6367263793945312,True
+428,test,0,by,old,short,test-00-3-1,3,1,picture,tower,0,0,match,is,picture,tower,The picture by the tower [MASK] old.,-7.992476940155029,7.992476940155029,True
+429,test,0,by,old,short,test-00-3-1,3,1,picture,tower,0,1,conflict,is,picture,towers,The picture by the towers [MASK] old.,-7.754369735717773,7.754369735717773,True
+430,test,0,by,old,short,test-00-3-1,3,1,picture,tower,1,0,conflict,are,pictures,tower,The pictures by the tower [MASK] old.,5.010290622711182,5.010290622711182,True
+431,test,0,by,old,short,test-00-3-1,3,1,picture,tower,1,1,match,are,pictures,towers,The pictures by the towers [MASK] old.,5.226233959197998,5.226233959197998,True
+432,test,0,by,old,short,test-00-4-0,4,0,card,tree,0,0,match,is,card,tree,The card by the tree [MASK] old.,-8.394676208496094,8.394676208496094,True
+433,test,0,by,old,short,test-00-4-0,4,0,card,tree,0,1,conflict,is,card,trees,The card by the trees [MASK] old.,-5.386610507965088,5.386610507965088,True
+434,test,0,by,old,short,test-00-4-0,4,0,card,tree,1,0,conflict,are,cards,tree,The cards by the tree [MASK] old.,4.880918025970459,4.880918025970459,True
+435,test,0,by,old,short,test-00-4-0,4,0,card,tree,1,1,match,are,cards,trees,The cards by the trees [MASK] old.,4.060353755950928,4.060353755950928,True
+436,test,0,by,old,short,test-00-4-1,4,1,ticket,tree,0,0,match,is,ticket,tree,The ticket by the tree [MASK] old.,-6.852790832519531,6.852790832519531,True
+437,test,0,by,old,short,test-00-4-1,4,1,ticket,tree,0,1,conflict,is,ticket,trees,The ticket by the trees [MASK] old.,-3.3412208557128906,3.3412208557128906,True
+438,test,0,by,old,short,test-00-4-1,4,1,ticket,tree,1,0,conflict,are,tickets,tree,The tickets by the tree [MASK] old.,-0.3215446472167969,-0.3215446472167969,False
+439,test,0,by,old,short,test-00-4-1,4,1,ticket,tree,1,1,match,are,tickets,trees,The tickets by the trees [MASK] old.,0.21979618072509766,0.21979618072509766,True
+440,test,1,under,missing,short,test-01-0-0,0,0,ball,gate,0,0,match,is,ball,gate,The ball under the gate [MASK] missing.,-7.643136978149414,7.643136978149414,True
+441,test,1,under,missing,short,test-01-0-0,0,0,ball,gate,0,1,conflict,is,ball,gates,The ball under the gates [MASK] missing.,-6.786791801452637,6.786791801452637,True
+442,test,1,under,missing,short,test-01-0-0,0,0,ball,gate,1,0,conflict,are,balls,gate,The balls under the gate [MASK] missing.,2.7168197631835938,2.7168197631835938,True
+443,test,1,under,missing,short,test-01-0-0,0,0,ball,gate,1,1,match,are,balls,gates,The balls under the gates [MASK] missing.,4.326541423797607,4.326541423797607,True
+444,test,1,under,missing,short,test-01-0-1,0,1,bat,gate,0,0,match,is,bat,gate,The bat under the gate [MASK] missing.,-6.7218732833862305,6.7218732833862305,True
+445,test,1,under,missing,short,test-01-0-1,0,1,bat,gate,0,1,conflict,is,bat,gates,The bat under the gates [MASK] missing.,-4.766970634460449,4.766970634460449,True
+446,test,1,under,missing,short,test-01-0-1,0,1,bat,gate,1,0,conflict,are,bats,gate,The bats under the gate [MASK] missing.,3.796553611755371,3.796553611755371,True
+447,test,1,under,missing,short,test-01-0-1,0,1,bat,gate,1,1,match,are,bats,gates,The bats under the gates [MASK] missing.,4.135899543762207,4.135899543762207,True
+448,test,1,under,missing,short,test-01-1-0,1,0,bell,bridge,0,0,match,is,bell,bridge,The bell under the bridge [MASK] missing.,-7.664208889007568,7.664208889007568,True
+449,test,1,under,missing,short,test-01-1-0,1,0,bell,bridge,0,1,conflict,is,bell,bridges,The bell under the bridges [MASK] missing.,-5.757643699645996,5.757643699645996,True
+450,test,1,under,missing,short,test-01-1-0,1,0,bell,bridge,1,0,conflict,are,bells,bridge,The bells under the bridge [MASK] missing.,5.612434387207031,5.612434387207031,True
+451,test,1,under,missing,short,test-01-1-0,1,0,bell,bridge,1,1,match,are,bells,bridges,The bells under the bridges [MASK] missing.,5.869349479675293,5.869349479675293,True
+452,test,1,under,missing,short,test-01-1-1,1,1,drum,bridge,0,0,match,is,drum,bridge,The drum under the bridge [MASK] missing.,-6.555790424346924,6.555790424346924,True
+453,test,1,under,missing,short,test-01-1-1,1,1,drum,bridge,0,1,conflict,is,drum,bridges,The drum under the bridges [MASK] missing.,-3.9152135848999023,3.9152135848999023,True
+454,test,1,under,missing,short,test-01-1-1,1,1,drum,bridge,1,0,conflict,are,drums,bridge,The drums under the bridge [MASK] missing.,2.201594352722168,2.201594352722168,True
+455,test,1,under,missing,short,test-01-1-1,1,1,drum,bridge,1,1,match,are,drums,bridges,The drums under the bridges [MASK] missing.,3.7795848846435547,3.7795848846435547,True
+456,test,1,under,missing,short,test-01-2-0,2,0,mirror,fence,0,0,match,is,mirror,fence,The mirror under the fence [MASK] missing.,-7.370023727416992,7.370023727416992,True
+457,test,1,under,missing,short,test-01-2-0,2,0,mirror,fence,0,1,conflict,is,mirror,fences,The mirror under the fences [MASK] missing.,-6.295440673828125,6.295440673828125,True
+458,test,1,under,missing,short,test-01-2-0,2,0,mirror,fence,1,0,conflict,are,mirrors,fence,The mirrors under the fence [MASK] missing.,4.743084907531738,4.743084907531738,True
+459,test,1,under,missing,short,test-01-2-0,2,0,mirror,fence,1,1,match,are,mirrors,fences,The mirrors under the fences [MASK] missing.,6.290378093719482,6.290378093719482,True
+460,test,1,under,missing,short,test-01-2-1,2,1,picture,fence,0,0,match,is,picture,fence,The picture under the fence [MASK] missing.,-7.750351428985596,7.750351428985596,True
+461,test,1,under,missing,short,test-01-2-1,2,1,picture,fence,0,1,conflict,is,picture,fences,The picture under the fences [MASK] missing.,-6.942837238311768,6.942837238311768,True
+462,test,1,under,missing,short,test-01-2-1,2,1,picture,fence,1,0,conflict,are,pictures,fence,The pictures under the fence [MASK] missing.,5.016424655914307,5.016424655914307,True
+463,test,1,under,missing,short,test-01-2-1,2,1,picture,fence,1,1,match,are,pictures,fences,The pictures under the fences [MASK] missing.,6.182048797607422,6.182048797607422,True
+464,test,1,under,missing,short,test-01-3-0,3,0,card,tower,0,0,match,is,card,tower,The card under the tower [MASK] missing.,-7.316847801208496,7.316847801208496,True
+465,test,1,under,missing,short,test-01-3-0,3,0,card,tower,0,1,conflict,is,card,towers,The card under the towers [MASK] missing.,-6.449474334716797,6.449474334716797,True
+466,test,1,under,missing,short,test-01-3-0,3,0,card,tower,1,0,conflict,are,cards,tower,The cards under the tower [MASK] missing.,3.8843235969543457,3.8843235969543457,True
+467,test,1,under,missing,short,test-01-3-0,3,0,card,tower,1,1,match,are,cards,towers,The cards under the towers [MASK] missing.,4.7705769538879395,4.7705769538879395,True
+468,test,1,under,missing,short,test-01-3-1,3,1,ticket,tower,0,0,match,is,ticket,tower,The ticket under the tower [MASK] missing.,-7.334907531738281,7.334907531738281,True
+469,test,1,under,missing,short,test-01-3-1,3,1,ticket,tower,0,1,conflict,is,ticket,towers,The ticket under the towers [MASK] missing.,-6.527212619781494,6.527212619781494,True
+470,test,1,under,missing,short,test-01-3-1,3,1,ticket,tower,1,0,conflict,are,tickets,tower,The tickets under the tower [MASK] missing.,3.207967758178711,3.207967758178711,True
+471,test,1,under,missing,short,test-01-3-1,3,1,ticket,tower,1,1,match,are,tickets,towers,The tickets under the towers [MASK] missing.,4.712751388549805,4.712751388549805,True
+472,test,1,under,missing,short,test-01-4-0,4,0,brush,tree,0,0,match,is,brush,tree,The brush under the tree [MASK] missing.,-7.172282695770264,7.172282695770264,True
+473,test,1,under,missing,short,test-01-4-0,4,0,brush,tree,0,1,conflict,is,brush,trees,The brush under the trees [MASK] missing.,-6.917739391326904,6.917739391326904,True
+474,test,1,under,missing,short,test-01-4-0,4,0,brush,tree,1,0,conflict,are,brushes,tree,The brushes under the tree [MASK] missing.,0.4448871612548828,0.4448871612548828,True
+475,test,1,under,missing,short,test-01-4-0,4,0,brush,tree,1,1,match,are,brushes,trees,The brushes under the trees [MASK] missing.,1.633758544921875,1.633758544921875,True
+476,test,1,under,missing,short,test-01-4-1,4,1,shoe,tree,0,0,match,is,shoe,tree,The shoe under the tree [MASK] missing.,-7.876951217651367,7.876951217651367,True
+477,test,1,under,missing,short,test-01-4-1,4,1,shoe,tree,0,1,conflict,is,shoe,trees,The shoe under the trees [MASK] missing.,-6.264211177825928,6.264211177825928,True
+478,test,1,under,missing,short,test-01-4-1,4,1,shoe,tree,1,0,conflict,are,shoes,tree,The shoes under the tree [MASK] missing.,4.515741348266602,4.515741348266602,True
+479,test,1,under,missing,short,test-01-4-1,4,1,shoe,tree,1,1,match,are,shoes,trees,The shoes under the trees [MASK] missing.,5.080904006958008,5.080904006958008,True
+480,test,2,above,visible,short,test-02-0-0,0,0,bell,gate,0,0,match,is,bell,gate,The bell above the gate [MASK] visible.,-6.059459209442139,6.059459209442139,True
+481,test,2,above,visible,short,test-02-0-0,0,0,bell,gate,0,1,conflict,is,bell,gates,The bell above the gates [MASK] visible.,-5.210391998291016,5.210391998291016,True
+482,test,2,above,visible,short,test-02-0-0,0,0,bell,gate,1,0,conflict,are,bells,gate,The bells above the gate [MASK] visible.,6.1675825119018555,6.1675825119018555,True
+483,test,2,above,visible,short,test-02-0-0,0,0,bell,gate,1,1,match,are,bells,gates,The bells above the gates [MASK] visible.,6.4501214027404785,6.4501214027404785,True
+484,test,2,above,visible,short,test-02-0-1,0,1,drum,gate,0,0,match,is,drum,gate,The drum above the gate [MASK] visible.,-4.533489227294922,4.533489227294922,True
+485,test,2,above,visible,short,test-02-0-1,0,1,drum,gate,0,1,conflict,is,drum,gates,The drum above the gates [MASK] visible.,-3.773517608642578,3.773517608642578,True
+486,test,2,above,visible,short,test-02-0-1,0,1,drum,gate,1,0,conflict,are,drums,gate,The drums above the gate [MASK] visible.,2.311931610107422,2.311931610107422,True
+487,test,2,above,visible,short,test-02-0-1,0,1,drum,gate,1,1,match,are,drums,gates,The drums above the gates [MASK] visible.,3.4292221069335938,3.4292221069335938,True
+488,test,2,above,visible,short,test-02-1-0,1,0,mirror,bridge,0,0,match,is,mirror,bridge,The mirror above the bridge [MASK] visible.,-5.69957971572876,5.69957971572876,True
+489,test,2,above,visible,short,test-02-1-0,1,0,mirror,bridge,0,1,conflict,is,mirror,bridges,The mirror above the bridges [MASK] visible.,-4.957207679748535,4.957207679748535,True
+490,test,2,above,visible,short,test-02-1-0,1,0,mirror,bridge,1,0,conflict,are,mirrors,bridge,The mirrors above the bridge [MASK] visible.,4.670351028442383,4.670351028442383,True
+491,test,2,above,visible,short,test-02-1-0,1,0,mirror,bridge,1,1,match,are,mirrors,bridges,The mirrors above the bridges [MASK] visible.,5.07356595993042,5.07356595993042,True
+492,test,2,above,visible,short,test-02-1-1,1,1,picture,bridge,0,0,match,is,picture,bridge,The picture above the bridge [MASK] visible.,-5.309107780456543,5.309107780456543,True
+493,test,2,above,visible,short,test-02-1-1,1,1,picture,bridge,0,1,conflict,is,picture,bridges,The picture above the bridges [MASK] visible.,-4.415694236755371,4.415694236755371,True
+494,test,2,above,visible,short,test-02-1-1,1,1,picture,bridge,1,0,conflict,are,pictures,bridge,The pictures above the bridge [MASK] visible.,4.382303237915039,4.382303237915039,True
+495,test,2,above,visible,short,test-02-1-1,1,1,picture,bridge,1,1,match,are,pictures,bridges,The pictures above the bridges [MASK] visible.,4.842207908630371,4.842207908630371,True
+496,test,2,above,visible,short,test-02-2-0,2,0,card,fence,0,0,match,is,card,fence,The card above the fence [MASK] visible.,-4.015902996063232,4.015902996063232,True
+497,test,2,above,visible,short,test-02-2-0,2,0,card,fence,0,1,conflict,is,card,fences,The card above the fences [MASK] visible.,-2.081087112426758,2.081087112426758,True
+498,test,2,above,visible,short,test-02-2-0,2,0,card,fence,1,0,conflict,are,cards,fence,The cards above the fence [MASK] visible.,2.104013442993164,2.104013442993164,True
+499,test,2,above,visible,short,test-02-2-0,2,0,card,fence,1,1,match,are,cards,fences,The cards above the fences [MASK] visible.,2.7264137268066406,2.7264137268066406,True
+500,test,2,above,visible,short,test-02-2-1,2,1,ticket,fence,0,0,match,is,ticket,fence,The ticket above the fence [MASK] visible.,-2.906156539916992,2.906156539916992,True
+501,test,2,above,visible,short,test-02-2-1,2,1,ticket,fence,0,1,conflict,is,ticket,fences,The ticket above the fences [MASK] visible.,-1.6002025604248047,1.6002025604248047,True
+502,test,2,above,visible,short,test-02-2-1,2,1,ticket,fence,1,0,conflict,are,tickets,fence,The tickets above the fence [MASK] visible.,1.0246152877807617,1.0246152877807617,True
+503,test,2,above,visible,short,test-02-2-1,2,1,ticket,fence,1,1,match,are,tickets,fences,The tickets above the fences [MASK] visible.,2.5448665618896484,2.5448665618896484,True
+504,test,2,above,visible,short,test-02-3-0,3,0,brush,tower,0,0,match,is,brush,tower,The brush above the tower [MASK] visible.,-2.931974411010742,2.931974411010742,True
+505,test,2,above,visible,short,test-02-3-0,3,0,brush,tower,0,1,conflict,is,brush,towers,The brush above the towers [MASK] visible.,-2.5672121047973633,2.5672121047973633,True
+506,test,2,above,visible,short,test-02-3-0,3,0,brush,tower,1,0,conflict,are,brushes,tower,The brushes above the tower [MASK] visible.,0.001117706298828125,0.001117706298828125,True
+507,test,2,above,visible,short,test-02-3-0,3,0,brush,tower,1,1,match,are,brushes,towers,The brushes above the towers [MASK] visible.,0.2130565643310547,0.2130565643310547,True
+508,test,2,above,visible,short,test-02-3-1,3,1,shoe,tower,0,0,match,is,shoe,tower,The shoe above the tower [MASK] visible.,-2.54221248626709,2.54221248626709,True
+509,test,2,above,visible,short,test-02-3-1,3,1,shoe,tower,0,1,conflict,is,shoe,towers,The shoe above the towers [MASK] visible.,-1.3573675155639648,1.3573675155639648,True
+510,test,2,above,visible,short,test-02-3-1,3,1,shoe,tower,1,0,conflict,are,shoes,tower,The shoes above the tower [MASK] visible.,1.3080615997314453,1.3080615997314453,True
+511,test,2,above,visible,short,test-02-3-1,3,1,shoe,tower,1,1,match,are,shoes,towers,The shoes above the towers [MASK] visible.,1.0533714294433594,1.0533714294433594,True
+512,test,2,above,visible,short,test-02-4-0,4,0,boot,tree,0,0,match,is,boot,tree,The boot above the tree [MASK] visible.,-4.08726167678833,4.08726167678833,True
+513,test,2,above,visible,short,test-02-4-0,4,0,boot,tree,0,1,conflict,is,boot,trees,The boot above the trees [MASK] visible.,-2.024311065673828,2.024311065673828,True
+514,test,2,above,visible,short,test-02-4-0,4,0,boot,tree,1,0,conflict,are,boots,tree,The boots above the tree [MASK] visible.,2.7930145263671875,2.7930145263671875,True
+515,test,2,above,visible,short,test-02-4-0,4,0,boot,tree,1,1,match,are,boots,trees,The boots above the trees [MASK] visible.,2.1204309463500977,2.1204309463500977,True
+516,test,2,above,visible,short,test-02-4-1,4,1,hat,tree,0,0,match,is,hat,tree,The hat above the tree [MASK] visible.,-5.556441307067871,5.556441307067871,True
+517,test,2,above,visible,short,test-02-4-1,4,1,hat,tree,0,1,conflict,is,hat,trees,The hat above the trees [MASK] visible.,-4.044463157653809,4.044463157653809,True
+518,test,2,above,visible,short,test-02-4-1,4,1,hat,tree,1,0,conflict,are,hats,tree,The hats above the tree [MASK] visible.,1.1391868591308594,1.1391868591308594,True
+519,test,2,above,visible,short,test-02-4-1,4,1,hat,tree,1,1,match,are,hats,trees,The hats above the trees [MASK] visible.,0.818760871887207,0.818760871887207,True
+520,test,3,outside,dirty,short,test-03-0-0,0,0,mirror,gate,0,0,match,is,mirror,gate,The mirror outside the gate [MASK] dirty.,-7.041113376617432,7.041113376617432,True
+521,test,3,outside,dirty,short,test-03-0-0,0,0,mirror,gate,0,1,conflict,is,mirror,gates,The mirror outside the gates [MASK] dirty.,-6.1659159660339355,6.1659159660339355,True
+522,test,3,outside,dirty,short,test-03-0-0,0,0,mirror,gate,1,0,conflict,are,mirrors,gate,The mirrors outside the gate [MASK] dirty.,6.161598205566406,6.161598205566406,True
+523,test,3,outside,dirty,short,test-03-0-0,0,0,mirror,gate,1,1,match,are,mirrors,gates,The mirrors outside the gates [MASK] dirty.,6.722592830657959,6.722592830657959,True
+524,test,3,outside,dirty,short,test-03-0-1,0,1,picture,gate,0,0,match,is,picture,gate,The picture outside the gate [MASK] dirty.,-7.790546417236328,7.790546417236328,True
+525,test,3,outside,dirty,short,test-03-0-1,0,1,picture,gate,0,1,conflict,is,picture,gates,The picture outside the gates [MASK] dirty.,-6.879977703094482,6.879977703094482,True
+526,test,3,outside,dirty,short,test-03-0-1,0,1,picture,gate,1,0,conflict,are,pictures,gate,The pictures outside the gate [MASK] dirty.,5.882813453674316,5.882813453674316,True
+527,test,3,outside,dirty,short,test-03-0-1,0,1,picture,gate,1,1,match,are,pictures,gates,The pictures outside the gates [MASK] dirty.,6.516398906707764,6.516398906707764,True
+528,test,3,outside,dirty,short,test-03-1-0,1,0,card,bridge,0,0,match,is,card,bridge,The card outside the bridge [MASK] dirty.,-6.381241798400879,6.381241798400879,True
+529,test,3,outside,dirty,short,test-03-1-0,1,0,card,bridge,0,1,conflict,is,card,bridges,The card outside the bridges [MASK] dirty.,-3.5073060989379883,3.5073060989379883,True
+530,test,3,outside,dirty,short,test-03-1-0,1,0,card,bridge,1,0,conflict,are,cards,bridge,The cards outside the bridge [MASK] dirty.,3.98660945892334,3.98660945892334,True
+531,test,3,outside,dirty,short,test-03-1-0,1,0,card,bridge,1,1,match,are,cards,bridges,The cards outside the bridges [MASK] dirty.,4.620171070098877,4.620171070098877,True
+532,test,3,outside,dirty,short,test-03-1-1,1,1,ticket,bridge,0,0,match,is,ticket,bridge,The ticket outside the bridge [MASK] dirty.,-5.486011028289795,5.486011028289795,True
+533,test,3,outside,dirty,short,test-03-1-1,1,1,ticket,bridge,0,1,conflict,is,ticket,bridges,The ticket outside the bridges [MASK] dirty.,-2.7402000427246094,2.7402000427246094,True
+534,test,3,outside,dirty,short,test-03-1-1,1,1,ticket,bridge,1,0,conflict,are,tickets,bridge,The tickets outside the bridge [MASK] dirty.,3.6378536224365234,3.6378536224365234,True
+535,test,3,outside,dirty,short,test-03-1-1,1,1,ticket,bridge,1,1,match,are,tickets,bridges,The tickets outside the bridges [MASK] dirty.,4.931378364562988,4.931378364562988,True
+536,test,3,outside,dirty,short,test-03-2-0,2,0,brush,fence,0,0,match,is,brush,fence,The brush outside the fence [MASK] dirty.,-7.214189529418945,7.214189529418945,True
+537,test,3,outside,dirty,short,test-03-2-0,2,0,brush,fence,0,1,conflict,is,brush,fences,The brush outside the fences [MASK] dirty.,-6.587147235870361,6.587147235870361,True
+538,test,3,outside,dirty,short,test-03-2-0,2,0,brush,fence,1,0,conflict,are,brushes,fence,The brushes outside the fence [MASK] dirty.,5.095301151275635,5.095301151275635,True
+539,test,3,outside,dirty,short,test-03-2-0,2,0,brush,fence,1,1,match,are,brushes,fences,The brushes outside the fences [MASK] dirty.,5.573538780212402,5.573538780212402,True
+540,test,3,outside,dirty,short,test-03-2-1,2,1,shoe,fence,0,0,match,is,shoe,fence,The shoe outside the fence [MASK] dirty.,-6.9665327072143555,6.9665327072143555,True
+541,test,3,outside,dirty,short,test-03-2-1,2,1,shoe,fence,0,1,conflict,is,shoe,fences,The shoe outside the fences [MASK] dirty.,-4.215503215789795,4.215503215789795,True
+542,test,3,outside,dirty,short,test-03-2-1,2,1,shoe,fence,1,0,conflict,are,shoes,fence,The shoes outside the fence [MASK] dirty.,5.43742561340332,5.43742561340332,True
+543,test,3,outside,dirty,short,test-03-2-1,2,1,shoe,fence,1,1,match,are,shoes,fences,The shoes outside the fences [MASK] dirty.,5.8551177978515625,5.8551177978515625,True
+544,test,3,outside,dirty,short,test-03-3-0,3,0,boot,tower,0,0,match,is,boot,tower,The boot outside the tower [MASK] dirty.,-4.877467155456543,4.877467155456543,True
+545,test,3,outside,dirty,short,test-03-3-0,3,0,boot,tower,0,1,conflict,is,boot,towers,The boot outside the towers [MASK] dirty.,-1.6052675247192383,1.6052675247192383,True
+546,test,3,outside,dirty,short,test-03-3-0,3,0,boot,tower,1,0,conflict,are,boots,tower,The boots outside the tower [MASK] dirty.,4.935103893280029,4.935103893280029,True
+547,test,3,outside,dirty,short,test-03-3-0,3,0,boot,tower,1,1,match,are,boots,towers,The boots outside the towers [MASK] dirty.,5.1064982414245605,5.1064982414245605,True
+548,test,3,outside,dirty,short,test-03-3-1,3,1,hat,tower,0,0,match,is,hat,tower,The hat outside the tower [MASK] dirty.,-7.669994354248047,7.669994354248047,True
+549,test,3,outside,dirty,short,test-03-3-1,3,1,hat,tower,0,1,conflict,is,hat,towers,The hat outside the towers [MASK] dirty.,-5.866073131561279,5.866073131561279,True
+550,test,3,outside,dirty,short,test-03-3-1,3,1,hat,tower,1,0,conflict,are,hats,tower,The hats outside the tower [MASK] dirty.,4.858035564422607,4.858035564422607,True
+551,test,3,outside,dirty,short,test-03-3-1,3,1,hat,tower,1,1,match,are,hats,towers,The hats outside the towers [MASK] dirty.,5.33812952041626,5.33812952041626,True
+552,test,3,outside,dirty,short,test-03-4-0,4,0,flag,tree,0,0,match,is,flag,tree,The flag outside the tree [MASK] dirty.,-6.9829182624816895,6.9829182624816895,True
+553,test,3,outside,dirty,short,test-03-4-0,4,0,flag,tree,0,1,conflict,is,flag,trees,The flag outside the trees [MASK] dirty.,-4.855679988861084,4.855679988861084,True
+554,test,3,outside,dirty,short,test-03-4-0,4,0,flag,tree,1,0,conflict,are,flags,tree,The flags outside the tree [MASK] dirty.,4.268789768218994,4.268789768218994,True
+555,test,3,outside,dirty,short,test-03-4-0,4,0,flag,tree,1,1,match,are,flags,trees,The flags outside the trees [MASK] dirty.,5.3505539894104,5.3505539894104,True
+556,test,3,outside,dirty,short,test-03-4-1,4,1,sign,tree,0,0,match,is,sign,tree,The sign outside the tree [MASK] dirty.,-7.845160007476807,7.845160007476807,True
+557,test,3,outside,dirty,short,test-03-4-1,4,1,sign,tree,0,1,conflict,is,sign,trees,The sign outside the trees [MASK] dirty.,-7.493472099304199,7.493472099304199,True
+558,test,3,outside,dirty,short,test-03-4-1,4,1,sign,tree,1,0,conflict,are,signs,tree,The signs outside the tree [MASK] dirty.,5.883800029754639,5.883800029754639,True
+559,test,3,outside,dirty,short,test-03-4-1,4,1,sign,tree,1,1,match,are,signs,trees,The signs outside the trees [MASK] dirty.,6.630520820617676,6.630520820617676,True
+560,test,4,past,clean,short,test-04-0-0,0,0,card,gate,0,0,match,is,card,gate,The card past the gate [MASK] clean.,-6.775057792663574,6.775057792663574,True
+561,test,4,past,clean,short,test-04-0-0,0,0,card,gate,0,1,conflict,is,card,gates,The card past the gates [MASK] clean.,-5.916714668273926,5.916714668273926,True
+562,test,4,past,clean,short,test-04-0-0,0,0,card,gate,1,0,conflict,are,cards,gate,The cards past the gate [MASK] clean.,4.251319408416748,4.251319408416748,True
+563,test,4,past,clean,short,test-04-0-0,0,0,card,gate,1,1,match,are,cards,gates,The cards past the gates [MASK] clean.,4.300073623657227,4.300073623657227,True
+564,test,4,past,clean,short,test-04-0-1,0,1,ticket,gate,0,0,match,is,ticket,gate,The ticket past the gate [MASK] clean.,-6.853063583374023,6.853063583374023,True
+565,test,4,past,clean,short,test-04-0-1,0,1,ticket,gate,0,1,conflict,is,ticket,gates,The ticket past the gates [MASK] clean.,-6.380851745605469,6.380851745605469,True
+566,test,4,past,clean,short,test-04-0-1,0,1,ticket,gate,1,0,conflict,are,tickets,gate,The tickets past the gate [MASK] clean.,4.526849746704102,4.526849746704102,True
+567,test,4,past,clean,short,test-04-0-1,0,1,ticket,gate,1,1,match,are,tickets,gates,The tickets past the gates [MASK] clean.,4.93577241897583,4.93577241897583,True
+568,test,4,past,clean,short,test-04-1-0,1,0,brush,bridge,0,0,match,is,brush,bridge,The brush past the bridge [MASK] clean.,-6.365772247314453,6.365772247314453,True
+569,test,4,past,clean,short,test-04-1-0,1,0,brush,bridge,0,1,conflict,is,brush,bridges,The brush past the bridges [MASK] clean.,-5.76984977722168,5.76984977722168,True
+570,test,4,past,clean,short,test-04-1-0,1,0,brush,bridge,1,0,conflict,are,brushes,bridge,The brushes past the bridge [MASK] clean.,4.0660080909729,4.0660080909729,True
+571,test,4,past,clean,short,test-04-1-0,1,0,brush,bridge,1,1,match,are,brushes,bridges,The brushes past the bridges [MASK] clean.,4.491301536560059,4.491301536560059,True
+572,test,4,past,clean,short,test-04-1-1,1,1,shoe,bridge,0,0,match,is,shoe,bridge,The shoe past the bridge [MASK] clean.,-5.894343376159668,5.894343376159668,True
+573,test,4,past,clean,short,test-04-1-1,1,1,shoe,bridge,0,1,conflict,is,shoe,bridges,The shoe past the bridges [MASK] clean.,-3.887575626373291,3.887575626373291,True
+574,test,4,past,clean,short,test-04-1-1,1,1,shoe,bridge,1,0,conflict,are,shoes,bridge,The shoes past the bridge [MASK] clean.,3.848952293395996,3.848952293395996,True
+575,test,4,past,clean,short,test-04-1-1,1,1,shoe,bridge,1,1,match,are,shoes,bridges,The shoes past the bridges [MASK] clean.,4.0820512771606445,4.0820512771606445,True
+576,test,4,past,clean,short,test-04-2-0,2,0,boot,fence,0,0,match,is,boot,fence,The boot past the fence [MASK] clean.,-5.661465644836426,5.661465644836426,True
+577,test,4,past,clean,short,test-04-2-0,2,0,boot,fence,0,1,conflict,is,boot,fences,The boot past the fences [MASK] clean.,-3.3966779708862305,3.3966779708862305,True
+578,test,4,past,clean,short,test-04-2-0,2,0,boot,fence,1,0,conflict,are,boots,fence,The boots past the fence [MASK] clean.,4.063894748687744,4.063894748687744,True
+579,test,4,past,clean,short,test-04-2-0,2,0,boot,fence,1,1,match,are,boots,fences,The boots past the fences [MASK] clean.,3.964751720428467,3.964751720428467,True
+580,test,4,past,clean,short,test-04-2-1,2,1,hat,fence,0,0,match,is,hat,fence,The hat past the fence [MASK] clean.,-5.943798542022705,5.943798542022705,True
+581,test,4,past,clean,short,test-04-2-1,2,1,hat,fence,0,1,conflict,is,hat,fences,The hat past the fences [MASK] clean.,-3.214724540710449,3.214724540710449,True
+582,test,4,past,clean,short,test-04-2-1,2,1,hat,fence,1,0,conflict,are,hats,fence,The hats past the fence [MASK] clean.,1.8324871063232422,1.8324871063232422,True
+583,test,4,past,clean,short,test-04-2-1,2,1,hat,fence,1,1,match,are,hats,fences,The hats past the fences [MASK] clean.,2.2828369140625,2.2828369140625,True
+584,test,4,past,clean,short,test-04-3-0,3,0,flag,tower,0,0,match,is,flag,tower,The flag past the tower [MASK] clean.,-5.786075592041016,5.786075592041016,True
+585,test,4,past,clean,short,test-04-3-0,3,0,flag,tower,0,1,conflict,is,flag,towers,The flag past the towers [MASK] clean.,-5.044927597045898,5.044927597045898,True
+586,test,4,past,clean,short,test-04-3-0,3,0,flag,tower,1,0,conflict,are,flags,tower,The flags past the tower [MASK] clean.,3.7064504623413086,3.7064504623413086,True
+587,test,4,past,clean,short,test-04-3-0,3,0,flag,tower,1,1,match,are,flags,towers,The flags past the towers [MASK] clean.,3.929464817047119,3.929464817047119,True
+588,test,4,past,clean,short,test-04-3-1,3,1,sign,tower,0,0,match,is,sign,tower,The sign past the tower [MASK] clean.,-7.405107021331787,7.405107021331787,True
+589,test,4,past,clean,short,test-04-3-1,3,1,sign,tower,0,1,conflict,is,sign,towers,The sign past the towers [MASK] clean.,-7.229654312133789,7.229654312133789,True
+590,test,4,past,clean,short,test-04-3-1,3,1,sign,tower,1,0,conflict,are,signs,tower,The signs past the tower [MASK] clean.,6.109902858734131,6.109902858734131,True
+591,test,4,past,clean,short,test-04-3-1,3,1,sign,tower,1,1,match,are,signs,towers,The signs past the towers [MASK] clean.,6.439924240112305,6.439924240112305,True
+592,test,4,past,clean,short,test-04-4-0,4,0,blanket,tree,0,0,match,is,blanket,tree,The blanket past the tree [MASK] clean.,-6.915021896362305,6.915021896362305,True
+593,test,4,past,clean,short,test-04-4-0,4,0,blanket,tree,0,1,conflict,is,blanket,trees,The blanket past the trees [MASK] clean.,-6.2569169998168945,6.2569169998168945,True
+594,test,4,past,clean,short,test-04-4-0,4,0,blanket,tree,1,0,conflict,are,blankets,tree,The blankets past the tree [MASK] clean.,3.359443187713623,3.359443187713623,True
+595,test,4,past,clean,short,test-04-4-0,4,0,blanket,tree,1,1,match,are,blankets,trees,The blankets past the trees [MASK] clean.,2.8180599212646484,2.8180599212646484,True
+596,test,4,past,clean,short,test-04-4-1,4,1,pillow,tree,0,0,match,is,pillow,tree,The pillow past the tree [MASK] clean.,-5.68070125579834,5.68070125579834,True
+597,test,4,past,clean,short,test-04-4-1,4,1,pillow,tree,0,1,conflict,is,pillow,trees,The pillow past the trees [MASK] clean.,-4.046497821807861,4.046497821807861,True
+598,test,4,past,clean,short,test-04-4-1,4,1,pillow,tree,1,0,conflict,are,pillows,tree,The pillows past the tree [MASK] clean.,4.1418137550354,4.1418137550354,True
+599,test,4,past,clean,short,test-04-4-1,4,1,pillow,tree,1,1,match,are,pillows,trees,The pillows past the trees [MASK] clean.,3.3423399925231934,3.3423399925231934,True
+600,test,5,right beside,broken,long,test-05-0-0,0,0,brush,gate,0,0,match,is,brush,gate,The brush right beside the gate [MASK] broken.,-7.287387847900391,7.287387847900391,True
+601,test,5,right beside,broken,long,test-05-0-0,0,0,brush,gate,0,1,conflict,is,brush,gates,The brush right beside the gates [MASK] broken.,-6.454921722412109,6.454921722412109,True
+602,test,5,right beside,broken,long,test-05-0-0,0,0,brush,gate,1,0,conflict,are,brushes,gate,The brushes right beside the gate [MASK] broken.,-0.7229652404785156,-0.7229652404785156,False
+603,test,5,right beside,broken,long,test-05-0-0,0,0,brush,gate,1,1,match,are,brushes,gates,The brushes right beside the gates [MASK] broken.,-0.10854339599609375,-0.10854339599609375,False
+604,test,5,right beside,broken,long,test-05-0-1,0,1,shoe,gate,0,0,match,is,shoe,gate,The shoe right beside the gate [MASK] broken.,-7.6844801902771,7.6844801902771,True
+605,test,5,right beside,broken,long,test-05-0-1,0,1,shoe,gate,0,1,conflict,is,shoe,gates,The shoe right beside the gates [MASK] broken.,-5.871921062469482,5.871921062469482,True
+606,test,5,right beside,broken,long,test-05-0-1,0,1,shoe,gate,1,0,conflict,are,shoes,gate,The shoes right beside the gate [MASK] broken.,2.049191474914551,2.049191474914551,True
+607,test,5,right beside,broken,long,test-05-0-1,0,1,shoe,gate,1,1,match,are,shoes,gates,The shoes right beside the gates [MASK] broken.,3.8169784545898438,3.8169784545898438,True
+608,test,5,right beside,broken,long,test-05-1-0,1,0,boot,bridge,0,0,match,is,boot,bridge,The boot right beside the bridge [MASK] broken.,-6.8960652351379395,6.8960652351379395,True
+609,test,5,right beside,broken,long,test-05-1-0,1,0,boot,bridge,0,1,conflict,is,boot,bridges,The boot right beside the bridges [MASK] broken.,-3.054752826690674,3.054752826690674,True
+610,test,5,right beside,broken,long,test-05-1-0,1,0,boot,bridge,1,0,conflict,are,boots,bridge,The boots right beside the bridge [MASK] broken.,3.520923137664795,3.520923137664795,True
+611,test,5,right beside,broken,long,test-05-1-0,1,0,boot,bridge,1,1,match,are,boots,bridges,The boots right beside the bridges [MASK] broken.,4.668710231781006,4.668710231781006,True
+612,test,5,right beside,broken,long,test-05-1-1,1,1,hat,bridge,0,0,match,is,hat,bridge,The hat right beside the bridge [MASK] broken.,-6.93470573425293,6.93470573425293,True
+613,test,5,right beside,broken,long,test-05-1-1,1,1,hat,bridge,0,1,conflict,is,hat,bridges,The hat right beside the bridges [MASK] broken.,-2.662374496459961,2.662374496459961,True
+614,test,5,right beside,broken,long,test-05-1-1,1,1,hat,bridge,1,0,conflict,are,hats,bridge,The hats right beside the bridge [MASK] broken.,-1.0043611526489258,-1.0043611526489258,False
+615,test,5,right beside,broken,long,test-05-1-1,1,1,hat,bridge,1,1,match,are,hats,bridges,The hats right beside the bridges [MASK] broken.,0.5921659469604492,0.5921659469604492,True
+616,test,5,right beside,broken,long,test-05-2-0,2,0,flag,fence,0,0,match,is,flag,fence,The flag right beside the fence [MASK] broken.,-8.160183906555176,8.160183906555176,True
+617,test,5,right beside,broken,long,test-05-2-0,2,0,flag,fence,0,1,conflict,is,flag,fences,The flag right beside the fences [MASK] broken.,-6.3219499588012695,6.3219499588012695,True
+618,test,5,right beside,broken,long,test-05-2-0,2,0,flag,fence,1,0,conflict,are,flags,fence,The flags right beside the fence [MASK] broken.,4.253170490264893,4.253170490264893,True
+619,test,5,right beside,broken,long,test-05-2-0,2,0,flag,fence,1,1,match,are,flags,fences,The flags right beside the fences [MASK] broken.,5.417666912078857,5.417666912078857,True
+620,test,5,right beside,broken,long,test-05-2-1,2,1,sign,fence,0,0,match,is,sign,fence,The sign right beside the fence [MASK] broken.,-9.025870323181152,9.025870323181152,True
+621,test,5,right beside,broken,long,test-05-2-1,2,1,sign,fence,0,1,conflict,is,sign,fences,The sign right beside the fences [MASK] broken.,-7.354897499084473,7.354897499084473,True
+622,test,5,right beside,broken,long,test-05-2-1,2,1,sign,fence,1,0,conflict,are,signs,fence,The signs right beside the fence [MASK] broken.,5.580732345581055,5.580732345581055,True
+623,test,5,right beside,broken,long,test-05-2-1,2,1,sign,fence,1,1,match,are,signs,fences,The signs right beside the fences [MASK] broken.,6.264082908630371,6.264082908630371,True
+624,test,5,right beside,broken,long,test-05-3-0,3,0,blanket,tower,0,0,match,is,blanket,tower,The blanket right beside the tower [MASK] broken.,-7.485420227050781,7.485420227050781,True
+625,test,5,right beside,broken,long,test-05-3-0,3,0,blanket,tower,0,1,conflict,is,blanket,towers,The blanket right beside the towers [MASK] broken.,-5.754954814910889,5.754954814910889,True
+626,test,5,right beside,broken,long,test-05-3-0,3,0,blanket,tower,1,0,conflict,are,blankets,tower,The blankets right beside the tower [MASK] broken.,2.2054290771484375,2.2054290771484375,True
+627,test,5,right beside,broken,long,test-05-3-0,3,0,blanket,tower,1,1,match,are,blankets,towers,The blankets right beside the towers [MASK] broken.,2.8168458938598633,2.8168458938598633,True
+628,test,5,right beside,broken,long,test-05-3-1,3,1,pillow,tower,0,0,match,is,pillow,tower,The pillow right beside the tower [MASK] broken.,-6.976383686065674,6.976383686065674,True
+629,test,5,right beside,broken,long,test-05-3-1,3,1,pillow,tower,0,1,conflict,is,pillow,towers,The pillow right beside the towers [MASK] broken.,-4.538173675537109,4.538173675537109,True
+630,test,5,right beside,broken,long,test-05-3-1,3,1,pillow,tower,1,0,conflict,are,pillows,tower,The pillows right beside the tower [MASK] broken.,2.289663791656494,2.289663791656494,True
+631,test,5,right beside,broken,long,test-05-3-1,3,1,pillow,tower,1,1,match,are,pillows,towers,The pillows right beside the towers [MASK] broken.,3.808631420135498,3.808631420135498,True
+632,test,5,right beside,broken,long,test-05-4-0,4,0,towel,tree,0,0,match,is,towel,tree,The towel right beside the tree [MASK] broken.,-7.125495910644531,7.125495910644531,True
+633,test,5,right beside,broken,long,test-05-4-0,4,0,towel,tree,0,1,conflict,is,towel,trees,The towel right beside the trees [MASK] broken.,-4.309488296508789,4.309488296508789,True
+634,test,5,right beside,broken,long,test-05-4-0,4,0,towel,tree,1,0,conflict,are,towels,tree,The towels right beside the tree [MASK] broken.,0.5183687210083008,0.5183687210083008,True
+635,test,5,right beside,broken,long,test-05-4-0,4,0,towel,tree,1,1,match,are,towels,trees,The towels right beside the trees [MASK] broken.,0.2253894805908203,0.2253894805908203,True
+636,test,5,right beside,broken,long,test-05-4-1,4,1,jacket,tree,0,0,match,is,jacket,tree,The jacket right beside the tree [MASK] broken.,-7.231342792510986,7.231342792510986,True
+637,test,5,right beside,broken,long,test-05-4-1,4,1,jacket,tree,0,1,conflict,is,jacket,trees,The jacket right beside the trees [MASK] broken.,-5.060812473297119,5.060812473297119,True
+638,test,5,right beside,broken,long,test-05-4-1,4,1,jacket,tree,1,0,conflict,are,jackets,tree,The jackets right beside the tree [MASK] broken.,-0.7384347915649414,-0.7384347915649414,False
+639,test,5,right beside,broken,long,test-05-4-1,4,1,jacket,tree,1,1,match,are,jackets,trees,The jackets right beside the trees [MASK] broken.,0.46602821350097656,0.46602821350097656,True
+640,test,6,just behind,damaged,long,test-06-0-0,0,0,boot,gate,0,0,match,is,boot,gate,The boot just behind the gate [MASK] damaged.,-5.745021343231201,5.745021343231201,True
+641,test,6,just behind,damaged,long,test-06-0-0,0,0,boot,gate,0,1,conflict,is,boot,gates,The boot just behind the gates [MASK] damaged.,-3.8125128746032715,3.8125128746032715,True
+642,test,6,just behind,damaged,long,test-06-0-0,0,0,boot,gate,1,0,conflict,are,boots,gate,The boots just behind the gate [MASK] damaged.,1.6387691497802734,1.6387691497802734,True
+643,test,6,just behind,damaged,long,test-06-0-0,0,0,boot,gate,1,1,match,are,boots,gates,The boots just behind the gates [MASK] damaged.,2.804110527038574,2.804110527038574,True
+644,test,6,just behind,damaged,long,test-06-0-1,0,1,hat,gate,0,0,match,is,hat,gate,The hat just behind the gate [MASK] damaged.,-4.951415538787842,4.951415538787842,True
+645,test,6,just behind,damaged,long,test-06-0-1,0,1,hat,gate,0,1,conflict,is,hat,gates,The hat just behind the gates [MASK] damaged.,-2.9268064498901367,2.9268064498901367,True
+646,test,6,just behind,damaged,long,test-06-0-1,0,1,hat,gate,1,0,conflict,are,hats,gate,The hats just behind the gate [MASK] damaged.,-0.07915019989013672,-0.07915019989013672,False
+647,test,6,just behind,damaged,long,test-06-0-1,0,1,hat,gate,1,1,match,are,hats,gates,The hats just behind the gates [MASK] damaged.,1.0662956237792969,1.0662956237792969,True
+648,test,6,just behind,damaged,long,test-06-1-0,1,0,flag,bridge,0,0,match,is,flag,bridge,The flag just behind the bridge [MASK] damaged.,-6.38177490234375,6.38177490234375,True
+649,test,6,just behind,damaged,long,test-06-1-0,1,0,flag,bridge,0,1,conflict,is,flag,bridges,The flag just behind the bridges [MASK] damaged.,-4.178761959075928,4.178761959075928,True
+650,test,6,just behind,damaged,long,test-06-1-0,1,0,flag,bridge,1,0,conflict,are,flags,bridge,The flags just behind the bridge [MASK] damaged.,4.29343843460083,4.29343843460083,True
+651,test,6,just behind,damaged,long,test-06-1-0,1,0,flag,bridge,1,1,match,are,flags,bridges,The flags just behind the bridges [MASK] damaged.,5.558637619018555,5.558637619018555,True
+652,test,6,just behind,damaged,long,test-06-1-1,1,1,sign,bridge,0,0,match,is,sign,bridge,The sign just behind the bridge [MASK] damaged.,-8.16135025024414,8.16135025024414,True
+653,test,6,just behind,damaged,long,test-06-1-1,1,1,sign,bridge,0,1,conflict,is,sign,bridges,The sign just behind the bridges [MASK] damaged.,-6.500992774963379,6.500992774963379,True
+654,test,6,just behind,damaged,long,test-06-1-1,1,1,sign,bridge,1,0,conflict,are,signs,bridge,The signs just behind the bridge [MASK] damaged.,6.3414306640625,6.3414306640625,True
+655,test,6,just behind,damaged,long,test-06-1-1,1,1,sign,bridge,1,1,match,are,signs,bridges,The signs just behind the bridges [MASK] damaged.,6.790144443511963,6.790144443511963,True
+656,test,6,just behind,damaged,long,test-06-2-0,2,0,blanket,fence,0,0,match,is,blanket,fence,The blanket just behind the fence [MASK] damaged.,-6.75684118270874,6.75684118270874,True
+657,test,6,just behind,damaged,long,test-06-2-0,2,0,blanket,fence,0,1,conflict,is,blanket,fences,The blanket just behind the fences [MASK] damaged.,-4.813912868499756,4.813912868499756,True
+658,test,6,just behind,damaged,long,test-06-2-0,2,0,blanket,fence,1,0,conflict,are,blankets,fence,The blankets just behind the fence [MASK] damaged.,0.5671024322509766,0.5671024322509766,True
+659,test,6,just behind,damaged,long,test-06-2-0,2,0,blanket,fence,1,1,match,are,blankets,fences,The blankets just behind the fences [MASK] damaged.,2.838204860687256,2.838204860687256,True
+660,test,6,just behind,damaged,long,test-06-2-1,2,1,pillow,fence,0,0,match,is,pillow,fence,The pillow just behind the fence [MASK] damaged.,-4.506802082061768,4.506802082061768,True
+661,test,6,just behind,damaged,long,test-06-2-1,2,1,pillow,fence,0,1,conflict,is,pillow,fences,The pillow just behind the fences [MASK] damaged.,-2.0919504165649414,2.0919504165649414,True
+662,test,6,just behind,damaged,long,test-06-2-1,2,1,pillow,fence,1,0,conflict,are,pillows,fence,The pillows just behind the fence [MASK] damaged.,1.3509445190429688,1.3509445190429688,True
+663,test,6,just behind,damaged,long,test-06-2-1,2,1,pillow,fence,1,1,match,are,pillows,fences,The pillows just behind the fences [MASK] damaged.,3.0374932289123535,3.0374932289123535,True
+664,test,6,just behind,damaged,long,test-06-3-0,3,0,towel,tower,0,0,match,is,towel,tower,The towel just behind the tower [MASK] damaged.,-3.2252769470214844,3.2252769470214844,True
+665,test,6,just behind,damaged,long,test-06-3-0,3,0,towel,tower,0,1,conflict,is,towel,towers,The towel just behind the towers [MASK] damaged.,-1.2455511093139648,1.2455511093139648,True
+666,test,6,just behind,damaged,long,test-06-3-0,3,0,towel,tower,1,0,conflict,are,towels,tower,The towels just behind the tower [MASK] damaged.,-0.8395347595214844,-0.8395347595214844,False
+667,test,6,just behind,damaged,long,test-06-3-0,3,0,towel,tower,1,1,match,are,towels,towers,The towels just behind the towers [MASK] damaged.,0.2334423065185547,0.2334423065185547,True
+668,test,6,just behind,damaged,long,test-06-3-1,3,1,jacket,tower,0,0,match,is,jacket,tower,The jacket just behind the tower [MASK] damaged.,-4.380573272705078,4.380573272705078,True
+669,test,6,just behind,damaged,long,test-06-3-1,3,1,jacket,tower,0,1,conflict,is,jacket,towers,The jacket just behind the towers [MASK] damaged.,-2.1660423278808594,2.1660423278808594,True
+670,test,6,just behind,damaged,long,test-06-3-1,3,1,jacket,tower,1,0,conflict,are,jackets,tower,The jackets just behind the tower [MASK] damaged.,-0.8706178665161133,-0.8706178665161133,False
+671,test,6,just behind,damaged,long,test-06-3-1,3,1,jacket,tower,1,1,match,are,jackets,towers,The jackets just behind the towers [MASK] damaged.,0.12941455841064453,0.12941455841064453,True
+672,test,6,just behind,damaged,long,test-06-4-0,4,0,rope,tree,0,0,match,is,rope,tree,The rope just behind the tree [MASK] damaged.,-7.314243316650391,7.314243316650391,True
+673,test,6,just behind,damaged,long,test-06-4-0,4,0,rope,tree,0,1,conflict,is,rope,trees,The rope just behind the trees [MASK] damaged.,-5.498610496520996,5.498610496520996,True
+674,test,6,just behind,damaged,long,test-06-4-0,4,0,rope,tree,1,0,conflict,are,ropes,tree,The ropes just behind the tree [MASK] damaged.,4.042797088623047,4.042797088623047,True
+675,test,6,just behind,damaged,long,test-06-4-0,4,0,rope,tree,1,1,match,are,ropes,trees,The ropes just behind the trees [MASK] damaged.,5.006063938140869,5.006063938140869,True
+676,test,6,just behind,damaged,long,test-06-4-1,4,1,cable,tree,0,0,match,is,cable,tree,The cable just behind the tree [MASK] damaged.,-6.797791957855225,6.797791957855225,True
+677,test,6,just behind,damaged,long,test-06-4-1,4,1,cable,tree,0,1,conflict,is,cable,trees,The cable just behind the trees [MASK] damaged.,-4.9466094970703125,4.9466094970703125,True
+678,test,6,just behind,damaged,long,test-06-4-1,4,1,cable,tree,1,0,conflict,are,cables,tree,The cables just behind the tree [MASK] damaged.,4.466310977935791,4.466310977935791,True
+679,test,6,just behind,damaged,long,test-06-4-1,4,1,cable,tree,1,1,match,are,cables,trees,The cables just behind the trees [MASK] damaged.,5.176793098449707,5.176793098449707,True
+680,test,7,far from,new,long,test-07-0-0,0,0,flag,gate,0,0,match,is,flag,gate,The flag far from the gate [MASK] new.,-6.730294227600098,6.730294227600098,True
+681,test,7,far from,new,long,test-07-0-0,0,0,flag,gate,0,1,conflict,is,flag,gates,The flag far from the gates [MASK] new.,-6.180605888366699,6.180605888366699,True
+682,test,7,far from,new,long,test-07-0-0,0,0,flag,gate,1,0,conflict,are,flags,gate,The flags far from the gate [MASK] new.,4.37571382522583,4.37571382522583,True
+683,test,7,far from,new,long,test-07-0-0,0,0,flag,gate,1,1,match,are,flags,gates,The flags far from the gates [MASK] new.,5.03614616394043,5.03614616394043,True
+684,test,7,far from,new,long,test-07-0-1,0,1,sign,gate,0,0,match,is,sign,gate,The sign far from the gate [MASK] new.,-7.5459184646606445,7.5459184646606445,True
+685,test,7,far from,new,long,test-07-0-1,0,1,sign,gate,0,1,conflict,is,sign,gates,The sign far from the gates [MASK] new.,-7.251787185668945,7.251787185668945,True
+686,test,7,far from,new,long,test-07-0-1,0,1,sign,gate,1,0,conflict,are,signs,gate,The signs far from the gate [MASK] new.,6.012084484100342,6.012084484100342,True
+687,test,7,far from,new,long,test-07-0-1,0,1,sign,gate,1,1,match,are,signs,gates,The signs far from the gates [MASK] new.,6.01116418838501,6.01116418838501,True
+688,test,7,far from,new,long,test-07-1-0,1,0,blanket,bridge,0,0,match,is,blanket,bridge,The blanket far from the bridge [MASK] new.,-6.4677734375,6.4677734375,True
+689,test,7,far from,new,long,test-07-1-0,1,0,blanket,bridge,0,1,conflict,is,blanket,bridges,The blanket far from the bridges [MASK] new.,-3.7834744453430176,3.7834744453430176,True
+690,test,7,far from,new,long,test-07-1-0,1,0,blanket,bridge,1,0,conflict,are,blankets,bridge,The blankets far from the bridge [MASK] new.,2.275890350341797,2.275890350341797,True
+691,test,7,far from,new,long,test-07-1-0,1,0,blanket,bridge,1,1,match,are,blankets,bridges,The blankets far from the bridges [MASK] new.,2.8621883392333984,2.8621883392333984,True
+692,test,7,far from,new,long,test-07-1-1,1,1,pillow,bridge,0,0,match,is,pillow,bridge,The pillow far from the bridge [MASK] new.,-4.383764743804932,4.383764743804932,True
+693,test,7,far from,new,long,test-07-1-1,1,1,pillow,bridge,0,1,conflict,is,pillow,bridges,The pillow far from the bridges [MASK] new.,-1.937826156616211,1.937826156616211,True
+694,test,7,far from,new,long,test-07-1-1,1,1,pillow,bridge,1,0,conflict,are,pillows,bridge,The pillows far from the bridge [MASK] new.,3.1189494132995605,3.1189494132995605,True
+695,test,7,far from,new,long,test-07-1-1,1,1,pillow,bridge,1,1,match,are,pillows,bridges,The pillows far from the bridges [MASK] new.,4.428633213043213,4.428633213043213,True
+696,test,7,far from,new,long,test-07-2-0,2,0,towel,fence,0,0,match,is,towel,fence,The towel far from the fence [MASK] new.,-5.466646194458008,5.466646194458008,True
+697,test,7,far from,new,long,test-07-2-0,2,0,towel,fence,0,1,conflict,is,towel,fences,The towel far from the fences [MASK] new.,-1.0657305717468262,1.0657305717468262,True
+698,test,7,far from,new,long,test-07-2-0,2,0,towel,fence,1,0,conflict,are,towels,fence,The towels far from the fence [MASK] new.,1.1587343215942383,1.1587343215942383,True
+699,test,7,far from,new,long,test-07-2-0,2,0,towel,fence,1,1,match,are,towels,fences,The towels far from the fences [MASK] new.,1.7682275772094727,1.7682275772094727,True
+700,test,7,far from,new,long,test-07-2-1,2,1,jacket,fence,0,0,match,is,jacket,fence,The jacket far from the fence [MASK] new.,-7.610201835632324,7.610201835632324,True
+701,test,7,far from,new,long,test-07-2-1,2,1,jacket,fence,0,1,conflict,is,jacket,fences,The jacket far from the fences [MASK] new.,-2.73500394821167,2.73500394821167,True
+702,test,7,far from,new,long,test-07-2-1,2,1,jacket,fence,1,0,conflict,are,jackets,fence,The jackets far from the fence [MASK] new.,3.1194252967834473,3.1194252967834473,True
+703,test,7,far from,new,long,test-07-2-1,2,1,jacket,fence,1,1,match,are,jackets,fences,The jackets far from the fences [MASK] new.,3.0114874839782715,3.0114874839782715,True
+704,test,7,far from,new,long,test-07-3-0,3,0,rope,tower,0,0,match,is,rope,tower,The rope far from the tower [MASK] new.,-6.874789714813232,6.874789714813232,True
+705,test,7,far from,new,long,test-07-3-0,3,0,rope,tower,0,1,conflict,is,rope,towers,The rope far from the towers [MASK] new.,-5.632638931274414,5.632638931274414,True
+706,test,7,far from,new,long,test-07-3-0,3,0,rope,tower,1,0,conflict,are,ropes,tower,The ropes far from the tower [MASK] new.,4.0677809715271,4.0677809715271,True
+707,test,7,far from,new,long,test-07-3-0,3,0,rope,tower,1,1,match,are,ropes,towers,The ropes far from the towers [MASK] new.,4.1785712242126465,4.1785712242126465,True
+708,test,7,far from,new,long,test-07-3-1,3,1,cable,tower,0,0,match,is,cable,tower,The cable far from the tower [MASK] new.,-5.993177890777588,5.993177890777588,True
+709,test,7,far from,new,long,test-07-3-1,3,1,cable,tower,0,1,conflict,is,cable,towers,The cable far from the towers [MASK] new.,-5.415292739868164,5.415292739868164,True
+710,test,7,far from,new,long,test-07-3-1,3,1,cable,tower,1,0,conflict,are,cables,tower,The cables far from the tower [MASK] new.,4.472090244293213,4.472090244293213,True
+711,test,7,far from,new,long,test-07-3-1,3,1,cable,tower,1,1,match,are,cables,towers,The cables far from the towers [MASK] new.,4.717289447784424,4.717289447784424,True
+712,test,7,far from,new,long,test-07-4-0,4,0,ball,tree,0,0,match,is,ball,tree,The ball far from the tree [MASK] new.,-6.294889450073242,6.294889450073242,True
+713,test,7,far from,new,long,test-07-4-0,4,0,ball,tree,0,1,conflict,is,ball,trees,The ball far from the trees [MASK] new.,-3.1058778762817383,3.1058778762817383,True
+714,test,7,far from,new,long,test-07-4-0,4,0,ball,tree,1,0,conflict,are,balls,tree,The balls far from the tree [MASK] new.,2.6241202354431152,2.6241202354431152,True
+715,test,7,far from,new,long,test-07-4-0,4,0,ball,tree,1,1,match,are,balls,trees,The balls far from the trees [MASK] new.,1.7966246604919434,1.7966246604919434,True
+716,test,7,far from,new,long,test-07-4-1,4,1,bat,tree,0,0,match,is,bat,tree,The bat far from the tree [MASK] new.,-5.635948181152344,5.635948181152344,True
+717,test,7,far from,new,long,test-07-4-1,4,1,bat,tree,0,1,conflict,is,bat,trees,The bat far from the trees [MASK] new.,-2.886601448059082,2.886601448059082,True
+718,test,7,far from,new,long,test-07-4-1,4,1,bat,tree,1,0,conflict,are,bats,tree,The bats far from the tree [MASK] new.,4.217119216918945,4.217119216918945,True
+719,test,7,far from,new,long,test-07-4-1,4,1,bat,tree,1,1,match,are,bats,trees,The bats far from the trees [MASK] new.,4.250187397003174,4.250187397003174,True
+720,test,8,to the left of,wet,long,test-08-0-0,0,0,blanket,gate,0,0,match,is,blanket,gate,The blanket to the left of the gate [MASK] wet.,-7.0499138832092285,7.0499138832092285,True
+721,test,8,to the left of,wet,long,test-08-0-0,0,0,blanket,gate,0,1,conflict,is,blanket,gates,The blanket to the left of the gates [MASK] wet.,-6.109930515289307,6.109930515289307,True
+722,test,8,to the left of,wet,long,test-08-0-0,0,0,blanket,gate,1,0,conflict,are,blankets,gate,The blankets to the left of the gate [MASK] wet.,3.676811695098877,3.676811695098877,True
+723,test,8,to the left of,wet,long,test-08-0-0,0,0,blanket,gate,1,1,match,are,blankets,gates,The blankets to the left of the gates [MASK] wet.,4.791208744049072,4.791208744049072,True
+724,test,8,to the left of,wet,long,test-08-0-1,0,1,pillow,gate,0,0,match,is,pillow,gate,The pillow to the left of the gate [MASK] wet.,-5.468269348144531,5.468269348144531,True
+725,test,8,to the left of,wet,long,test-08-0-1,0,1,pillow,gate,0,1,conflict,is,pillow,gates,The pillow to the left of the gates [MASK] wet.,-4.545949935913086,4.545949935913086,True
+726,test,8,to the left of,wet,long,test-08-0-1,0,1,pillow,gate,1,0,conflict,are,pillows,gate,The pillows to the left of the gate [MASK] wet.,3.8050332069396973,3.8050332069396973,True
+727,test,8,to the left of,wet,long,test-08-0-1,0,1,pillow,gate,1,1,match,are,pillows,gates,The pillows to the left of the gates [MASK] wet.,4.925471305847168,4.925471305847168,True
+728,test,8,to the left of,wet,long,test-08-1-0,1,0,towel,bridge,0,0,match,is,towel,bridge,The towel to the left of the bridge [MASK] wet.,-5.8968586921691895,5.8968586921691895,True
+729,test,8,to the left of,wet,long,test-08-1-0,1,0,towel,bridge,0,1,conflict,is,towel,bridges,The towel to the left of the bridges [MASK] wet.,-3.78071928024292,3.78071928024292,True
+730,test,8,to the left of,wet,long,test-08-1-0,1,0,towel,bridge,1,0,conflict,are,towels,bridge,The towels to the left of the bridge [MASK] wet.,3.9788870811462402,3.9788870811462402,True
+731,test,8,to the left of,wet,long,test-08-1-0,1,0,towel,bridge,1,1,match,are,towels,bridges,The towels to the left of the bridges [MASK] wet.,4.807816982269287,4.807816982269287,True
+732,test,8,to the left of,wet,long,test-08-1-1,1,1,jacket,bridge,0,0,match,is,jacket,bridge,The jacket to the left of the bridge [MASK] wet.,-7.003386974334717,7.003386974334717,True
+733,test,8,to the left of,wet,long,test-08-1-1,1,1,jacket,bridge,0,1,conflict,is,jacket,bridges,The jacket to the left of the bridges [MASK] wet.,-4.382905006408691,4.382905006408691,True
+734,test,8,to the left of,wet,long,test-08-1-1,1,1,jacket,bridge,1,0,conflict,are,jackets,bridge,The jackets to the left of the bridge [MASK] wet.,1.3994321823120117,1.3994321823120117,True
+735,test,8,to the left of,wet,long,test-08-1-1,1,1,jacket,bridge,1,1,match,are,jackets,bridges,The jackets to the left of the bridges [MASK] wet.,2.3128433227539062,2.3128433227539062,True
+736,test,8,to the left of,wet,long,test-08-2-0,2,0,rope,fence,0,0,match,is,rope,fence,The rope to the left of the fence [MASK] wet.,-7.206916332244873,7.206916332244873,True
+737,test,8,to the left of,wet,long,test-08-2-0,2,0,rope,fence,0,1,conflict,is,rope,fences,The rope to the left of the fences [MASK] wet.,-6.029054164886475,6.029054164886475,True
+738,test,8,to the left of,wet,long,test-08-2-0,2,0,rope,fence,1,0,conflict,are,ropes,fence,The ropes to the left of the fence [MASK] wet.,4.733226299285889,4.733226299285889,True
+739,test,8,to the left of,wet,long,test-08-2-0,2,0,rope,fence,1,1,match,are,ropes,fences,The ropes to the left of the fences [MASK] wet.,5.482695579528809,5.482695579528809,True
+740,test,8,to the left of,wet,long,test-08-2-1,2,1,cable,fence,0,0,match,is,cable,fence,The cable to the left of the fence [MASK] wet.,-6.582069396972656,6.582069396972656,True
+741,test,8,to the left of,wet,long,test-08-2-1,2,1,cable,fence,0,1,conflict,is,cable,fences,The cable to the left of the fences [MASK] wet.,-4.748760223388672,4.748760223388672,True
+742,test,8,to the left of,wet,long,test-08-2-1,2,1,cable,fence,1,0,conflict,are,cables,fence,The cables to the left of the fence [MASK] wet.,4.488193511962891,4.488193511962891,True
+743,test,8,to the left of,wet,long,test-08-2-1,2,1,cable,fence,1,1,match,are,cables,fences,The cables to the left of the fences [MASK] wet.,5.161646842956543,5.161646842956543,True
+744,test,8,to the left of,wet,long,test-08-3-0,3,0,ball,tower,0,0,match,is,ball,tower,The ball to the left of the tower [MASK] wet.,-6.25840425491333,6.25840425491333,True
+745,test,8,to the left of,wet,long,test-08-3-0,3,0,ball,tower,0,1,conflict,is,ball,towers,The ball to the left of the towers [MASK] wet.,-5.017001152038574,5.017001152038574,True
+746,test,8,to the left of,wet,long,test-08-3-0,3,0,ball,tower,1,0,conflict,are,balls,tower,The balls to the left of the tower [MASK] wet.,3.2685112953186035,3.2685112953186035,True
+747,test,8,to the left of,wet,long,test-08-3-0,3,0,ball,tower,1,1,match,are,balls,towers,The balls to the left of the towers [MASK] wet.,4.009062767028809,4.009062767028809,True
+748,test,8,to the left of,wet,long,test-08-3-1,3,1,bat,tower,0,0,match,is,bat,tower,The bat to the left of the tower [MASK] wet.,-5.5194807052612305,5.5194807052612305,True
+749,test,8,to the left of,wet,long,test-08-3-1,3,1,bat,tower,0,1,conflict,is,bat,towers,The bat to the left of the towers [MASK] wet.,-3.5326790809631348,3.5326790809631348,True
+750,test,8,to the left of,wet,long,test-08-3-1,3,1,bat,tower,1,0,conflict,are,bats,tower,The bats to the left of the tower [MASK] wet.,2.5181941986083984,2.5181941986083984,True
+751,test,8,to the left of,wet,long,test-08-3-1,3,1,bat,tower,1,1,match,are,bats,towers,The bats to the left of the towers [MASK] wet.,2.111734390258789,2.111734390258789,True
+752,test,8,to the left of,wet,long,test-08-4-0,4,0,bell,tree,0,0,match,is,bell,tree,The bell to the left of the tree [MASK] wet.,-5.88311243057251,5.88311243057251,True
+753,test,8,to the left of,wet,long,test-08-4-0,4,0,bell,tree,0,1,conflict,is,bell,trees,The bell to the left of the trees [MASK] wet.,-3.5015807151794434,3.5015807151794434,True
+754,test,8,to the left of,wet,long,test-08-4-0,4,0,bell,tree,1,0,conflict,are,bells,tree,The bells to the left of the tree [MASK] wet.,2.538121223449707,2.538121223449707,True
+755,test,8,to the left of,wet,long,test-08-4-0,4,0,bell,tree,1,1,match,are,bells,trees,The bells to the left of the trees [MASK] wet.,3.3489675521850586,3.3489675521850586,True
+756,test,8,to the left of,wet,long,test-08-4-1,4,1,drum,tree,0,0,match,is,drum,tree,The drum to the left of the tree [MASK] wet.,-5.1075825691223145,5.1075825691223145,True
+757,test,8,to the left of,wet,long,test-08-4-1,4,1,drum,tree,0,1,conflict,is,drum,trees,The drum to the left of the trees [MASK] wet.,-2.9068422317504883,2.9068422317504883,True
+758,test,8,to the left of,wet,long,test-08-4-1,4,1,drum,tree,1,0,conflict,are,drums,tree,The drums to the left of the tree [MASK] wet.,0.6201133728027344,0.6201133728027344,True
+759,test,8,to the left of,wet,long,test-08-4-1,4,1,drum,tree,1,1,match,are,drums,trees,The drums to the left of the trees [MASK] wet.,2.1593542098999023,2.1593542098999023,True
+760,test,9,to the right of,heavy,long,test-09-0-0,0,0,towel,gate,0,0,match,is,towel,gate,The towel to the right of the gate [MASK] heavy.,-3.144253730773926,3.144253730773926,True
+761,test,9,to the right of,heavy,long,test-09-0-0,0,0,towel,gate,0,1,conflict,is,towel,gates,The towel to the right of the gates [MASK] heavy.,-2.312169075012207,2.312169075012207,True
+762,test,9,to the right of,heavy,long,test-09-0-0,0,0,towel,gate,1,0,conflict,are,towels,gate,The towels to the right of the gate [MASK] heavy.,-0.4902935028076172,-0.4902935028076172,False
+763,test,9,to the right of,heavy,long,test-09-0-0,0,0,towel,gate,1,1,match,are,towels,gates,The towels to the right of the gates [MASK] heavy.,0.6934947967529297,0.6934947967529297,True
+764,test,9,to the right of,heavy,long,test-09-0-1,0,1,jacket,gate,0,0,match,is,jacket,gate,The jacket to the right of the gate [MASK] heavy.,-6.117070198059082,6.117070198059082,True
+765,test,9,to the right of,heavy,long,test-09-0-1,0,1,jacket,gate,0,1,conflict,is,jacket,gates,The jacket to the right of the gates [MASK] heavy.,-4.99977970123291,4.99977970123291,True
+766,test,9,to the right of,heavy,long,test-09-0-1,0,1,jacket,gate,1,0,conflict,are,jackets,gate,The jackets to the right of the gate [MASK] heavy.,1.8133459091186523,1.8133459091186523,True
+767,test,9,to the right of,heavy,long,test-09-0-1,0,1,jacket,gate,1,1,match,are,jackets,gates,The jackets to the right of the gates [MASK] heavy.,2.845149040222168,2.845149040222168,True
+768,test,9,to the right of,heavy,long,test-09-1-0,1,0,rope,bridge,0,0,match,is,rope,bridge,The rope to the right of the bridge [MASK] heavy.,-7.263974189758301,7.263974189758301,True
+769,test,9,to the right of,heavy,long,test-09-1-0,1,0,rope,bridge,0,1,conflict,is,rope,bridges,The rope to the right of the bridges [MASK] heavy.,-4.9891462326049805,4.9891462326049805,True
+770,test,9,to the right of,heavy,long,test-09-1-0,1,0,rope,bridge,1,0,conflict,are,ropes,bridge,The ropes to the right of the bridge [MASK] heavy.,5.90833044052124,5.90833044052124,True
+771,test,9,to the right of,heavy,long,test-09-1-0,1,0,rope,bridge,1,1,match,are,ropes,bridges,The ropes to the right of the bridges [MASK] heavy.,6.390530586242676,6.390530586242676,True
+772,test,9,to the right of,heavy,long,test-09-1-1,1,1,cable,bridge,0,0,match,is,cable,bridge,The cable to the right of the bridge [MASK] heavy.,-6.9779558181762695,6.9779558181762695,True
+773,test,9,to the right of,heavy,long,test-09-1-1,1,1,cable,bridge,0,1,conflict,is,cable,bridges,The cable to the right of the bridges [MASK] heavy.,-5.044553756713867,5.044553756713867,True
+774,test,9,to the right of,heavy,long,test-09-1-1,1,1,cable,bridge,1,0,conflict,are,cables,bridge,The cables to the right of the bridge [MASK] heavy.,5.822320461273193,5.822320461273193,True
+775,test,9,to the right of,heavy,long,test-09-1-1,1,1,cable,bridge,1,1,match,are,cables,bridges,The cables to the right of the bridges [MASK] heavy.,6.329725742340088,6.329725742340088,True
+776,test,9,to the right of,heavy,long,test-09-2-0,2,0,ball,fence,0,0,match,is,ball,fence,The ball to the right of the fence [MASK] heavy.,-6.804066181182861,6.804066181182861,True
+777,test,9,to the right of,heavy,long,test-09-2-0,2,0,ball,fence,0,1,conflict,is,ball,fences,The ball to the right of the fences [MASK] heavy.,-4.613133430480957,4.613133430480957,True
+778,test,9,to the right of,heavy,long,test-09-2-0,2,0,ball,fence,1,0,conflict,are,balls,fence,The balls to the right of the fence [MASK] heavy.,4.348783016204834,4.348783016204834,True
+779,test,9,to the right of,heavy,long,test-09-2-0,2,0,ball,fence,1,1,match,are,balls,fences,The balls to the right of the fences [MASK] heavy.,4.236520767211914,4.236520767211914,True
+780,test,9,to the right of,heavy,long,test-09-2-1,2,1,bat,fence,0,0,match,is,bat,fence,The bat to the right of the fence [MASK] heavy.,-7.034697532653809,7.034697532653809,True
+781,test,9,to the right of,heavy,long,test-09-2-1,2,1,bat,fence,0,1,conflict,is,bat,fences,The bat to the right of the fences [MASK] heavy.,-4.19025182723999,4.19025182723999,True
+782,test,9,to the right of,heavy,long,test-09-2-1,2,1,bat,fence,1,0,conflict,are,bats,fence,The bats to the right of the fence [MASK] heavy.,4.351552963256836,4.351552963256836,True
+783,test,9,to the right of,heavy,long,test-09-2-1,2,1,bat,fence,1,1,match,are,bats,fences,The bats to the right of the fences [MASK] heavy.,4.710452556610107,4.710452556610107,True
+784,test,9,to the right of,heavy,long,test-09-3-0,3,0,bell,tower,0,0,match,is,bell,tower,The bell to the right of the tower [MASK] heavy.,-7.272926330566406,7.272926330566406,True
+785,test,9,to the right of,heavy,long,test-09-3-0,3,0,bell,tower,0,1,conflict,is,bell,towers,The bell to the right of the towers [MASK] heavy.,-6.371987342834473,6.371987342834473,True
+786,test,9,to the right of,heavy,long,test-09-3-0,3,0,bell,tower,1,0,conflict,are,bells,tower,The bells to the right of the tower [MASK] heavy.,6.823903560638428,6.823903560638428,True
+787,test,9,to the right of,heavy,long,test-09-3-0,3,0,bell,tower,1,1,match,are,bells,towers,The bells to the right of the towers [MASK] heavy.,6.801273345947266,6.801273345947266,True
+788,test,9,to the right of,heavy,long,test-09-3-1,3,1,drum,tower,0,0,match,is,drum,tower,The drum to the right of the tower [MASK] heavy.,-6.797575950622559,6.797575950622559,True
+789,test,9,to the right of,heavy,long,test-09-3-1,3,1,drum,tower,0,1,conflict,is,drum,towers,The drum to the right of the towers [MASK] heavy.,-4.877362251281738,4.877362251281738,True
+790,test,9,to the right of,heavy,long,test-09-3-1,3,1,drum,tower,1,0,conflict,are,drums,tower,The drums to the right of the tower [MASK] heavy.,4.2030110359191895,4.2030110359191895,True
+791,test,9,to the right of,heavy,long,test-09-3-1,3,1,drum,tower,1,1,match,are,drums,towers,The drums to the right of the towers [MASK] heavy.,4.590373992919922,4.590373992919922,True
+792,test,9,to the right of,heavy,long,test-09-4-0,4,0,mirror,tree,0,0,match,is,mirror,tree,The mirror to the right of the tree [MASK] heavy.,-6.3855438232421875,6.3855438232421875,True
+793,test,9,to the right of,heavy,long,test-09-4-0,4,0,mirror,tree,0,1,conflict,is,mirror,trees,The mirror to the right of the trees [MASK] heavy.,-4.09168004989624,4.09168004989624,True
+794,test,9,to the right of,heavy,long,test-09-4-0,4,0,mirror,tree,1,0,conflict,are,mirrors,tree,The mirrors to the right of the tree [MASK] heavy.,4.329432487487793,4.329432487487793,True
+795,test,9,to the right of,heavy,long,test-09-4-0,4,0,mirror,tree,1,1,match,are,mirrors,trees,The mirrors to the right of the trees [MASK] heavy.,5.276843070983887,5.276843070983887,True
+796,test,9,to the right of,heavy,long,test-09-4-1,4,1,picture,tree,0,0,match,is,picture,tree,The picture to the right of the tree [MASK] heavy.,-7.55314302444458,7.55314302444458,True
+797,test,9,to the right of,heavy,long,test-09-4-1,4,1,picture,tree,0,1,conflict,is,picture,trees,The picture to the right of the trees [MASK] heavy.,-4.730193614959717,4.730193614959717,True
+798,test,9,to the right of,heavy,long,test-09-4-1,4,1,picture,tree,1,0,conflict,are,pictures,tree,The pictures to the right of the tree [MASK] heavy.,5.368921756744385,5.368921756744385,True
+799,test,9,to the right of,heavy,long,test-09-4-1,4,1,picture,tree,1,1,match,are,pictures,trees,The pictures to the right of the trees [MASK] heavy.,6.1372389793396,6.1372389793396,True

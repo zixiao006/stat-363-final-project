@@ -1,0 +1,29 @@
+[
+  {
+    "layer": 9,
+    "head": 2,
+    "controls": [
+      0,
+      10,
+      3
+    ]
+  },
+  {
+    "layer": 8,
+    "head": 4,
+    "controls": [
+      5,
+      7,
+      1
+    ]
+  },
+  {
+    "layer": 8,
+    "head": 10,
+    "controls": [
+      6,
+      2,
+      11
+    ]
+  }
+]
